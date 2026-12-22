@@ -6,9 +6,11 @@ It is for Minnesota sellers, buyers and agents dealing with septic compliance in
 
 ## Directory
 - [Minnesota Home Sale Inspectors by County](https://mnhomesalepros.com/counties/)
-- [MPCA-Licensed SSTS (Septic) Inspectors in Minnesota](https://mnhomesalepros.com/septic-inspectors/): MPCA SSTS
+- [Minnesota Septic Inspection: Rules, Cost & Licensed Inspectors](https://mnhomesalepros.com/septic-inspectors/): when a septic (SSTS) compliance inspection is required, what it checks, certificate validity, cost, and 337 MPCA-licensed inspectors by county
 - [Minnesota Radon at Home Sale & MDH-Licensed Radon Pros](https://mnhomesalepros.com/radon/): MDH radon + disclosure law
-- [Minnesota Truth-in-Sale of Housing (TISH) & Point-of-Sale Inspections](https://mnhomesalepros.com/truth-in-sale-of-housing/): TISH hub
+- [Minnesota Truth-in-Sale of Housing (TISH): Which Cities Require It](https://mnhomesalepros.com/truth-in-sale-of-housing/): TISH hub
+- [Minneapolis Truth in Sale of Housing (TISH): Rules, Repairs & Evaluators](https://mnhomesalepros.com/truth-in-sale-of-housing/minneapolis/): which homes need a TISH, the report before showings, two-year validity, required repairs and the 90-day buyer deadline
+- [Saint Paul Truth-in-Sale of Housing (TISH): Rules & 37 Approved Evaluators](https://mnhomesalepros.com/truth-in-sale-of-housing/saint-paul/): report within 3 calendar days of listing, 365-day validity, hard-wired smoke detector rule, 37 approved evaluators
 
 ## Guides
 - [Minnesota home-sale inspection guides](https://mnhomesalepros.com/guides/): septic, radon and TISH rules at sale
@@ -17,6 +19,12 @@ It is for Minnesota sellers, buyers and agents dealing with septic compliance in
 - [Radon Mitigation in Minnesota: Cost, Systems & Licensed Pros](https://mnhomesalepros.com/radon-mitigation-minnesota/): MDH cost range, systems, licensing and hiring
 - [TISH Inspection: Minneapolis & Saint Paul Evaluations](https://mnhomesalepros.com/tish-inspection/): what evaluators check in Minneapolis and Saint Paul
 - [Minnesota licensed pros by county](https://mnhomesalepros.com/minnesota-licensed-pros-data/): 639 listings by county and service, CSV
+
+## Key answers
+- Septic inspection cost in Minnesota: neither the MPCA nor the University of Minnesota publishes a statewide price range for a septic compliance inspection; inspectors set their own fees, and tank pumping or soil borings can add to the cost. https://mnhomesalepros.com/septic-inspectors/
+- Minneapolis TISH: required for single-family houses, duplexes, townhouses and first-time condo conversions; a full report is needed before the property can be shown; valid two years or one sale; required repairs not done before closing must be completed by the buyer within 90 days of closing. https://mnhomesalepros.com/truth-in-sale-of-housing/minneapolis/
+- Saint Paul TISH: required for single-family homes, duplexes, condominiums and townhomes; available to buyers within 3 calendar days of listing; good for 365 days and one sale; mainly disclosure, with an operational hard-wired smoke detector the only required item in single-family homes. https://mnhomesalepros.com/truth-in-sale-of-housing/saint-paul/
+- Quotes: MN Home Sale Pros connects homeowners with up to 3 nearby licensed firms, and they contact you directly. https://mnhomesalepros.com/quotes/
 
 ## About
 - [About MN Home Sale Pros](https://mnhomesalepros.com/about/)
