@@ -34,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### William J Schwartz & Son Incorporated
 
 34882 Scenic Hwy, Bovey, MN 55709  
-✉ tim@schwartzrmex.com
 
 Certified staff: David D Schwartz, David W Anderson IV, Gabriel D Sweeney, Jared J Ridgeway, Ryan K Sunne  
 Also licensed: Designer, Installer, Pipelayer  
@@ -46,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Little Bear Construction and Repair
 
 20183 County Rd 52, Cook, MN 55723  
-✉ ltbrconst@gmail.com
 
 Certified staff: Richard A Reinhart  
 Also licensed: Designer, Installer, Pipelayer  
@@ -58,7 +56,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Dig-It Inc.
 
 14420 County Rd 577, Goodland, MN 55742  
-✉ jim@jamesfclark.com
 
 Certified staff: William J Wivoda  
 Also licensed: Designer, Installer, Pipelayer  
@@ -81,7 +78,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Ohm Septic LLC
 
 PO Box 26, Grand Rapids, MN 55744  
-✉ chris@ohmexcavating.com
 
 Certified staff: Chris M Ohm  
 Also licensed: Designer, Maintainer, Service provider  
@@ -93,7 +89,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Precision Design & Inspection LLC
 
 20349 Crystal Springs Loop, Grand Rapids, MN 55744  
-✉ walker@mnprecision.com
 
 Certified staff: Walker E Maasch  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
@@ -105,7 +100,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Ron Ex Excavating
 
 32731 Woodland Pk. Rd, Grand Rapids, MN 55744  
-✉ ronald.myers@mchsi.com
 
 Certified staff: Ronald R Myers  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -117,7 +111,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### RK Construction Services, Inc.
 
 PO Box 36, Marcell, MN 56657  
-✉ steve.rkconstruction@gmail.com
 
 Certified staff: Lloyd D Kongsjord, Steven R Kongsjord  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
@@ -129,7 +122,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### W Roberts Excavating, LLC
 
 27390 State Hwy 65, Pengilly, MN 55775  
-✉ wrobertsexcavating@gmail.com
 
 Certified staff: Wayne F Roberts  
 Also licensed: Designer, Installer, Pipelayer  
@@ -141,7 +133,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Williams Septic & Electric Inc
 
 PO Box 633, Squaw Lake, MN 56681  
-✉ sepelec@gmail.com
 
 Certified staff: Brian B Williams  
 Also licensed: Designer, Installer, Pipelayer  

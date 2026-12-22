@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Hagemeier Excavating LLC
 
 27043 County Rd 23, Albany, MN 56307  
-✉ lucy@hagemeierexcavating.com
 
 Certified staff: Brianna J Hoppe, Jesse J Hagemeier, Lucy N Hagemeier  
 Also licensed: Designer, Installer, Pipelayer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### WRM Services Inc.
 
 9075 155th St, Kimball, MN 55353  
-✉ bernie@millerssewage.com
 
 Certified staff: Bernard C Miller, Jeremy C George  
 Also licensed: Designer, Maintainer, Service provider  
@@ -47,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Zimmerman Diversified Services, Inc.
 
 19623 State Hwy 22, Richmond, MN 56368  
-✉ zdi@netlinkcom.com
 
 Certified staff: Dale M Zimmerman  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
@@ -59,7 +56,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### C. W. Lunser Co., Inc.
 
 1600 238th St, Saint Cloud, MN 56301  
-✉ clunser@hotmail.com
 
 Certified staff: Clayton W Lunser  
 Also licensed: Designer, Service provider  
@@ -71,7 +67,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Hohlen Biz, LLC
 
 126 15th Ave N, Saint Cloud, MN 56303  
-✉ keithhohlen@gmail.com
 
 Certified staff: Keith W Hohlen  
 Also licensed: Designer, Installer, Pipelayer  
@@ -83,7 +78,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Watab Inc
 
 14234 Fruit Farm Rd, Saint Joseph, MN 56374  
-✉ tim@watab.net
 
 Certified staff: Benjamin E Pflueger, Timothy R Haeg  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
@@ -95,7 +89,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Clink Septic Solutions
 
 42915 County Rd 17, Sauk Centre, MN 56378  
-✉ ben.clink@gmail.com
 
 Certified staff: Benjamin D Clink  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
@@ -107,7 +100,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Schabel Enterprise of Central Minnesota Inc
 
 15751 35th Ave, South Haven, MN 55382  
-✉ jdbschabel@hotmail.com
 
 Certified staff: Deborah A Schabel, Jack R Schabel  
 Also licensed: Designer, Installer, Pipelayer  
@@ -119,7 +111,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Schiewe Septic LLC
 
 13572 51st Ave, South Haven, MN 55382  
-✉ chris@schieweseptic.com
 
 Certified staff: Christopher L Schiewe  
 Also licensed: Designer, Service provider  

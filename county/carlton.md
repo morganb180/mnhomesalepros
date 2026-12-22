@@ -34,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Critical Hit Design & Inspection LLC
 
 2745 Hwy 210, Cloquet, MN 55720  
-✉ criticalhitssts@gmail.com
 
 Certified staff: Jason D Walsh  
 Also licensed: Designer, Service provider  
@@ -46,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Maki Trucking Inc.
 
 PO Box 106, Cloquet, MN 55720  
-✉ ken@kmaki.net
 
 Certified staff: Alicia L Maki, Kenneth L Maki  
 Also licensed: Designer, Installer, Pipelayer  

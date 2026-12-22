@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Hulstein Excavating LLC
 
 147 175th Ave, Edgerton, MN 56128  
-✉ info@hulexinc.com
 
 Certified staff: Dave R Hulstein, Jordan L Hunter, Travis R Hulstein  
 Also licensed: Designer, Installer, Pipelayer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Double D Gravel Inc.
 
 611 4th St NE, Pipestone, MN 56164  
-✉ jamie@doubledgravelinc.com
 
 Certified staff: Jamie D Dubbelde, Justin T Miller, Nathan D Dubbelde, Zachary R Wiese  
 Also licensed: Designer, Installer, Service provider, Pipelayer  

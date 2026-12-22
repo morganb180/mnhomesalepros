@@ -34,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Elwood Septic Professionals, LLC
 
 2511 County Rd 82 NW, Alexandria, MN 56308  
-✉ elwoodseptic@gmail.com
 
 Certified staff: Scott D Elwood  
 Also licensed: Designer, Service provider  
@@ -46,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Greg Lillemon
 
 19730 County Rd 1 NW, Ashby, MN 56309  
-✉ ggaj@prtel.com
 
 Certified staff: Gregory S Lillemon  
 Also licensed: Designer  
@@ -58,7 +56,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Tim Sukke Excavating Inc
 
 9355 Fairfield Creek Rd NE, Carlos, MN 56319  
-✉ tcsukke@gmail.com
 
 Certified staff: Timothy C Sukke  
 Also licensed: Designer, Installer, Pipelayer  

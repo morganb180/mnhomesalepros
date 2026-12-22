@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Ten Thirty Environmental Solutions, SBC
 
 1684 132nd Ave NE, Blaine, MN 55449  
-✉ alexanderpepin@gmail.com
 
 Certified staff: Alexander M Pepin  
 Also licensed: Designer, Service provider  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Cedar Septic and Sewer LLC
 
 18604 Flamingo St NW, Cedar, MN 55011  
-✉ cedar.septic@gmail.com
 
 Certified staff: Benjamin T Mackedanz, Michael J Jungbauer  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -47,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Caspers Excavating Inc
 
 PO Box 335, East Bethel, MN 55011  
-✉ caspersservices76@gmail.com
 
 Certified staff: Gerald W Casper, Joel W Casper, Joshua G Casper  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
@@ -70,7 +67,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Hobs Excavating Inc.
 
 20975 Engen Blvd NW, Elk River, MN 55330  
-✉ brian@hobs-excavating.com
 
 Certified staff: Brian R Backstrom, Donald J Ramberg Jr  
 Also licensed: Designer, Installer, Pipelayer  
@@ -82,7 +78,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Lashinski Service, Inc.
 
 1244 Crosstown Blvd NE, Ham Lake, MN 55304  
-✉ rlashinski@gmail.com
 
 Certified staff: Ryan E Lashinski  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -94,7 +89,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Soderville, Inc
 
 17616 Hwy 65, Soderville, MN 55304  
-✉ sodervilleinc@hotmail.com
 
 Certified staff: David N Braastad, Randy L Braastad  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  

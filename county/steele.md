@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Bishop Excavating Inc
 
 8043 158th St SE, Blooming Prairie, MN 55917  
-✉ ben@bishopexcavating.com
 
 Certified staff: Benjamin G Bishop, Jason C Peck  
 Also licensed: Designer, Installer, Pipelayer  
@@ -46,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Don Loken Drainage Inc
 
 3695 Hoffman Dr NW, Owatonna, MN 55060  
-✉ lokenexcavation74@gmail.com
 
 Certified staff: Dallas D Loken, Donald O Loken, Scott S McGinley  
 Also licensed: Designer, Installer, Pipelayer  

@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Ohm Excavating LLC
 
 PO Box 273, Audubon, MN 56511  
-✉ chris@ohmexcavating.com
 
 Certified staff: Chris M Ohm, Olivia G Ohm  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Ohm Septic Design & Inspection LLC
 
 PO Box 273, Audubon, MN 56511  
-✉ chris@ohmexcavating.com
 
 Certified staff: Chris M Ohm, Olivia G Ohm  
 Also licensed: Designer, Maintainer, Service provider  
@@ -47,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Renner Excavating LLC
 
 14306 County Hwy 11, Audubon, MN 56511  
-✉ rjrenner@loretel.net
 
 Certified staff: Rick A Renner  
 Also licensed: Designer, Installer, Pipelayer  
@@ -59,7 +56,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### A1 Septic Service and Excavating LLC
 
 308 Shorewood Cir, Detroit Lakes, MN 56501  
-✉ A1SepticServicesLLC@gmail.com
 
 Certified staff: Patricia M Stock  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
@@ -71,7 +67,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Hough Inc of Detroit Lakes
 
 PO Box 2, Detroit Lakes, MN 56502  
-✉ m.hough@houghinc.com
 
 Certified staff: Michael G Hough  
 Also licensed: Designer, Installer, Pipelayer  
@@ -83,7 +78,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Stenger Excavating LLC
 
 35295 State Hwy 34, Detroit Lakes, MN 56501  
-✉ steng\_sue@hotmail.com
 
 Certified staff: Christopher L Stenger, Timothy L Stenger  
 Also licensed: Designer, Installer, Pipelayer  
@@ -95,7 +89,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Vareberg Backhoe Services
 
 19458 US Hwy 59, Detroit Lakes, MN 56501  
-✉ richardvareberg@hotmail.com
 
 Certified staff: Richard A Vareberg  
 Also licensed: Designer, Installer, Pipelayer  
@@ -107,7 +100,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### JenCo Services, LLC
 
 30694 137th St, Frazee, MN 56544  
-✉ jenco.services.mn@gmail.com
 
 Certified staff: James R Piper, Torey A Sonnenberg  
 Also licensed: Designer  
@@ -119,7 +111,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Cubed B LLC
 
 13248 US Hwy 10, Lake Park, MN 56554  
-✉ brant.bigger@gmail.com
 
 Certified staff: Brant B Bigger  
 Also licensed: Designer, Service provider  
@@ -131,7 +122,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Deweys Septic Service LLC
 
 13384 County Hwy 4, Lake Park, MN 56554  
-✉ tdsmith168@yahoo.com
 
 Certified staff: David L Ohm, Timothy D Smith  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
@@ -143,7 +133,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Racer Construction Inc
 
 26299 Eagle Bay Ave, Osage, MN 56570  
-✉ dozer\_man20@yahoo.com
 
 Certified staff: Jody A Yliniemi, Joshua A Yliniemi, Mason K Yliniemi  
 Also licensed: Designer, Installer, Pipelayer  
@@ -155,7 +144,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Winterberger Inspections
 
 24685 Washington Dr, Osage, MN 56570  
-✉ winterberger@arvig.net
 
 Certified staff: Alan Winterberger  
 Also licensed: Designer  
@@ -167,7 +155,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Darryl Bergstrom Backhoe Services
 
 36554 SW Height Of Land Dr, Rochert, MN 56578  
-✉ drbergstrom@live.com
 
 Certified staff: Darryl W Bergstrom  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  

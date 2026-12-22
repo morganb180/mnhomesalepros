@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Jed Smith Excavating and Septic LLC
 
 1502 Gunflint Trl, Grand Marais, MN 55604  
-✉ jed@jedsmithexcavating.com
 
 Certified staff: Jason R Donek, Jedidiah M Smith  
 Also licensed: Designer, Installer, Service provider, Pipelayer  

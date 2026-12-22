@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Bruce Bucknell Construction, Inc.
 
 31901 770th Ave, Racine, MN 55967  
-✉ bbconstruction8830@gmail.com
 
 Certified staff: Bruce E Bucknell, Todd E Bucknell  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Eric Boe and Sons LLC
 
 16173 620th Ave, Rose Creek, MN 55970  
-✉ ericboe16@hotmail.com
 
 Certified staff: Eric R Boe  
 Also licensed: Designer, Installer, Pipelayer  
@@ -47,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Bustad Dozing & Excavating Inc.
 
 16790 720th Ave, Taopi, MN 55977  
-✉ bustaddozing@gmail.com
 
 Certified staff: Benjamin S Hoth, Terry L Petersen  
 Also licensed: Designer, Installer, Pipelayer  

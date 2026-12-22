@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Wilke Environmental & Logistics LLC
 
 1365 320th St, Bellingham, MN 56212  
-✉ darrenwilke@ymail.com
 
 Certified staff: Darren L Wilke  
 Also licensed: Designer  

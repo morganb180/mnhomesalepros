@@ -34,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Ferrell Excavating Inc
 
 11151 Hollister Ave NW, Maple Lake, MN 55358  
-✉ chrisferrellmn@yahoo.com
 
 Certified staff: Christopher H Ferrell  
 Also licensed: Designer, Installer, Pipelayer  
@@ -46,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Minnesota Geotechnical Services, LLC
 
 PO Box 771, Maple Lake, MN 55358  
-✉ mngeoserv@gmail.com
 
 Certified staff: Mark J Hayes  
 Also licensed: Designer, Service provider  
@@ -58,7 +56,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Schirmers Percolation Testing, Inc
 
 951 Katydid Ln NE, Saint Michael, MN 55376  
-✉ sptesting.wastewater@comcast.net
 
 Certified staff: Steven B Schirmers  
 Also licensed: Designer  

@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### I-90 Well Drilling
 
 910 E 2nd St, Blue Earth, MN 56013  
-✉ doug@garlickswater.com
 
 Certified staff: Charles O Garlick, Dexter M Prechel, Doug G Garlick, Jacob E Koestler  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  

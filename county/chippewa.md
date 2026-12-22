@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Jeff's Septic Solutions, LLC
 
 PO Box 484, Clara City, MN 56222  
-✉ jeffs.septicsolutions@gmail.com
 
 Certified staff: Jeffrey J Johnson  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Kidrowski Enterprises LLC
 
 12030 10th St NE, Clara City, MN 56222  
-✉ fkidro@hcinet.net
 
 Certified staff: Larry R Kidrowski  
 Also licensed: Designer, Installer, Pipelayer  
@@ -47,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Bonnema Excavating
 
 186 Hwy 23 SE, Raymond, MN 56282  
-✉ peter@bonnx.com
 
 Certified staff: Brian E Palmquist, Jeffrey J Johnson, Michael R Schmidt, Peter D Bonnema, Steven J Rolla  
 Also licensed: Designer, Installer, Service provider, Pipelayer  

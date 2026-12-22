@@ -34,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Altra Onsite Services LLC
 
 32302 136th St NW, Princeton, MN 55371  
-✉ ericotte@septiccheck.com
 
 Certified staff: Eric W Otte  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
@@ -46,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Rum River Construction Consultants
 
 32134 111 1/2 St, Princeton, MN 55371  
-✉ Andy@rumrivercc.com
 
 Certified staff: Andrew J Schreder, Benjamin J Polgreen, Dean D Becker, Joseph J Gohman, Mark D Peterson  
 License L4036, expires 2028-12-06 · bonded, insured  
@@ -57,7 +55,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Angela Busse
 
 10600 26th St SE, Saint Cloud, MN 56304  
-✉ angelaannettebusse@gmail.com
 
 Certified staff: Angela A Busse  
 Also licensed: Designer, Installer, Pipelayer  
@@ -69,7 +66,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Clints Excavating LLC
 
 8972 27th St SE, Saint Cloud, MN 56304  
-✉ snowplowed@aol.com
 
 Certified staff: Clint J Schendzielos  
 Also licensed: Designer, Installer, Pipelayer  
@@ -81,7 +77,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Granite City Environmental, LLC
 
 PO Box 1382, Saint Cloud, MN 56302  
-✉ clint@granitecityenv.com
 
 Certified staff: Clinton D Jordahl PG  
 Also licensed: Designer, Service provider  
@@ -93,7 +88,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Pauls Excavating LLC
 
 989 60th Ave SE, Saint Cloud, MN 56304  
-✉ wally97275@yahoo.com
 
 Certified staff: Paul L Wolter  
 Also licensed: Designer, Installer, Pipelayer  
@@ -105,7 +99,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Prom Excavating LLC
 
 950 55th Ave SE, Saint Cloud, MN 56304  
-✉ promexc@live.com
 
 Certified staff: Charles D Prom  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
@@ -117,7 +110,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Progressive Onsite Septic LLC
 
 25713 4th St W Apt 312, Zimmerman, MN 55398  
-✉ bill@pos-mn.com
 
 Certified staff: William G Hetzler  
 Also licensed: Designer  
@@ -129,7 +121,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Sota Earth Works LLC
 
 27856 142nd St NW, Zimmerman, MN 55398  
-✉ jaymjohnson1987@gmail.com
 
 Certified staff: Jay M Johnson  
 Also licensed: Installer, Pipelayer  
@@ -141,7 +132,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Steinbrecher Companies Inc
 
 13792 247th Ave NW, Zimmerman, MN 55398  
-✉ kari@steinbrechercompanies.com
 
 Certified staff: Abigail M Steinbrecher-Peterson, Donovan J Gilson, James M Martineau, John C Martineau, Shane M Steinbrecher  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
@@ -153,7 +143,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### TW Hauling and Excavating, Inc.
 
 27930 96th St NW, Zimmerman, MN 55398  
-✉ TWHaulingandexcavatinginc@gmail.com
 
 Certified staff: Eric P Beutler, Michael R Leverty Jr  
 Also licensed: Designer, Installer, Pipelayer  

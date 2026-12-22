@@ -34,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Horner Plumbing & Excavation Inc
 
 57699 330th St, Warroad, MN 56763  
-✉ hplumbing@wiktel.com
 
 Certified staff: Ben B Tesmer, Loren F Horner  
 Also licensed: Designer, Installer, Pipelayer  

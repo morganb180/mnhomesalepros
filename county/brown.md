@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Searles Well Drilling Inc
 
 13035 County Rd 25, New Ulm, MN 56073  
-✉ seth@newulmtel.net
 
 Certified staff: Alan G Sellner, Donald A Schaefer Jr, Glen D Schilling, Seth L Schaefer  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Heiderscheidt Digging Inc
 
 730 3rd Ave NE, Sleepy Eye, MN 56085  
-✉ heiderscheidtdig@sleepyeyetel.net
 
 Certified staff: Lucas T Heiderscheidt, Max L Heiderscheidt, Terry L Heiderscheidt, Todd M Heiderscheidt  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
@@ -47,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Baier Construction Inc
 
 40454 US Hwy 14, Springfield, MN 56087  
-✉ baierra@newulmtel.net
 
 Certified staff: Brent M Lang, Randy S Baier  
 Also licensed: Designer, Installer, Pipelayer  

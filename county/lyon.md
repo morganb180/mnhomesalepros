@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Enviro Pump Plus
 
 PO Box 393, Balaton, MN 56115  
-✉ kelly@enviro-pump.com
 
 Certified staff: Dylan J Fricke, Jay W Fricke, Levi J Steenhoven  
 Also licensed: Maintainer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Heartland Mechanical Inc
 
 1001 Spink Lake Ave, Balaton, MN 56115  
-✉ mitchell.holm@outlook.com
 
 Certified staff: Mitch A Holm  
 Also licensed: Designer, Installer, Pipelayer  

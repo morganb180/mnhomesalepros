@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### P & L Excavating LLC
 
 78782 255th St, Albert Lea, MN 56007  
-✉ office@pandlexcavating.com
 
 Certified staff: Kyle J Ladlie, Zachary P Hansen  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Precision Septic Services LLC
 
 65497 170th St, Alden, MN 56009  
-✉ DougPSSLLC@wctatel.net
 
 Certified staff: Doug S Kuethe  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -47,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Loverink Drainage Inc
 
 200 Zyder Zee Ave, Hollandale, MN 56045  
-✉ loverink4@gmail.com
 
 Certified staff: Lee B Loverink  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  

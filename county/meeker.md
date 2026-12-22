@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Hjerpe Contracting Inc
 
 PO Box 517, Hutchinson, MN 55350  
-✉ bobs@hjerpecontracting.com
 
 Certified staff: Benjamin K Hjerpe, Robert A Schlueter  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  

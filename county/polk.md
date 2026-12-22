@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Great Northern Septic, LLC
 
 28544 160th Ave SW, Crookston, MN 56716  
-✉ maygra4263@gmail.com
 
 Certified staff: Brandon J Maygra  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Hensch's Septic Services LLC
 
 29808 270th St SW, Crookston, MN 56716  
-✉ dylanhensch14@hotmail.com
 
 Certified staff: Dylan R Hensch  
 Also licensed: Designer  
@@ -47,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Hedlund Backhoe Service
 
 235 Riverside Ave NE, McIntosh, MN 56556  
-✉ hedlundbackhoe1@gmail.com
 
 Certified staff: Angel L Hedlund, Shawn A Hedlund  
 Also licensed: Designer, Installer, Pipelayer  

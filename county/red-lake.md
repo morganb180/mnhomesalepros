@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### DBS Backhoe and Excavation Services, LLC
 
 PO Box 96, Brooks, MN 56715  
-✉ wade.delage2013@gmail.com
 
 Certified staff: Wade R Delage  
 Also licensed: Designer, Installer, Pipelayer  

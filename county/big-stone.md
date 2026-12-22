@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Hillman Brothers Incorporated
 
 68393 430th St, Odessa, MN 56276  
-✉ hillmanbrosexcavating@yahoo.com
 
 Certified staff: Duane D Hillman  
 Also licensed: Designer, Installer, Pipelayer  

@@ -34,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Bob's Lakeside Septic
 
 26720 State Hwy 78, Battle Lake, MN 56515  
-✉ lakesideseptic@arvig.net
 
 Certified staff: Jerame J Tysdal  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -46,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Barry Excavating Inc
 
 33330 County Hwy 35, Dent, MN 56528  
-✉ barryx@prtel.com
 
 Certified staff: Laremie J Barry Sr  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
@@ -58,7 +56,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Stoll Inspections, Inc.
 
 33377 Vics Beach Rd, Dent, MN 56528  
-✉ pstoll93@hotmail.com
 
 Certified staff: Phil J Stoll  
 License L2982, expires 2027-06-29 · bonded, insured  
@@ -69,7 +66,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Crescent Septic Services LLC
 
 209 S Niggeler St, Elizabeth, MN 56533  
-✉ peter.r.johnson70@gmail.com
 
 Certified staff: Jessica L Johnson, Peter R Johnson  
 Also licensed: Designer, Service provider  
@@ -81,7 +77,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Roisum LLC
 
 19368 County Hwy 24, Erhard, MN 56534  
-✉ trevor.roisum@gmail.com
 
 Certified staff: Trevor W Roisum  
 Also licensed: Designer, Installer, Pipelayer  
@@ -93,7 +88,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Schueller's Septic Solutions, LLC
 
 24745 225th Ave, Fergus Falls, MN 56537  
-✉ billschueller@gmail.com
 
 Certified staff: Bill J Schueller  
 Also licensed: Designer  
@@ -105,7 +99,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Bob's Septic Service
 
 51499 County Rd 134, Henning, MN 56551  
-✉ rarokes@gmail.com
 
 Certified staff: Robert A Rokes  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
@@ -117,7 +110,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Brogard Plumbing Heating and Excavating Inc
 
 PO Box 336, Henning, MN 56551  
-✉ brogardplbg@hotmail.com
 
 Certified staff: Brian R Brogard  
 Also licensed: Designer, Installer, Pipelayer  
@@ -129,7 +121,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Ross Seifert Septic Service, LLC
 
 47000 180th Ave, Pelican Rapids, MN 56572  
-✉ seifertseptic@gmail.com
 
 Certified staff: Andrew H Seifert, Ross W Seifert  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
@@ -141,7 +132,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Super Septic Inc of Pelican Rapids
 
 38992 183rd Ave, Pelican Rapids, MN 56572  
-✉ info@septicandexcavation.com
 
 Certified staff: Wayne D Johnson  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -153,7 +143,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Watkins Excavating
 
 29867 440th St, Vergas, MN 56587  
-✉ awatkins@eot.com
 
 Certified staff: Andrus L Watkins  
 Also licensed: Designer, Installer, Pipelayer  

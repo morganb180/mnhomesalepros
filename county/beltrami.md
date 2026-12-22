@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### A1 Backhoe & Septic Service LLC
 
 1212 Balsam Rd NW, Bemidji, MN 56601  
-✉ travis2115@icloud.com
 
 Certified staff: Travis J Yerbich  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### H & R Septic Design
 
 10727 Nature Rd NW, Bemidji, MN 56601  
-✉ kjramondo@gmail.com
 
 Certified staff: Kenneth J Ramondo PE, Peter C Hartmann PE  
 Also licensed: Designer, Service provider  
@@ -47,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### KDI Services LLC
 
 6494 Mayflower Rd NW, Bemidji, MN 56601  
-✉ septic.kdiservices@gmail.com
 
 Certified staff: Nathan P Kelley  
 Also licensed: Designer  
@@ -59,7 +56,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Karvakko Engineering, Inc.
 
 210 24th St NW Suite 100, Bemidji, MN 56601  
-✉ mike.karvakko@karvakko.com
 
 Certified staff: Keith E Kinnen  
 Also licensed: Designer  
@@ -71,7 +67,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Larson Environmental
 
 5473 Timber Ridge Dr NE, Bemidji, MN 56601  
-✉ larsonenviro@midco.net
 
 Certified staff: David A Larson PSS  
 Also licensed: Designer  
@@ -83,7 +78,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Bemidji Sewer & Waterworks Inc.
 
 23760 Pass Rd NE, Hines, MN 56647  
-✉ bswseptic@yahoo.com
 
 Certified staff: John R Henry III  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
@@ -95,7 +89,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Karl Dobmeier
 
 21440 Hines Rd NE, Hines, MN 56647  
-✉ karld@paulbunyan.net
 
 Certified staff: Karl S Dobmeier, Logan W Dobmeier  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  

@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Cass Lake Sewer Service
 
 29315 470th St, Laporte, MN 56461  
-✉ clssjeff@gmail.com
 
 Certified staff: Jeff M Mellema  
 Also licensed: Designer, Installer, Pipelayer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### TBJ Plumbing LLC
 
 33455 State 200, Laporte, MN 56461  
-✉ loltim@paulbunyan.net
 
 Certified staff: Timothy B Johnson  
 Also licensed: Designer, Installer, Pipelayer  
@@ -47,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Tessa's Septic Design & Inspection LLC
 
 42554 County 45, Laporte, MN 56461  
-✉ tessashepard123@gmail.com
 
 Certified staff: Tessa J Shepard  
 Also licensed: Designer, Installer, Pipelayer  
@@ -59,7 +56,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Don Umthun
 
 PO Box 391, Nevis, MN 56467  
-✉ donumthun@hotmail.com
 
 Certified staff: Don M Umthun  
 Also licensed: Designer  

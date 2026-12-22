@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Cardinal Pumping & Drain Cleaning, Inc
 
 30146 Northwood Dr, Winona, MN 55987  
-✉ mueller.larry@yahoo.com
 
 Certified staff: Larry P Mueller  
 Also licensed: Maintainer, Service provider  

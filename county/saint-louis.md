@@ -34,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Orton Construction and Consulting LLC
 
 7182 N Dark Lake Rd, Britt, MN 55710  
-✉ jk.orton@yahoo.com
 
 Certified staff: James K Orton  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
@@ -46,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Frank Sever Dirt Works, LLC
 
 5609 Sever Rd, Chisholm, MN 55719  
-✉ severdirt@outlook.com
 
 Certified staff: Frank K Sever  
 Also licensed: Designer, Installer, Pipelayer  
@@ -58,7 +56,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Leustek Sand & Gravel Company
 
 5525 Hwy 73 N, Chisholm, MN 55719  
-✉ cjleus@yahoo.com
 
 Certified staff: Charles A Leustek  
 Also licensed: Designer, Installer, Pipelayer  
@@ -70,7 +67,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Cloquet Constructors
 
 8432 Surakka Rd, Cloquet, MN 55720  
-✉ rvukonich3@gmail.com
 
 Certified staff: Matt R Vukonich, Richard E Vukonich  
 Also licensed: Designer, Installer, Pipelayer  
@@ -82,7 +78,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Bodri Enterprises, Inc.
 
 8675 Hwy 115, Cook, MN 55723  
-✉ michaelbodri@gmail.com
 
 Certified staff: Michael S Bodri  
 Also licensed: Designer, Service provider  
@@ -94,7 +89,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### JP Dirt Work LLC
 
 9243 Armstrong Rd, Cook, MN 55723  
-✉ joepaakk@gmail.com
 
 Certified staff: Joe T Paakkonen  
 Also licensed: Designer, Installer, Pipelayer  
@@ -106,7 +100,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Viitas Excavating Inc
 
 10520 Buboltz Rd, Cook, MN 55723  
-✉ viitasexcavating@netscape.net
 
 Certified staff: Richard E Viita  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -140,7 +133,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Northern Environmental Solutions LLC
 
 3867 Sandberg Rd, Duluth, MN 55810  
-✉ aparrott004@gmail.com
 
 Certified staff: Anna L Parrott, Mike W Parrott  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
@@ -152,7 +144,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Northern Lakes Septic LLC
 
 5327 Ugstad Junction Rd, Duluth, MN 55810  
-✉ bradfurlong@hotmail.com
 
 Certified staff: Bradley J Furlong  
 Also licensed: Service provider  
@@ -164,7 +155,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Spectrum Research, Inc.
 
 211 Mygatt Ave, Duluth, MN 55803  
-✉ spectrumsoils@aol.com
 
 Certified staff: James C Balogh PSS  
 Also licensed: Designer, Service provider  
@@ -176,7 +166,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Swampthing Environmental LLC
 
 4057 Emerson Rd, Duluth, MN 55803  
-✉ mitch@swampthing.biz
 
 Certified staff: Mitchum A Johnson  
 Also licensed: Designer, Service provider  
@@ -188,7 +177,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Northern Geoseptic Inc
 
 201 E Boundary St, Ely, MN 55731  
-✉ mtheiman7@gmail.com
 
 Certified staff: Michael T Heiman  
 Also licensed: Designer, Service provider  
@@ -200,7 +188,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### A1 Services Inc
 
 2715 Hwy 37, Eveleth, MN 55734  
-✉ james@a1servicesmn.com
 
 Certified staff: James A Bertucci, James E Bertucci  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -212,7 +199,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Bougalis Construction Inc
 
 800 Greyhound Blvd, Hibbing, MN 55746  
-✉ nick@bougalisinc.com
 
 Certified staff: Christopher G Bougalis, Nickolas G Bougalis  
 Also licensed: Designer, Installer, Pipelayer  
@@ -224,7 +210,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Emerging Technical Group Inc
 
 3024 Anderson Rd, Hibbing, MN 55746  
-✉ etginctim@yahoo.com
 
 Certified staff: Timothy A Warzecha  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
@@ -236,7 +221,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### JBN Inc
 
 8842 Hwy 37, Iron, MN 55751  
-✉ jbninc@gmail.com
 
 Certified staff: Bradley J Nygaard  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
@@ -248,7 +232,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### J C Design
 
 8783 Iron Junction Rd, Iron Junction, MN 55751  
-✉ janetcoon2019@gmail.com
 
 Certified staff: Janet K Coon  
 Also licensed: Designer  
@@ -260,7 +243,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### CJ Septic and Repair LLC
 
 208 6th Ave, Proctor, MN 55810  
-✉ skibickicindy@yahoo.com
 
 Certified staff: Cindy J Skibicki  
 Also licensed: Service provider  
@@ -272,7 +254,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### MATRIX Soils and Systems, Inc.
 
 3990 Fairview Rd, Rice Lake, MN 55803  
-✉ rwwhitmyer.matrixss@charter.net
 
 Certified staff: Robert W Whitmyer PSS  
 Also licensed: Designer, Service provider  
@@ -284,7 +265,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### DeCaigny Excavating Inc
 
 PO Box 100, Sawyer, MN 55780  
-✉ decaigny@msn.com
 
 Certified staff: Madelyn F DeCaigny, Matthew W DeCaigny  
 Also licensed: Designer, Installer, Pipelayer  
@@ -296,7 +276,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Jeff Schanche
 
 12570 E Rd, Side Lake, MN 55781  
-✉ jws.vei@gmail.com
 
 Certified staff: Jeffrey W Schanche  
 Also licensed: Designer  

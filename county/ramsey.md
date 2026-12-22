@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Woodland Engineering
 
 1725 Larpenteur Ave E, Maplewood, MN 55109  
-✉ gusta002@umn.edu
 
 Certified staff: David M Gustafson PE  
 Also licensed: Designer, Service provider  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Sightline Septic L.L.C.
 
 1250 12th Ave NW, New Brighton, MN 55112  
-✉ carymac02@aol.com
 
 Certified staff: Cary C McCollor  
 License L4390, expires 2026-10-22 · bonded, insured  
@@ -46,7 +44,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Kloeppner Services & Designs LLC
 
 3540 Lexington Ave N Suite 203, Shoreview, MN 55126  
-✉ jesse@ksd-mn.com
 
 Certified staff: Jesse J Kloeppner  
 Also licensed: Designer, Service provider  
@@ -58,7 +55,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Short-Elliott-Hendrickson Inc
 
 3535 Vadnais Center Dr, Vadnais Heights, MN 55110  
-✉ bkavitz@sehinc.com
 
 Certified staff: Brent J Kavitz PE  
 Also licensed: Designer, Service provider  
@@ -70,7 +66,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Ed Eklin Septic System Design & Inspection LLC
 
 2303 County Rd F E, White Bear Lake, MN 55110  
-✉ zeklins@gmail.com
 
 Certified staff: Edwin E Eklin  
 Also licensed: Designer  

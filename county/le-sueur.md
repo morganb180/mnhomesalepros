@@ -34,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Wagner Septic Services
 
 26871 State Hwy 99, Cleveland, MN 56017  
-✉ brianwagner3@aol.com
 
 Certified staff: Brian G Wagner  
 Also licensed: Designer, Installer, Pipelayer  
@@ -46,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### James Bros Construction Inc
 
 PO Box 59, Elysian, MN 56028  
-✉ teri@jamesbrosconstruction.com
 
 Certified staff: Jacob D James, Justin W James, Shawn R Green, Stacey E Feser, Thomas M Thelemann  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -58,7 +56,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### R. T. Excavating & Services, Inc.
 
 20139 Lexington Rd, Le Center, MN 56057  
-✉ rtexcavating@frontiernet.net
 
 Certified staff: Randy D Trnka  
 Also licensed: Designer, Installer, Pipelayer  
@@ -70,7 +67,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Selly Excavating Inc
 
 525 W Derrynane St, Le Center, MN 56057  
-✉ brianwagner3@aol.com
 
 Certified staff: Brian G Wagner  
 Also licensed: Designer, Installer, Pipelayer  
@@ -82,7 +78,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Burns Construction Inc
 
 25362 320th St, Le Sueur, MN 56058  
-✉ burnsconstructioninc@gmail.com
 
 Certified staff: Jon J Burns, Peter R Burns, Robert J Burns, Stacey E Feser  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
@@ -94,7 +89,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Advanced Septic Solutions, Inc.
 
 36180 183rd Ave, Montgomery, MN 56069  
-✉ rynd1686@gmail.com
 
 Certified staff: Andrew R Rynda, Benjamin T Rynda  
 Also licensed: Designer, Installer, Service provider, Pipelayer  

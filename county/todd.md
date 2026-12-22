@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Horseshoe Septic Service
 
 31525 Killdeer Dr, Browerville, MN 56438  
-✉ rpbetsinger@gmail.com
 
 Certified staff: Robert P Betsinger  
 Also licensed: Maintainer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### McKelvey Septic LLC
 
 25241 County 16, Browerville, MN 56438  
-✉ kevin@mckelveyseptic.com
 
 Certified staff: Kevin L McKelvey  
 Also licensed: Designer  
@@ -47,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Statema Backhoe Service LLC
 
 29165 County 18, Browerville, MN 56438  
-✉ statemabackhoe@gmail.com
 
 Certified staff: Andrew C Statema, Steven J Statema  
 Also licensed: Designer, Installer, Pipelayer  
@@ -59,7 +56,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Chad Twardowski Excavating Inc
 
 26808 County 30, Long Prairie, MN 56347  
-✉ cgtward5@gmail.com
 
 Certified staff: Chad G Twardowski  
 Also licensed: Designer, Installer, Pipelayer  
@@ -71,7 +67,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Marcyes Excavating Incorporated
 
 25116 213th Ave, Long Prairie, MN 56347  
-✉ heather4@rea-alp.com
 
 Certified staff: Cody T Marcyes  
 Also licensed: Designer, Installer, Pipelayer  

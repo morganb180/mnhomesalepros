@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Northside Septic Service LLC
 
 1301 245th Ave NE, Bethel, MN 55005  
-✉ jcarpenter8998@yahoo.com
 
 Certified staff: Jacob C Carpenter, Kyle S Carpenter  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Boettcher Excavating and Septic LLC
 
 28995 Jodrell Dr NE, Cambridge, MN 55008  
-✉ kristie@boettcherseptic.com
 
 Certified staff: Benjamin S Boettcher, Caleb L Boettcher, Lydia K Romo, Shannon L Boettcher  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -47,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Maple Ridge Sewer Inc
 
 PO Box 72, Cambridge, MN 55008  
-✉ mapleridgesewer@gmail.com
 
 Certified staff: Richard A Weller  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -59,7 +56,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### L&R Septic, LLC
 
 PO Box 61, Dalbo, MN 55017  
-✉ outforthefall@gmail.com
 
 Certified staff: Robert F Potvin  
 Also licensed: Designer, Installer, Pipelayer  
@@ -71,7 +67,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### MJL Contracting Inc
 
 5265 269th Ave NE, Isanti, MN 55040  
-✉ mjlcontract@gmail.com
 
 Certified staff: Danielle Lang, Michael J Lang  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
@@ -83,7 +78,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Soderstrom's Sales & Service, Inc.
 
 3576 303rd Ave NW, Isanti, MN 55040  
-✉ suarro1@netzero.net
 
 Certified staff: Mark L Soderstrom  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
@@ -95,7 +89,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Total Outdoor Solutions LLC
 
 4698 269th Ave NE, Isanti, MN 55040  
-✉ eli@tosmn.com
 
 Certified staff: Elias C Giller, Michael J Jungbauer  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
@@ -107,7 +100,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Ark Septic LLC
 
 PO Box 229, Zimmerman, MN 55398  
-✉ arkseptic17@gmail.com
 
 Certified staff: Ashley R Krause  
 Also licensed: Designer, Installer, Pipelayer  

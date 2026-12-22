@@ -252,3 +252,32 @@ div.card[id]>.muted:last-child{line-height:2}div.card[id]>.muted:last-child a{di
 
 /* network-parity 2026-10-31: let the site name wrap instead of clipping on phones */
 @media (max-width:480px){.hdr .logo{font-size:.92rem;line-height:1.15;white-space:normal;min-width:0;overflow:visible}}
+
+/* mobile fixes 2026-12-22: 44px tap targets for the header Quotes button and footer links, full-width homepage secondary quote button, table scroll hint */
+@media (max-width:980px){
+  .hdr .hact .btn{min-height:44px}
+}
+@media (max-width:640px){
+  .hdr .hact .btn{min-height:44px;padding-block:.5rem}
+  .foot .flinks a{display:inline-flex;align-items:center;min-height:44px}
+  .foot .legal a{display:inline-flex;align-items:center;min-height:44px;padding-inline:2px}
+  .foot p a{display:inline-block;padding-block:.35rem}
+  .qalt{flex-direction:column;align-items:stretch}
+  .qalt .qalt-btn{display:flex;width:100%}
+  .tablewrap,.pbody table,main table{
+    background-color:#fff;
+    background-image:
+      linear-gradient(to right,#fff 40%,rgba(255,255,255,0)),
+      linear-gradient(to left,#fff 40%,rgba(255,255,255,0)),
+      linear-gradient(to right,rgba(17,24,39,.16),rgba(17,24,39,0)),
+      linear-gradient(to left,rgba(17,24,39,.16),rgba(17,24,39,0));
+    background-position:left center,right center,left center,right center;
+    background-repeat:no-repeat;
+    background-size:36px 100%,36px 100%,14px 100%,14px 100%;
+    background-attachment:local,local,scroll,scroll;
+    scrollbar-width:thin;
+    scrollbar-color:var(--line2,#d8dce2) transparent;
+  }
+  .tablewrap::-webkit-scrollbar,.pbody table::-webkit-scrollbar,main table::-webkit-scrollbar{height:6px}
+  .tablewrap::-webkit-scrollbar-thumb,.pbody table::-webkit-scrollbar-thumb,main table::-webkit-scrollbar-thumb{background:var(--line2,#d8dce2);border-radius:3px}
+}

@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Coners Septic Service
 
 43028 570th Ave, Mountain Lake, MN 56159  
-✉ alanconers@gmail.com
 
 Certified staff: Alan L Coners  
 Also licensed: Designer, Installer, Pipelayer  

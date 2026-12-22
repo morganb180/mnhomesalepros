@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Melzark Sewer & Excavation
 
 36395 Rutabaga Rd, Askov, MN 55704  
-✉ melzarksewerandexcavation@yahoo.com
 
 Certified staff: Edward B Melzark, Edward E Melzark  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
@@ -46,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### JH Inspection & Design LLC
 
 29429 Monument Rd, Brook Park, MN 55007  
-✉ j.hippen@yahoo.com
 
 Certified staff: Joel M Hippen  
 Also licensed: Designer  
@@ -58,7 +56,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### E Five Home Services LLC
 
 70332 Rhine Lake Rd, Finlayson, MN 55735  
-✉ efive.home@gmail.com
 
 Certified staff: Shawn R Eckerman  
 Also licensed: Designer  
@@ -70,7 +67,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Crooked Creek Consulting LLC
 
 53329 Barns Spring Rd, Hinckley, MN 55037  
-✉ crookedcreek63@gmail.com
 
 Certified staff: Jonathan M Nelson, Roger A Nelson  
 Also licensed: Designer, Installer, Pipelayer  
@@ -93,7 +89,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Eiffler Septic Inspection & Design
 
 49501 Sweep Ln, Hinckley, MN 55037  
-✉ emilycarlson94@gmail.com
 
 Certified staff: Emily D Eiffler  
 License L4539, expires 2027-08-10 · bonded, insured  
@@ -104,7 +99,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Ramberg Soil Consulting
 
 55535 Fairfield Ave, Pine City, MN 55063  
-✉ rambergsoilconsulting@gmail.com
 
 Certified staff: Donald J Ramberg Jr  
 Also licensed: Designer, Installer, Pipelayer  
@@ -116,7 +110,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### The Septic Doctor
 
 201 Ct Ave S, Sandstone, MN 55072  
-✉ jessicasonsteby@gmail.com
 
 Certified staff: Jessica L Sonsteby  
 Also licensed: Designer  
@@ -128,7 +121,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Precision Grade LLC
 
 19861 Denham Crossing Rd, Willow River, MN 55795  
-✉ michael@precisiongradellc.com
 
 Certified staff: Michael D Mikrot, Shawn R Eckerman  
 Also licensed: Designer, Installer, Service provider, Pipelayer  

@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### E-Z Excavating LLC
 
 1520 Maple Ave E, Mora, MN 55051  
-✉ aasepticservice@yahoo.com
 
 Certified staff: Kevin Herwig, Todd A Ball  
 Also licensed: Designer, Installer, Pipelayer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Soderstrom Septic LLC
 
 1400 Maple Ave E, Mora, MN 55051  
-✉ soderstromseptic@gmail.com
 
 Certified staff: Angela L Tvedt, Richard J Tvedt  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
@@ -47,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Elwood Design and Sewer Installation LLC
 
 1339 170th Ave, Ogilvie, MN 56358  
-✉ vernelwood@gmail.com
 
 Certified staff: Vernon R Elwood  
 Also licensed: Designer, Installer, Pipelayer  

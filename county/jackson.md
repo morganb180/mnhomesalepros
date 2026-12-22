@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### James M Jasper
 
 616 1/2 2nd St, Jackson, MN 56143  
-✉ mitchjasper@hotmail.com
 
 Certified staff: James M Jasper  
 Also licensed: Designer, Installer, Pipelayer  

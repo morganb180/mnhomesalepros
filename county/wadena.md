@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Custom Septic Inc
 
 32749 199th Ave, Menahga, MN 56464  
-✉ brad@customseptic.com
 
 Certified staff: Brad O Krotzer, Joshua D Ettesvold  
 Also licensed: Designer, Installer, Pipelayer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### L & B Excavating Inc
 
 PO Box 185, Menahga, MN 56464  
-✉ leehenry1986@gmail.com
 
 Certified staff: Lee Hendrickson  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  

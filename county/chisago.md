@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Zierke Soil Testing, LLC
 
 28587 Jeffrey Ave, Chisago City, MN 55013  
-✉ benzierke@gmail.com
 
 Certified staff: Benjamin J Zierke  
 Also licensed: Designer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### AT Septic Inspection & Design Inc
 
 49861 Government Rd, Rush City, MN 55069  
-✉ atsepticinspections@gmail.com
 
 Certified staff: Amy J Thompson  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -47,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Thompsons Sewer Service & Soil Testing Inc
 
 49861 Government Rd, Rush City, MN 55069  
-✉ pcthompson2010@hotmail.com
 
 Certified staff: Amy J Thompson, Cindy L Thompson, Gerald P Thompson, Phillip E Thompson  
 Also licensed: Designer, Maintainer, Service provider  

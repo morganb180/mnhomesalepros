@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Jennen Construction LLC
 
 9313 300th St S, Hawley, MN 56549  
-✉ jennenconstructionllc@gmail.com
 
 Certified staff: James R Jennen  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  

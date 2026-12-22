@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Lakewood Septic Services, LLC
 
 28555 Myrtle Beach Rd, Ashby, MN 56309  
-✉ tpropst6@gmail.com
 
 Certified staff: Timothy C Propst  
 Also licensed: Designer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Scott's Septic Services LLC
 
 201 Meadow Cir, Ashby, MN 56309  
-✉ scottsseptic@outlook.com
 
 Certified staff: Scott M Ellingson  
 Also licensed: Designer, Maintainer, Service provider  

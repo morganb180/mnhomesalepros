@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### M & M Contractors, LLC
 
 PO Box 70, Breckenridge, MN 56520  
-✉ miranowskimatt@yahoo.com
 
 Certified staff: Matthew J Miranowski  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  

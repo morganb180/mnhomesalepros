@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### McClure Plumbing & Heating Inc
 
 412 S Kniss Ave, Luverne, MN 56156  
-✉ mcclureph@gmail.com
 
 Certified staff: Troy A Buss  
 Also licensed: Designer, Installer, Pipelayer  

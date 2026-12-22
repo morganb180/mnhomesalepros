@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Environmental Scientific
 
 46170 120th St, Donnelly, MN 56235  
-✉ jasonkirwin@gmail.com
 
 Certified staff: Jason Kirwin  
 Also licensed: Designer  

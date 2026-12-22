@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Handyside Civil Solutions PLLC
 
 1014 300th Ave, Lengby, MN 56651  
-✉ loganhandyside3@gmail.com
 
 Certified staff: Logan A Handyside  
 Also licensed: Designer  

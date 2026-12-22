@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Hofschulte Backhoe and Septic LLC
 
 PO Box 543, Elgin, MN 55932  
-✉ tracyd21@gmail.com
 
 Certified staff: Corey J Hofschulte, Daren M Hofschulte  
 Also licensed: Designer, Installer, Pipelayer  
@@ -46,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Wabasha Septic Service
 
 16240 627th St, Kellogg, MN 55945  
-✉ danckwartlandscaping@gmail.com
 
 Certified staff: Jason L Meyer, Richard T Manthei  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
@@ -58,7 +56,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Jacobson Plumbing & Heating
 
 66791 County Rd 76, Wabasha, MN 55981  
-✉ jjacobso@wabasha.net
 
 Certified staff: Jeffrey J Jacobson  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
@@ -70,7 +67,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Manthei Complete Septic Service
 
 15511 668th St, Wabasha, MN 55981  
-✉ jmanthei8@gmail.com
 
 Certified staff: Richard T Manthei  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  

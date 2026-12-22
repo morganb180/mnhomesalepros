@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Onsite Solutions Inc.
 
 2305 E 115th St, Burnsville, MN 55337  
-✉ jason@onsitesolutionsmn.com
 
 Certified staff: Jason B Clarkin  
 Also licensed: Designer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Mulvihill Excavating Inc
 
 6830 296th St E, Cannon Falls, MN 55009  
-✉ glenn@mulvihillexcavating.com
 
 Certified staff: Glenn M Mulvihill  
 Also licensed: Designer, Installer, Pipelayer  
@@ -47,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### B's Pumping Service
 
 24483 Chippendale Ave W, Farmington, MN 55024  
-✉ mark@bspumping.com
 
 Certified staff: Mark D Smith, Ronald A Smith  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -59,7 +56,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Beaver Creek Companies Inc.
 
 7226 235th St W, Farmington, MN 55024  
-✉ markceminsky@beavercreekco.com
 
 Certified staff: Mark A Ceminsky  
 License L4339, expires 2029-10-02 · bonded, insured  
@@ -70,7 +66,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Sauber Plumbing & Heating Co
 
 100 Third St, Farmington, MN 55024  
-✉ jerry@sauber.us
 
 Certified staff: Jerome E Sauber  
 Also licensed: Designer, Installer, Pipelayer  
@@ -82,7 +77,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Kleist Construction Management LLC
 
 10215 230th St E, Hastings, MN 55033  
-✉ kleistcmllc@gmail.com
 
 Certified staff: Stephen D Kleist  
 License L4490, expires 2029-02-26 · bonded, insured  
@@ -93,7 +87,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### ATB Professional Services, LLC
 
 7505 320th St W, Northfield, MN 55057  
-✉ tom.wirtzfeld@icloud.com
 
 Certified staff: Thomas F Wirtzfeld  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -105,7 +98,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Minnesota Septic Inspection
 
 29137 Northfield Blvd, Randolph, MN 55065  
-✉ volkertsheldon@gmail.com
 
 Certified staff: Sheldon S Volkert  
 License L4289, expires 2027-04-06 · bonded, insured  
@@ -116,7 +108,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Benson Septic Service
 
 18070 218th St E, Welch, MN 55089  
-✉ rogerwbenson@embarqmail.com
 
 Certified staff: Roger W Benson  
 Also licensed: Designer, Installer, Service provider, Pipelayer  

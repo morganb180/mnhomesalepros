@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### A-1 Precision Pumping, Inc.
 
 7575 Butterfield Valley Rd, Hokah, MN 55941  
-✉ precision\_pumping@hotmail.com
 
 Certified staff: Chase T Munson  
 Also licensed: Designer, Maintainer, Service provider  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### C Nelson Septic LLC
 
 9211 County Rd 10, Houston, MN 55943  
-✉ cnelsonseptic@goacentek.net
 
 Certified staff: Chance G Nelson  
 Also licensed: Designer, Installer, Pipelayer  
@@ -47,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Jake Wieser Construction, Inc.
 
 7750 T. T. Rd, Houston, MN 55943  
-✉ holly@wieserseptic.com
 
 Certified staff: Holly A Wieser, Leonard W Wieser Jr  
 Also licensed: Designer, Installer, Pipelayer  
@@ -59,7 +56,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Septic Pros
 
 5266 Tschumper Rd, La Crescent, MN 55947  
-✉ jeffreyjerue@yahoo.com
 
 Certified staff: Jeffrey A Jerue  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  

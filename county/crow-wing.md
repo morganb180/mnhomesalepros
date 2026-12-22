@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### 218 Septic LLC
 
 6585 Wetherbee Rd, Brainerd, MN 56401  
-✉ 218septic@gmail.com
 
 Certified staff: Raini A Kohl  
 Also licensed: Designer  
@@ -46,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Brummer Septic LLC
 
 14650 Agate Ridge Rd, Brainerd, MN 56401  
-✉ brummerseptic@gmail.com
 
 Certified staff: Jeffrey G Brummer  
 Also licensed: Designer  
@@ -58,7 +56,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Maschler Septic Consultants
 
 16333 County Rd 142, Brainerd, MN 56401  
-✉ lamaschler@gmail.com
 
 Certified staff: Daniel W Maschler, Kaos W Maschler, LouAnn Maschler  
 Also licensed: Designer, Installer, Pipelayer  
@@ -70,7 +67,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Lakes Area Septic LLC
 
 37753 Ox Lake Landing, Crosslake, MN 56442  
-✉ amy.wannebo@gmail.com
 
 Certified staff: Amy A Wannebo, Seth R Wannebo  
 Also licensed: Designer  
@@ -82,7 +78,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Antonsen Excavating Inc
 
 17633 State Hwy 6, Deerwood, MN 56444  
-✉ moryant@charter.net
 
 Certified staff: Thomas L Antonsen  
 Also licensed: Designer, Installer, Pipelayer  
@@ -94,7 +89,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Borden Excavating Inc
 
 13110 Borden Rd, Merrifield, MN 56465  
-✉ mcborden@brainerd.net
 
 Certified staff: Matthew T Borden  
 Also licensed: Designer, Installer, Pipelayer  
@@ -106,7 +100,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Martin Joyce Septic Service Inc.
 
 27604 County Rd 3, Merrifield, MN 56465  
-✉ joycem@brainerd.net
 
 Certified staff: Carrie M Joyce, Martin J Joyce  
 Also licensed: Designer, Service provider, Pipelayer  
@@ -118,7 +111,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Pratt's Affordable Excavating Inc
 
 23069 Swan Ln, Merrifield, MN 56465  
-✉ slpratt@brainerd.net
 
 Certified staff: Shawn G Pratt  
 Also licensed: Designer, Installer, Pipelayer  
@@ -130,7 +122,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Paul Smith Contracting
 
 23571 Mollie Lake Rd, Nisswa, MN 56468  
-✉ sodking13@gmail.com
 
 Certified staff: Paul J Smith  
 Also licensed: Designer, Installer, Pipelayer  
@@ -142,7 +133,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Underground Designs LLC
 
 10199 Ossawinnamakee Rd, Pequot Lakes, MN 56472  
-✉ sethgravdahl@gmail.com
 
 Certified staff: Seth A Gravdahl  
 Also licensed: Designer, Installer, Pipelayer  

@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Duane Radtke
 
 1600 8th Ave SW, Hutchinson, MN 55350  
-✉ radtke1@mediacombb.net
 
 Certified staff: Brent M Radtke, Duane M Radtke  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Mid MN Septic Services
 
 22517 Tagus Ave, Hutchinson, MN 55350  
-✉ bcassens14@gmail.com
 
 Certified staff: Austin D Dettman, Brandon B Cassens, Dale J Brenhaug, Robert R Billiet  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -47,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Chip's Septic Service, LLC
 
 16762 Babcock Ave, Lester Prairie, MN 55354  
-✉ chipseptic@gmail.com
 
 Certified staff: James S Schilling, Pernel J Hentges  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  

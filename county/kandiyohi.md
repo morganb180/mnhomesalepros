@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Ziemer Home & Septic Inspection LLC
 
 24406 10th St NE, Belgrade, MN 56312  
-✉ ziemerhomeandseptic@gmail.com
 
 Certified staff: Justin B Ziemer  
 Also licensed: Designer, Installer, Pipelayer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Kandi-Lake Excavating, Inc.
 
 6120 126th Ave SE, Lake Lillian, MN 56253  
-✉ makemomhappy@yahoo.com
 
 Certified staff: Bryan J Peters, David L Fladung, Kurt W Garberich  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -47,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Advanced Property Inspection Inc
 
 604 4th Ave SW, New London, MN 56273  
-✉ oakridgeconstruction@tds.net
 
 Certified staff: Aaron D Thompson, Jason A Long  
 Also licensed: Designer  
@@ -59,7 +56,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Efficient Septic Pumping & Drain Cleaning, Inc
 
 604 4th Ave SW, New London, MN 56273  
-✉ oakridgeconstruction@tds.net
 
 Certified staff: Jason A Long, Jason L Ogdahl, Spencer M Johnson  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
@@ -71,7 +67,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Oakridge Construction Inc
 
 604 4th Ave SW, New London, MN 56273  
-✉ oakridgeconstruction@tds.net
 
 Certified staff: Jason A Long  
 Also licensed: Designer, Installer, Pipelayer  
@@ -83,7 +78,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### A & T Septic and Excavating Services Inc
 
 307 Lake Ave S, Spicer, MN 56288  
-✉ aaron@atseptic.com
 
 Certified staff: Aaron D Thompson, Tim I Kinney  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -95,7 +89,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Bollig, Inc.
 
 1700 Technology Dr NE Suite 124, Willmar, MN 56201  
-✉ bbollig@bollig-engineering.com
 
 Certified staff: Brian F Bollig PE  
 Also licensed: Designer  

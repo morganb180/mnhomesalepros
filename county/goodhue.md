@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Environmental Design Group Inc
 
 30581 Wild Turkey Ct, Frontenac, MN 55026  
-✉ septicandwell@gmail.com
 
 Certified staff: Chris A Bosshart, Ryan M Langhans  
 Also licensed: Designer, Service provider  
@@ -46,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Voight Electric & Construction Inc
 
 32977 County 7 Blvd, Goodhue, MN 55027  
-✉ voightelectric@sleepyeyetel.net
 
 Certified staff: Daniel J Voight  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
@@ -58,7 +56,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### MJS of Red Wing Inc
 
 PO Box 46, Red Wing, MN 55066  
-✉ mjsofredwing@yahoo.com
 
 Certified staff: David F Klair, Debbie J Kull, James K Kull, Larry S Kull  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
@@ -70,7 +67,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### EcoSense Septic Services, LLC
 
 32075 County 7 Blvd, Welch, MN 55089  
-✉ ecosenseseptic@gmail.com
 
 Certified staff: Montana D Sense  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  

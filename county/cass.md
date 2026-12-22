@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Northland Septic Maintenance Inc
 
 4207 16th St NW, Backus, MN 56435  
-✉ northlandseptic@tds.net
 
 Certified staff: Brett C Timmons, Jeremiah J McMillen, Rick J Smith, Scott A Rude, Tanner J Smith  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Top Notch Septic LLC
 
 303 King St N, Backus, MN 56435  
-✉ nickswenson35@gmail.com
 
 Certified staff: Nickolas D Swenson  
 Also licensed: Designer, Installer, Pipelayer  
@@ -58,7 +56,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Shafer Excavating
 
 3109 State Hwy 371 NW, Hackensack, MN 56452  
-✉ septologist@gmail.com
 
 Certified staff: Devon Shafer Jr  
 Also licensed: Designer, Installer, Pipelayer  
@@ -70,7 +67,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Slick Nick Septic LLC
 
 3342 County 45 NW, Hackensack, MN 56452  
-✉ nick@septicmn.com
 
 Certified staff: Aaron P Finke, Nick Neuman  
 Also licensed: Designer, Service provider  
@@ -82,7 +78,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### SCC LLC
 
 PO Box 46, Longville, MN 56655  
-✉ Will@stoneseptic.com
 
 Certified staff: William L Stone  
 Also licensed: Designer, Installer, Pipelayer  
@@ -94,7 +89,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### PHB Excavating LLC
 
 11865 79th Ave SW, Motley, MN 56466  
-✉ phbjerga@hotmail.com
 
 Certified staff: Philip H Bjerga  
 Also licensed: Designer, Installer, Pipelayer  
@@ -106,7 +100,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Tri-County Septic Inspections
 
 10851 65th Ave SW, Motley, MN 56466  
-✉ gregkossan@gmail.com
 
 Certified staff: Gregory H Kossan  
 License L2776, expires 2027-09-13 · bonded, insured  
@@ -117,7 +110,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Cass County Construction Corp
 
 PO Box 74, Outing, MN 56662  
-✉ ccconst@brainerd.net
 
 Certified staff: Andrew D Switzer, Daniel C Switzer  
 Also licensed: Designer, Installer, Pipelayer  
@@ -139,7 +131,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### April Thompson
 
 1365 12th St SW, Pine River, MN 56474  
-✉ adwilkus@gmail.com
 
 Certified staff: April D Thompson  
 License L4433, expires 2027-04-04 · bonded, insured  
@@ -150,7 +141,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Al Nystrom Construction LLC
 
 PO Box 354, Remer, MN 56672  
-✉ atnystrom@msn.com
 
 Certified staff: Alan C Nystrom, Eli J Nystrom  
 Also licensed: Designer, Installer, Pipelayer  
@@ -162,7 +152,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Aletto Onsite/Design
 
 8312 Sautbine Rd NW, Walker, MN 56484  
-✉ alettoonsite1@hotmail.com
 
 Certified staff: Edward C Aletto  
 Also licensed: Designer  
@@ -174,7 +163,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Winter Septic LLC
 
 PO Box 51, Walker, MN 56484  
-✉ winterseptic@outlook.com
 
 Certified staff: Scott E Winter  
 Also licensed: Designer  

@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Midwest Sewer Services
 
 6616 Indian Wells Trail, Grant, MN 55110  
-✉ Brian@midwestsoiltesting.com
 
 Certified staff: Brian L Humpal, Christopher R Uebe, Vincent W Humpal  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### SS Septic Solutions LLC
 
 14845 113th St S, Hastings, MN 55033  
-✉ sssepticsolutions@gmail.com
 
 Certified staff: Shelley L Schlomka  
 Also licensed: Designer, Installer, Pipelayer  
@@ -47,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### David R. Brown
 
 PO Box 251026, Woodbury, MN 55125  
-✉ drufusb1@yahoo.com
 
 Certified staff: David R Brown  
 Also licensed: Designer  

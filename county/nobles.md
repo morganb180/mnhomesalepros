@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Mikes Mini Excavating, Inc
 
 31344 130th St, Fulda, MN 56131  
-✉ mikesminiex@yahoo.com
 
 Certified staff: Michael D Fogelman  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  

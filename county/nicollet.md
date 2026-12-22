@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### County Line Excavating LLC
 
 46445 350th St, Gaylord, MN 55334  
-✉ sssschott@icloud.com
 
 Certified staff: Peter D Otterness, Spencer J Schott  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Lafayette Excavating Inc
 
 PO Box 204, Lafayette, MN 56054  
-✉ lafayetteexcavating@hotmail.com
 
 Certified staff: Daniel B Reinhart, Harold A Reinhart, Kevin A Reinhart, Randy B Reinhart  
 Also licensed: Designer, Installer, Pipelayer  

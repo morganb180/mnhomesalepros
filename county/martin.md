@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Beemer Well Drilling Inc.
 
 1988 135th St, Fairmont, MN 56031  
-✉ jasmine@beemer.us
 
 Certified staff: Christopher W Frank, Guy P Beemer, Patrick R Beemer, Richard E Danielson, Wyatt W Frank  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  

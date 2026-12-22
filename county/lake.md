@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Terra Firma
 
 6769 Leskinen Rd, Finland, MN 55603  
-✉ terra.firma.mn@gmail.com
 
 Certified staff: Scott E Robinson  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Warnecke Construction LLC
 
 4504 Lax Lake Rd, Silver Bay, MN 55614  
-✉ chase.warnecke@gmail.com
 
 Certified staff: Chase R Warnecke  
 Also licensed: Designer, Installer, Pipelayer  
@@ -47,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Haugan Construction
 
 4408 Thomas Lake Rd, Two Harbors, MN 55616  
-✉ hauganconst@lakenet.com
 
 Certified staff: Curtis A Haugan  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  

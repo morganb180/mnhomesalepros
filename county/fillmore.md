@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### VIS Plumbing & Heating Inc
 
 PO Box 322, Lanesboro, MN 55949  
-✉ visphinc@acegroup.cc
 
 Certified staff: Jon L Willford, Michael J Willford  
 Also licensed: Designer, Installer, Pipelayer  
@@ -46,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Beer Farms LLC
 
 18031 140th St, Preston, MN 55965  
-✉ rodney.beer@frontiernet.net
 
 Certified staff: K Rodney Beer, Matthew D Beer, Matthew S Fowler  
 Also licensed: Designer, Installer, Pipelayer  
@@ -58,7 +56,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Gossman Dirtwork and Septic Services LLC
 
 25350 230th St, Preston, MN 55965  
-✉ cstack115@gmail.com
 
 Certified staff: Cathy L Gossman  
 Also licensed: Designer, Installer, Pipelayer  

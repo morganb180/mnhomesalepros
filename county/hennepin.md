@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Ingleside Engineering & Construction Inc
 
 PO Box 127, Loretto, MN 55357  
-✉ tvanbeus@hotmail.com
 
 Certified staff: Brian T Van Beusekom, Theodore B Van Beusekom  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -45,7 +44,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Ende Septic Service
 
 24910 Territorial Rd, Rogers, MN 55374  
-✉ info@endeseptic.com
 
 Certified staff: Brandon B Berning, Scott L Ende, Tristan T Ende  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  

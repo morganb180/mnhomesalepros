@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### REO Enterprises LLC
 
 3451 200th Ave, Canby, MN 56220  
-✉ rolsen@co.lincoln.mn.us
 
 Certified staff: Robert E Olsen  
 Also licensed: Designer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### K L Septic
 
 1783 County Hwy 8, Tyler, MN 56178  
-✉ klseptic@gmail.com
 
 Certified staff: Kurt M Larsen  
 Also licensed: Designer, Service provider  

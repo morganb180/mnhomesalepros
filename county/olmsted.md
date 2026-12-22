@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### G G G Inc.
 
 14070 Hwy 52 SE, Chatfield, MN 55923  
-✉ geoffg@ggg.to
 
 Certified staff: Christopher M Priebe, Geoffrey G Griffin PE, Justin M Buss  
 Also licensed: Designer, Service provider  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Gopher Septic Service Inc
 
 PO Box 9280, Rochester, MN 55903  
-✉ gopherseptic@gmail.com
 
 Certified staff: Jesse M Loomis, Mark A Loomis, Patrick A Loomis  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  

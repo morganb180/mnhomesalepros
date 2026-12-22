@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### P S Excavating LLC
 
 28330 128th St, New Richland, MN 56072  
-✉ schleicher.phillip@gmail.com
 
 Certified staff: Phillip L Schleicher  
 Also licensed: Designer, Installer, Pipelayer  

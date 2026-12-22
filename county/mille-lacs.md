@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Absolute Septic Inc.
 
 12245 120th St, Milaca, MN 56353  
-✉ absoluteseptic@yahoo.com
 
 Certified staff: Cole R Earl, Dennis P Earl, Erika E Earl, Jacob D Earl  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Johnson Septic Systems & Excavating, Inc.
 
 8291 140th St, Milaca, MN 56353  
-✉ johnson.septicservice@gmail.com
 
 Certified staff: Jeremiah R Johnson  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
@@ -47,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Knapp and Sons Septic LLC
 
 13574 110th St, Milaca, MN 56353  
-✉ joe@knappandsonsseptic.com
 
 Certified staff: Johnathan J Knapp, Joseph E Knapp  
 Also licensed: Designer, Installer, Pipelayer  
@@ -59,7 +56,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Logan's Excavating Inc.
 
 16349 130th Ave, Milaca, MN 56353  
-✉ logan@logansexcavating.com
 
 Certified staff: Dillon L Hayes, Logan M Hayes  
 Also licensed: Designer, Installer, Pipelayer  
@@ -71,7 +67,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Mama T's Septic Service, LLC
 
 17188 60th Ave, Milaca, MN 56353  
-✉ tbeckstrom13@gmail.com
 
 Certified staff: Traci L Beckstrom  
 License L2615, expires 2027-09-21 · bonded, insured  
@@ -82,7 +77,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Septic Check
 
 6074 Keystone Rd, Milaca, MN 56353  
-✉ brian@septiccheck.com
 
 Certified staff: Alex C Waldowski, Brandon J Ligneel, Brian R Koski, David J Blesener, Joshua J Holm, Kyle L Wade  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -94,7 +88,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### R & R Septic
 
 11603 290th St, Onamia, MN 56359  
-✉ rstraka@hotmail.com
 
 Certified staff: Robin A Straka, Ronald C Straka  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
@@ -106,7 +99,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Rosevold Inspection Services
 
 307 7th Ave S, Princeton, MN 55371  
-✉ srosevold@hotmail.com
 
 Certified staff: Scot O Rosevold  
 Also licensed: Designer  

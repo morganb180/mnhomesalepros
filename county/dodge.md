@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Munnikhuysen Septic & Excavating LLC
 
 15494 655th St, Dodge Center, MN 55927  
-✉ munni879@gmail.com
 
 Certified staff: Jared F Munnikhuysen  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Wirth Septic Systems LLC
 
 16253 595th St, Dodge Center, MN 55927  
-✉ wirthseptic@yahoo.com
 
 Certified staff: Jeffrey A Wirth  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -47,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Harbaugh Septic LLC
 
 59775 272nd Ave, Mantorville, MN 55955  
-✉ elizabeth.harbaugh@co.dodge.mn.us
 
 Certified staff: Elizabeth A Harbaugh  
 Also licensed: Service provider  
@@ -59,7 +56,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### 5 Star Excavating LLC
 
 16967 540th St, West Concord, MN 55985  
-✉ camellingson@gmail.com
 
 Certified staff: Cameron M Ellingson  
 Also licensed: Designer, Installer, Pipelayer  
@@ -71,7 +67,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Ellingson Drainage Inc
 
 PO Box 68, West Concord, MN 55985  
-✉ jellingson@ellingsoncompanies.com
 
 Certified staff: Clint J Finne, Kevin R Gerlach, Scott C Otting  
 Also licensed: Designer, Installer, Service provider, Pipelayer  

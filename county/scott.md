@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### South Metro Septic Service
 
 117 W Main St, Belle Plaine, MN 56011  
-✉ n89t@aol.com
 
 Certified staff: Donald J Savage  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Bohn Well Drilling Company
 
 18190 Dairy Ln Suite 101, Jordan, MN 55352  
-✉ info@bohnwell.com
 
 Certified staff: Charles M Bohn, Joey E Menden  
 Also licensed: Designer, Installer, Pipelayer  
@@ -47,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Westman Guenther Septic Services LLC
 
 1205 Butterfly Ln, Jordan, MN 55352  
-✉ markwestman00@gmail.com
 
 Certified staff: David J Guenther, Mark D Westman  
 Also licensed: Designer, Service provider  
@@ -59,7 +56,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### McKinley Sewer Service
 
 16961 Mushtown Rd, Prior Lake, MN 55372  
-✉ mckinleysewer@gmail.com
 
 Certified staff: Matthew M McKinley  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
@@ -71,7 +67,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Blackwater Systems
 
 646 Roundhouse St, Shakopee, MN 55379  
-✉ bdmatter@outlook.com
 
 Certified staff: Brent D Matter  
 Also licensed: Designer  

@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Walker Plumbing Heating & Sewer Service Inc
 
 PO Box 134, Villard, MN 56385  
-✉ jdwalker57@embarqmail.com
 
 Certified staff: Joseph D Walker  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  

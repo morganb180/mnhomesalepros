@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### J R Bruender Construction Inc
 
 60318 206th St, Eagle Lake, MN 56024  
-✉ steve@jrbruender.com
 
 Certified staff: Steven J Bruender  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Corey Seppmann Well Drilling Co
 
 53910 207th Military Rd, Mankato, MN 56001  
-✉ cswd@hickorytech.net
 
 Certified staff: Corey J Seppmann  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
@@ -47,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Jadd Seppmann & Sons Inc
 
 54043 State Hwy 68, Mankato, MN 56001  
-✉ office@seppmannandsons.com
 
 Certified staff: Drew M Seppmann, Todd M Seppmann  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -59,7 +56,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Boening Brothers Construction Service LLP
 
 56677 125th St, Mapleton, MN 56065  
-✉ boeningbrothers@gmail.com
 
 Certified staff: Kyle B Boening, Steven C Boening  
 Also licensed: Installer, Service provider, Pipelayer  
@@ -71,7 +67,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Bolton & Menk, Inc.
 
 2900 43rd St NW Suite 100, Rochester, MN 55901  
-✉ brianma@bolton-menk.com
 
 Certified staff: Brian P Malm PE  
 Also licensed: Designer  

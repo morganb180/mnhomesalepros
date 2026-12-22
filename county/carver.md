@@ -34,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Halling Engineering, Inc.
 
 1121 Landings Ln, Watertown, MN 55388  
-✉ grhalling@hallingeng.com
 
 Certified staff: Gregory R Halling PE  
 Also licensed: Designer  

@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Altrichter Excavating, LLC
 
 6685 330th St, Cushing, MN 56443  
-✉ altric@brainerd.net
 
 Certified staff: Judy A Altrichter, Michael D Altrichter  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Mark Wettlaufer
 
 33170 70th Ave, Cushing, MN 56443  
-✉ markw@brainerd.net
 
 Certified staff: Mark J Wettlaufer  
 Also licensed: Designer  
@@ -47,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Al's Seasonal Services, LLC
 
 23161 Jewel Rd, Little Falls, MN 56345  
-✉ brixiusalan@yahoo.com
 
 Certified staff: Alan R Brixius  
 Also licensed: Designer, Installer, Pipelayer  
@@ -70,7 +67,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### JD Services
 
 603 13th St NW, Little Falls, MN 56345  
-✉ jdoble6573@gmail.com
 
 Certified staff: Jamie R Doble, Noah R Jendro  
 Also licensed: Designer, Installer, Pipelayer  
@@ -82,7 +78,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Northern Testing, LLC
 
 33316 60th Ave, Motley, MN 56466  
-✉ jonl@brainerd.net
 
 Certified staff: Jon A Lovdahl  
 Also licensed: Designer  
@@ -94,7 +89,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### CS Septic Designs, LLC
 
 27143 326th Ave, Pierz, MN 56364  
-✉ cssepticdesigns@gmail.com
 
 Certified staff: Cade R Steffenson  
 Also licensed: Designer  
@@ -106,7 +100,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Kapus Excavating LLC
 
 22921 233rd St, Pierz, MN 56364  
-✉ kapusexcavating@gmail.com
 
 Certified staff: Mark J Kapus  
 Also licensed: Designer, Installer, Pipelayer  
@@ -118,7 +111,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Pick's Septic and Excavating, LLC
 
 10345 Hwy 25, Pierz, MN 56364  
-✉ picksseptic@outlook.com
 
 Certified staff: Ryan M Pick  
 Also licensed: Designer, Installer, Pipelayer  
@@ -141,7 +133,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Fiedler Your Pumping Specialists, Inc.
 
 18627 Nature Rd, Royalton, MN 56373  
-✉ cindy@fiedlerpumping.com
 
 Certified staff: Art D Betker, Cindy M Tiemann, Jeff J Tiemann, Robert L Vaillancourt  
 Also licensed: Maintainer, Service provider  

@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Correct Septic LLC
 
 39336 355th St, Aitkin, MN 56431  
-✉ brock.anderson@aitkincountymn.gov
 
 Certified staff: Brock R Anderson  
 Also licensed: Designer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Grund Septic Services LLC
 
 35831 295th St, Aitkin, MN 56431  
-✉ jody.grund@co.aitkin.mn.us
 
 Certified staff: Jody W Grund  
 Also licensed: Service provider  
@@ -58,7 +56,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Ritter Sewer and Excavating Inc
 
 34753 390th Pl, Aitkin, MN 56431  
-✉ rittersewer@hotmail.com
 
 Certified staff: Mark P Ritter, Travis G Ruschmeier  
 Also licensed: Designer, Installer, Pipelayer  
@@ -70,7 +67,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Timber Lakes Septic Service, Inc.
 
 1037 1st St NW, Aitkin, MN 56431  
-✉ tim@goblessewerservice.com
 
 Certified staff: Craig A Perlberg, Daniel E Swanson, Daniel J Peters, David R Poree, Jody W Grund, Raini A Kohl  
 Also licensed: Installer, Maintainer, Service provider, Pipelayer  
@@ -82,7 +78,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### David Michael Engdahl
 
 14698 260th Ave, Isle, MN 56342  
-✉ daveengdahl@yahoo.com
 
 Certified staff: David M Engdahl  
 Also licensed: Designer, Installer, Pipelayer  
@@ -94,7 +89,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Darlow Excavating
 
 48237 Lake Ave, McGregor, MN 55760  
-✉ darlowexc@hotmail.com
 
 Certified staff: Ernest E Darlow Jr  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
@@ -106,7 +100,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Farley Sewer Systems
 
 PO Box 472, McGregor, MN 55760  
-✉ jfarls@frontier.com
 
 Certified staff: Jarold R Farley  
 Also licensed: Designer, Installer, Pipelayer  

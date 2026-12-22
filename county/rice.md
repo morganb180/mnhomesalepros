@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Kirk Flom Septic Service
 
 23220 Glynview Trl, Faribault, MN 55021  
-✉ KirkFlom@gmail.com
 
 Certified staff: Cami L Flom, Kirk W Flom  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -35,7 +34,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### LaRoche's
 
 PO Box 1137, Faribault, MN 55021  
-✉ jsnyder@lakestatelogistics.com
 
 Certified staff: George R La Roche Jr, Jacquelyn J Claypool, Michael L Borchert, Nathan P Snyder  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
@@ -47,7 +45,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Lake State Environmental LLC
 
 1020 1st St NW, Faribault, MN 55021  
-✉ ccentofanti@co.rice.mn.us
 
 Certified staff: Craig M Centofanti  
 Also licensed: Designer, Service provider  
@@ -59,7 +56,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### Unlimited Siteworks LLC
 
 20011 Cates Ave, Faribault, MN 55021  
-✉ unlimitedsiteworks@gmail.com
 
 Certified staff: Gage S Bauer, Jason B Clarkin  
 Also licensed: Designer, Installer, Pipelayer  
@@ -82,7 +78,6 @@ Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-bu
 ### MS Excavating Inc
 
 12125 70th St W, New Prague, MN 56071  
-✉ ms\_excavating@yahoo.com
 
 Certified staff: Amy T Beatty, Michael J Skluzacek  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  

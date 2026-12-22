@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### TS Excavating
 
 460 Ash St, Gonvick, MN 56644  
-✉ stenzelthomas68@gmail.com
 
 Certified staff: Thomas J Stenzel  
 Also licensed: Designer, Installer, Pipelayer  

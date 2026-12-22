@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### Peppermint Creek Services LLC
 
 848 29th Ave SW, Baudette, MN 56623  
-✉ lake.area.construction@gmail.com
 
 Certified staff: Keith N Block, Kyle J Block  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  

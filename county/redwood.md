@@ -23,7 +23,6 @@ Minnesota has no single statewide septic-at-sale rule, but many counties and cit
 ### E T Heating and Cooling
 
 103 Euclid Ave, Milroy, MN 56263  
-✉ etheatingandcooling@gmail.com
 
 Certified staff: Andrew E Thooft  
 Also licensed: Designer, Installer, Pipelayer  
