@@ -6,12 +6,45 @@ canonical: https://mnhomesalepros.com/radon/
 
 # Radon in a Minnesota home sale
 
-> Last updated 2026-11-01. Rules on this page are checked against the official sources listed at the end of the page.
+> Last updated 2026-12-24. Rules on this page are checked against the official sources listed at the end of the page.
 
 Reviewed by MN Home Sale Pros staff
 
+**Quick answer:** Minnesota does **not** require a radon test to sell a home. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before the purchase agreement is signed the seller must disclose any known radon test results and mitigation information and give the buyer the MDH radon publication, and MDH highly recommends testing. MDH recommends mitigation when a follow-up test or average is **4 pCi/L or higher** and says to consider it at 2 to 3.9 pCi/L. Anyone who tests or mitigates for radon in a building they do not own or lease must be licensed by MDH.
+
+## Is a radon test required to sell a house in Minnesota?
+
+No. Minnesota does not require a radon test to sell a home, but the seller must disclose what they know about radon, and MDH highly recommends testing.
+
 * **Disclosure, not a mandatory test:** under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
+
+For tests during a sale, MDH says a licensed professional should test for at least 48 hours. One option is a calibrated continuous radon monitor; the other is two short-term kits placed 4 inches apart and averaged. Each foundation type in the home should be tested ([MDH real estate guidance](https://www.health.state.mn.us/communities/environment/air/radon/radonre.html)). See [radon testing in Minnesota](/radon-testing-minnesota/) for the full testing steps.
+
+## What radon level is too high in Minnesota?
+
+MDH recommends fixing the home if your follow-up result or average is 4 pCi/L or higher, and considering it at 2 to 3.9 pCi/L.
+
+| First short-term result | MDH next step |
+| --- | --- |
+| 0 to 1.9 pCi/L | Retest every 2 to 5 years |
+| 2 to 7.9 pCi/L | Do a long-term follow-up test |
+| 8 pCi/L or higher | Do a short-term follow-up test |
+
+After the follow-up test, MDH recommends mitigation at 4 pCi/L or higher and says to consider it at 2 to 3.9 pCi/L. Complete two tests before deciding on mitigation. The exception is a professional using a continuous radon monitor in a real estate transaction ([MDH testing](https://www.health.state.mn.us/communities/environment/air/radon/radontestresults.html)).
+
+MDH says the average radon level in Minnesota is more than three times the U.S. level, and more than two in five Minnesota homes have levels that pose a significant health risk. MDH says a test is the only way to know a home's level ([MDH](https://www.health.state.mn.us/communities/environment/air/radon/index.html)).
+
+## Who can test for or mitigate radon in Minnesota?
+
+Anyone who tests or mitigates for radon in a building they do not own or lease must be licensed by MDH. Homeowners can test their own home, but MDH recommends a licensed professional when you need an unbiased third party, for example in a home sale.
+
 * **Licensing:** radon measurement and mitigation professionals and companies must be licensed by MDH. Radon mitigation systems installed on or after January 1, 2019 must carry an MDH radon mitigation system tag ([Minn. Stat. § 144.4961, subd. 4](https://www.revisor.mn.gov/statutes/cite/144.4961); [MDH](https://radon.web.health.state.mn.us/serviceProviders.jsf)).
+* **Measurement vs. mitigation:** measurement pros test the home; mitigation pros install the system that lowers radon levels. Some businesses are licensed for both. MDH suggests asking whether a continuous monitor has been calibrated within the past year ([MDH](https://www.health.state.mn.us/communities/environment/air/radon/findprof.html)).
+* **Mitigation cost:** MDH says mitigation systems generally cost $1,500 to $3,000, depending on the type of system and how the home was built. See [radon mitigation in Minnesota](https://mnhomesalepros.com/radon-mitigation-minnesota/).
+
+**Compare MDH-licensed radon pros:** Tell us your county and what you need. We connect you with up to 3 nearby MDH-licensed radon firms, and they contact you directly. [Get up to 3 quotes](https://mnhomesalepros.com/quotes/)
+
+## Find MDH-licensed radon businesses by county
 
 265 MDH-licensed radon businesses (96 mitigation, 234 measurement, 14 labs) are grouped from 383 licensed professionals. Browse by county:
 
@@ -624,6 +657,42 @@ Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/servi
 Service area (per MDH): Statewide  
 Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M258)
 
+**Compare MDH-licensed radon pros:** Tell us your county and what you need. We connect you with up to 3 nearby MDH-licensed radon firms, and they contact you directly. [Get up to 3 quotes](https://mnhomesalepros.com/quotes/)
+
+## Related guides
+
+[Radon testing in Minnesota](https://mnhomesalepros.com/radon-testing-minnesota/) · [Radon mitigation in Minnesota](https://mnhomesalepros.com/radon-mitigation-minnesota/) · [Minnesota septic inspection](https://mnhomesalepros.com/septic-inspectors/) · [Truth-in-Sale of Housing (TISH) in Minnesota](https://mnhomesalepros.com/truth-in-sale-of-housing/) · [All Minnesota home-sale inspection guides](https://mnhomesalepros.com/guides/) · [Licensed pros by county](https://mnhomesalepros.com/counties/)
+
+## Frequently asked questions
+
+**Is a radon test required to sell a house in Minnesota?**
+
+No. Minnesota does not require a radon test to sell a home. Under the Minnesota Radon Awareness Act, before the purchase agreement is signed the seller must disclose any known radon test results and mitigation details and give the buyer MDH's radon publication, and MDH highly recommends testing.
+
+**What does the seller have to disclose about radon in Minnesota?**
+
+Before signing a purchase agreement, the seller must disclose any known radon test results and mitigation information and give the buyer the MDH radon publication.
+
+**What radon level is too high in Minnesota?**
+
+MDH recommends mitigation at 4 pCi/L or higher and says to consider it at 2 to 3.9 pCi/L. MDH says to complete two tests before deciding on mitigation, except when a professional uses a continuous radon monitor in a real estate transaction.
+
+**Who can test a Minnesota home for radon?**
+
+Homeowners can test their own home. Under the Radon Licensing Act, anyone who tests for radon in a building they do not own or lease must be licensed by MDH. MDH recommends a licensed professional when you need an unbiased third party, for example in a home sale.
+
+**How is radon tested during a Minnesota home sale?**
+
+MDH says a licensed professional should test for at least 48 hours, either with a calibrated continuous radon monitor or with two short-term kits placed 4 inches apart and averaged. Each foundation type in the home should be tested.
+
+**Who can install a radon mitigation system in Minnesota?**
+
+Only an MDH-licensed radon mitigation professional can install one in a building they do not own or lease. Systems installed on or after January 1, 2019 must carry an MDH radon mitigation system tag. MDH says systems generally cost $1,500 to $3,000.
+
+**How do I find an MDH-licensed radon professional?**
+
+MDH publishes the list of licensed radon service providers, and you can ask any pro for a copy of their MDH licence. This directory lists 265 MDH-licensed radon businesses (96 mitigation, 234 measurement, 14 labs), grouped by county. You can also request quotes: we connect you with up to 3 nearby MDH-licensed radon firms, and they contact you directly.
+
 Statute summary is general information. Read the text at the link.
 
 ## Sources
@@ -631,3 +700,9 @@ Statute summary is general information. Read the text at the link.
 - [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)
 - [Minn. Stat. § 144.4961](https://www.revisor.mn.gov/statutes/cite/144.4961)
 - [MDH](https://radon.web.health.state.mn.us/serviceProviders.jsf)
+- [MDH: Radon in Minnesota homes](https://www.health.state.mn.us/communities/environment/air/radon/index.html)
+- [MDH: Radon testing](https://www.health.state.mn.us/communities/environment/air/radon/radontestresults.html)
+- [MDH: Radon in real estate transactions](https://www.health.state.mn.us/communities/environment/air/radon/radonre.html)
+- [MDH: Find a radon measurement professional](https://www.health.state.mn.us/communities/environment/air/radon/findprof.html)
+
+Sources checked 2026-12-24. General information, not legal advice.

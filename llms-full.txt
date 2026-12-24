@@ -7,7 +7,7 @@ It is for Minnesota sellers, buyers and agents dealing with septic compliance in
 ## Directory
 - [Minnesota Home Sale Inspectors by County](https://mnhomesalepros.com/counties/)
 - [Minnesota Septic Inspection: Rules, Cost & Licensed Inspectors](https://mnhomesalepros.com/septic-inspectors/): when a septic compliance inspection is required, what it checks, cost, and 337 MPCA-licensed inspectors by county
-- [Minnesota Radon at Home Sale & MDH-Licensed Radon Pros](https://mnhomesalepros.com/radon/): MDH radon + disclosure law
+- [Minnesota Radon at Home Sale & MDH-Licensed Radon Pros](https://mnhomesalepros.com/radon/): Minnesota does not require a radon test to sell a home; under the Radon Awareness Act (Minn. Stat. § 144.496) the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication before the purchase agreement is signed. MDH recommends mitigation at 4 pCi/L or higher and says to consider it at 2 to 3.9 pCi/L. Radon measurement and mitigation pros must be MDH-licensed; 265 MDH-licensed radon businesses are listed by county
 - [Minnesota Truth-in-Sale of Housing (TISH): Which Cities Require It](https://mnhomesalepros.com/truth-in-sale-of-housing/): TISH hub
 
 ## About
@@ -116,7 +116,7 @@ It is for Minnesota sellers, buyers and agents dealing with septic compliance in
 
 ## Guides
 - [Minnesota Septic Inspection: Rules, Cost & Licensed Inspectors](https://mnhomesalepros.com/septic-inspectors/)
-- [Minnesota Radon at Home Sale & MDH-Licensed Radon Pros](https://mnhomesalepros.com/radon/)
+- [Minnesota Radon at Home Sale & MDH-Licensed Radon Pros](https://mnhomesalepros.com/radon/): Minnesota does not require a radon test to sell a home; under the Radon Awareness Act (Minn. Stat. § 144.496) the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication before the purchase agreement is signed. MDH recommends mitigation at 4 pCi/L or higher and says to consider it at 2 to 3.9 pCi/L. Radon measurement and mitigation pros must be MDH-licensed; 265 MDH-licensed radon businesses are listed by county
 - [Radon Testing in Minnesota: MDH Steps & Licensed Testers](https://mnhomesalepros.com/radon-testing-minnesota/): MDH testing steps and licensed testers
 - [Radon Mitigation in Minnesota: Cost, Systems & Licensed Pros](https://mnhomesalepros.com/radon-mitigation-minnesota/): MDH cost range, systems, licensing and hiring
 - [TISH Inspection: Minneapolis & Saint Paul Evaluations](https://mnhomesalepros.com/tish-inspection/): what evaluators check in Minneapolis and Saint Paul

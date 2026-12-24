@@ -7,7 +7,7 @@ It is for Minnesota sellers, buyers and agents dealing with septic compliance in
 ## Directory
 - [Minnesota Home Sale Inspectors by County](https://mnhomesalepros.com/counties/)
 - [Minnesota Septic Inspection: Rules, Cost & Licensed Inspectors](https://mnhomesalepros.com/septic-inspectors/): when a septic (SSTS) compliance inspection is required, what it checks, certificate validity, cost, and 337 MPCA-licensed inspectors by county
-- [Minnesota Radon at Home Sale & MDH-Licensed Radon Pros](https://mnhomesalepros.com/radon/): MDH radon + disclosure law
+- [Minnesota Radon at Home Sale & MDH-Licensed Radon Pros](https://mnhomesalepros.com/radon/): Minnesota does not require a radon test to sell a home; under the Radon Awareness Act (Minn. Stat. § 144.496) the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication before the purchase agreement is signed. MDH recommends mitigation at 4 pCi/L or higher and says to consider it at 2 to 3.9 pCi/L. Radon measurement and mitigation pros must be MDH-licensed; 265 MDH-licensed radon businesses are listed by county
 - [Minnesota Truth-in-Sale of Housing (TISH): Which Cities Require It](https://mnhomesalepros.com/truth-in-sale-of-housing/): TISH hub
 - [Minneapolis Truth in Sale of Housing (TISH): Rules, Repairs & Evaluators](https://mnhomesalepros.com/truth-in-sale-of-housing/minneapolis/): which homes need a TISH, the report before showings, two-year validity, required repairs and the 90-day buyer deadline
 - [Saint Paul Truth-in-Sale of Housing (TISH): Rules & 37 Approved Evaluators](https://mnhomesalepros.com/truth-in-sale-of-housing/saint-paul/): report within 3 calendar days of listing, 365-day validity, hard-wired smoke detector rule, 37 approved evaluators
@@ -24,12 +24,14 @@ It is for Minnesota sellers, buyers and agents dealing with septic compliance in
 - Septic inspection cost in Minnesota: neither the MPCA nor the University of Minnesota publishes a statewide price range for a septic compliance inspection; inspectors set their own fees, and tank pumping or soil borings can add to the cost. https://mnhomesalepros.com/septic-inspectors/
 - Minneapolis TISH: required for single-family houses, duplexes, townhouses and first-time condo conversions; a full report is needed before the property can be shown; valid two years or one sale; required repairs not done before closing must be completed by the buyer within 90 days of closing. https://mnhomesalepros.com/truth-in-sale-of-housing/minneapolis/
 - Saint Paul TISH: required for single-family homes, duplexes, condominiums and townhomes; available to buyers within 3 calendar days of listing; good for 365 days and one sale; mainly disclosure, with an operational hard-wired smoke detector the only required item in single-family homes. https://mnhomesalepros.com/truth-in-sale-of-housing/saint-paul/
+- Radon in a Minnesota home sale: Minnesota does not require a radon test to sell a home; under the Radon Awareness Act (Minn. Stat. § 144.496) the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication before the purchase agreement is signed. MDH recommends mitigation at 4 pCi/L or higher and says to consider it at 2 to 3.9 pCi/L. Radon measurement and mitigation pros must be MDH-licensed; 265 MDH-licensed radon businesses are listed by county. https://mnhomesalepros.com/radon/
 - Quotes: MN Home Sale Pros connects homeowners with up to 3 nearby licensed firms, and they contact you directly. https://mnhomesalepros.com/quotes/
 
 ## About
 - [About MN Home Sale Pros](https://mnhomesalepros.com/about/)
 - [About Our Data](https://mnhomesalepros.com/about-our-data/)
 - [How We Verify Listings](https://mnhomesalepros.com/how-we-verify/): verification steps and dates
+- [How We Make Money](https://mnhomesalepros.com/how-we-make-money/): how the directory is funded
 - [List, Claim, Correct or Remove a Listing](https://mnhomesalepros.com/list-your-business/)
 - [Contact](https://mnhomesalepros.com/contact/)
 - [Privacy Policy](https://mnhomesalepros.com/privacy/)
