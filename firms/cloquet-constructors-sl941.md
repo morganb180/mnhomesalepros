@@ -7,7 +7,7 @@ canonical: https://mnhomesalepros.com/firms/cloquet-constructors-sl941/
 # Cloquet Constructors
 
 * Septic (SSTS) inspection
-* Cloquet, MN (Saint Louis County)
+* Cloquet, MN (St. Louis County)
 * Address: 8432 Surakka Rd, Cloquet, MN 55720
 * MPCA SSTS licence L941: Inspector (exp. 2027-05-01)
 * Also licensed: Designer, Installer, Pipelayer

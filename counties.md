@@ -1,6 +1,6 @@
 ---
 title: "Minnesota Home Sale Inspectors by County | MN Home Sale Pros"
-description: "Browse MPCA-licensed septic (SSTS) inspectors and MDH-licensed radon pros in all 77 Minnesota counties, with the number of listings in each county."
+description: "Browse MPCA-licensed septic (SSTS) inspectors and MDH-licensed radon pros in 76 Minnesota counties, with the number of listings in each county."
 canonical: https://mnhomesalepros.com/counties/
 ---
 
@@ -68,10 +68,9 @@ canonical: https://mnhomesalepros.com/counties/
 * [Rice](https://mnhomesalepros.com/county/rice/) (6 septic · 5 radon)
 * [Rock](https://mnhomesalepros.com/county/rock/) (1 septic · 0 radon)
 * [Roseau](https://mnhomesalepros.com/county/roseau/) (2 septic · 0 radon)
-* [Saint Louis](https://mnhomesalepros.com/county/saint-louis/) (24 septic · 0 radon)
 * [Scott](https://mnhomesalepros.com/county/scott/) (5 septic · 7 radon)
 * [Sherburne](https://mnhomesalepros.com/county/sherburne/) (12 septic · 5 radon)
-* [St. Louis](https://mnhomesalepros.com/county/st-louis/) (0 septic · 6 radon)
+* [St. Louis](https://mnhomesalepros.com/county/st-louis/) (24 septic · 6 radon)
 * [Stearns](https://mnhomesalepros.com/county/stearns/) (9 septic · 5 radon)
 * [Steele](https://mnhomesalepros.com/county/steele/) (4 septic · 3 radon)
 * [Stevens](https://mnhomesalepros.com/county/stevens/) (1 septic · 0 radon)

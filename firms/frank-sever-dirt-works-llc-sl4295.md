@@ -7,7 +7,7 @@ canonical: https://mnhomesalepros.com/firms/frank-sever-dirt-works-llc-sl4295/
 # Frank Sever Dirt Works, LLC
 
 * Septic (SSTS) inspection
-* Chisholm, MN (Saint Louis County)
+* Chisholm, MN (St. Louis County)
 * Address: 5609 Sever Rd, Chisholm, MN 55719
 * MPCA SSTS licence L4295: Inspector (exp. 2029-04-25)
 * Also licensed: Designer, Installer, Pipelayer

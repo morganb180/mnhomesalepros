@@ -27,7 +27,7 @@ From [MPCA](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses
 | County | Total | Septic | Radon test | Radon fix | Radon lab |
 | --- | --- | --- | --- | --- | --- |
 | [Hennepin](https://mnhomesalepros.com/county/hennepin/) | 69 | 3 | 62 | 20 | 0 |
-| [St. Louis](https://mnhomesalepros.com/county/saint-louis/) | 30 | 24 | 5 | 3 | 0 |
+| [St. Louis](https://mnhomesalepros.com/county/st-louis/) | 30 | 24 | 5 | 3 | 0 |
 | [Dakota](https://mnhomesalepros.com/county/dakota/) | 22 | 9 | 11 | 3 | 0 |
 | [Otter Tail](https://mnhomesalepros.com/county/otter-tail/) | 19 | 12 | 7 | 3 | 0 |
 | [Anoka](https://mnhomesalepros.com/county/anoka/) | 18 | 7 | 11 | 3 | 0 |
@@ -104,7 +104,7 @@ From [MPCA](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses
 | [Wilkin](https://mnhomesalepros.com/county/wilkin/) | 1 | 1 | 0 | 0 | 0 |
 | Address outside Minnesota | 44 | 2 | 25 | 15 | 13 |
 
-By business address. Many pros work in several counties. St. Louis County's septic and radon pros are on [two](https://mnhomesalepros.com/county/saint-louis/) [pages](https://mnhomesalepros.com/county/st-louis/). Saint Paul evaluators are approved citywide and aren't in this table.
+By business address. Many pros work in several counties. Saint Paul evaluators are approved citywide and aren't in this table.
 
 ## When septic licenses expire
 

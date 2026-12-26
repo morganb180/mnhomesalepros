@@ -7,7 +7,7 @@ canonical: https://mnhomesalepros.com/firms/jeff-schanche-sl4053/
 # Jeff Schanche
 
 * Septic (SSTS) inspection
-* Side Lake, MN (Saint Louis County)
+* Side Lake, MN (St. Louis County)
 * Address: 12570 E Rd, Side Lake, MN 55781
 * MPCA SSTS licence L4053: Inspector (exp. 2027-05-07)
 * Also licensed: Designer

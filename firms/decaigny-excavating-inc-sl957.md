@@ -7,7 +7,7 @@ canonical: https://mnhomesalepros.com/firms/decaigny-excavating-inc-sl957/
 # DeCaigny Excavating Inc
 
 * Septic (SSTS) inspection
-* Sawyer, MN (Saint Louis County)
+* Sawyer, MN (St. Louis County)
 * Address: PO Box 100, Sawyer, MN 55780
 * Google rating: 4.3 from 4 reviews (as of Oct 18, 2026)
 * MPCA SSTS licence L957: Inspector (exp. 2027-07-21)

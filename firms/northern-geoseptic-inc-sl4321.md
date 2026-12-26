@@ -7,7 +7,7 @@ canonical: https://mnhomesalepros.com/firms/northern-geoseptic-inc-sl4321/
 # Northern Geoseptic Inc
 
 * Septic (SSTS) inspection
-* Ely, MN (Saint Louis County)
+* Ely, MN (St. Louis County)
 * Address: 201 E Boundary St, Ely, MN 55731
 * MPCA SSTS licence L4321: Inspector, Intermediate Inspector, Advanced Inspector (exp. 2029-07-06)
 * Also licensed: Designer, Service provider

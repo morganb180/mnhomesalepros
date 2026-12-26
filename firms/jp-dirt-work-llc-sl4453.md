@@ -7,7 +7,7 @@ canonical: https://mnhomesalepros.com/firms/jp-dirt-work-llc-sl4453/
 # JP Dirt Work LLC
 
 * Septic (SSTS) inspection
-* Cook, MN (Saint Louis County)
+* Cook, MN (St. Louis County)
 * Address: 9243 Armstrong Rd, Cook, MN 55723
 * MPCA SSTS licence L4453: Inspector (exp. 2027-06-18)
 * Also licensed: Designer, Installer, Pipelayer

@@ -7,7 +7,7 @@ canonical: https://mnhomesalepros.com/firms/viitas-excavating-inc-sl1724/
 # Viitas Excavating Inc
 
 * Septic (SSTS) inspection
-* Cook, MN (Saint Louis County)
+* Cook, MN (St. Louis County)
 * Address: 10520 Buboltz Rd, Cook, MN 55723
 * Google rating: 4.9 from 13 reviews (as of Oct 18, 2026)
 * MPCA SSTS licence L1724: Inspector (exp. 2029-05-11)

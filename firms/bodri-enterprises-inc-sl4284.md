@@ -7,7 +7,7 @@ canonical: https://mnhomesalepros.com/firms/bodri-enterprises-inc-sl4284/
 # Bodri Enterprises, Inc.
 
 * Septic (SSTS) inspection
-* Cook, MN (Saint Louis County)
+* Cook, MN (St. Louis County)
 * Address: 8675 Hwy 115, Cook, MN 55723
 * MPCA SSTS licence L4284: Inspector, Intermediate Inspector, Advanced Inspector (exp. 2029-03-22)
 * Also licensed: Designer, Service provider

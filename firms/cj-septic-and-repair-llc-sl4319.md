@@ -7,7 +7,7 @@ canonical: https://mnhomesalepros.com/firms/cj-septic-and-repair-llc-sl4319/
 # CJ Septic and Repair LLC
 
 * Septic (SSTS) inspection
-* Proctor, MN (Saint Louis County)
+* Proctor, MN (St. Louis County)
 * Address: 208 6th Ave, Proctor, MN 55810
 * MPCA SSTS licence L4319: Inspector (exp. 2027-06-26)
 * Also licensed: Service provider

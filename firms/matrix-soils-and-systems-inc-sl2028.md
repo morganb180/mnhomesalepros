@@ -7,7 +7,7 @@ canonical: https://mnhomesalepros.com/firms/matrix-soils-and-systems-inc-sl2028/
 # MATRIX Soils and Systems, Inc.
 
 * Septic (SSTS) inspection
-* Rice Lake, MN (Saint Louis County)
+* Rice Lake, MN (St. Louis County)
 * Address: 3990 Fairview Rd, Rice Lake, MN 55803
 * MPCA SSTS licence L2028: Inspector, Intermediate Inspector, Advanced Inspector (exp. 2027-08-07)
 * Also licensed: Designer, Service provider

@@ -7,7 +7,7 @@ canonical: https://mnhomesalepros.com/firms/orton-construction-and-consulting-ll
 # Orton Construction and Consulting LLC
 
 * Septic (SSTS) inspection
-* Britt, MN (Saint Louis County)
+* Britt, MN (St. Louis County)
 * Address: 7182 N Dark Lake Rd, Britt, MN 55710
 * MPCA SSTS licence L1236: Inspector, Intermediate Inspector, Advanced Inspector (exp. 2027-04-28)
 * Also licensed: Designer, Installer, Service provider, Pipelayer

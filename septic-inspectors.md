@@ -117,7 +117,7 @@ If your local government requires a permit to add a bedroom, it can't issue one 
 - [Rice](https://mnhomesalepros.com/county/rice/) (6)
 - [Rock](https://mnhomesalepros.com/county/rock/) (1)
 - [Roseau](https://mnhomesalepros.com/county/roseau/) (2)
-- [Saint Louis](https://mnhomesalepros.com/county/saint-louis/) (24)
+- [St. Louis](https://mnhomesalepros.com/county/st-louis/) (24)
 - [Scott](https://mnhomesalepros.com/county/scott/) (5)
 - [Sherburne](https://mnhomesalepros.com/county/sherburne/) (12)
 - [Stearns](https://mnhomesalepros.com/county/stearns/) (9)

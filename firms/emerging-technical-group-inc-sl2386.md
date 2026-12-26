@@ -7,7 +7,7 @@ canonical: https://mnhomesalepros.com/firms/emerging-technical-group-inc-sl2386/
 # Emerging Technical Group Inc
 
 * Septic (SSTS) inspection
-* Hibbing, MN (Saint Louis County)
+* Hibbing, MN (St. Louis County)
 * Address: 3024 Anderson Rd, Hibbing, MN 55746
 * MPCA SSTS licence L2386: Inspector, Intermediate Inspector, Advanced Inspector (exp. 2026-11-01)
 * Also licensed: Designer, Installer, Service provider, Pipelayer

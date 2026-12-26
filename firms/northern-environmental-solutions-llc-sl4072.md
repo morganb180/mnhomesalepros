@@ -7,7 +7,7 @@ canonical: https://mnhomesalepros.com/firms/northern-environmental-solutions-llc
 # Northern Environmental Solutions LLC
 
 * Septic (SSTS) inspection
-* Duluth, MN (Saint Louis County)
+* Duluth, MN (St. Louis County)
 * Address: 3867 Sandberg Rd, Duluth, MN 55810
 * Google rating: 5.0 from 3 reviews (as of Oct 18, 2026)
 * MPCA SSTS licence L4072: Inspector (exp. 2027-08-20)

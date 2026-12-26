@@ -7,7 +7,7 @@ canonical: https://mnhomesalepros.com/firms/j-c-design-sl1688/
 # J C Design
 
 * Septic (SSTS) inspection
-* Iron Junction, MN (Saint Louis County)
+* Iron Junction, MN (St. Louis County)
 * Address: 8783 Iron Junction Rd, Iron Junction, MN 55751
 * MPCA SSTS licence L1688: Inspector (exp. 2027-05-08)
 * Also licensed: Designer

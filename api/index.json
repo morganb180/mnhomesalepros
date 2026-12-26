@@ -32,7 +32,7 @@
   "attribution": "Listing data from MN Home Sale Pros (https://mnhomesalepros.com/), built from public licence records. Not an endorsement.",
   "counts": {
     "firms": 639,
-    "counties": 77,
+    "counties": 76,
     "cities": 2,
     "states": 0
   },
@@ -633,15 +633,6 @@
       "local_count": 2
     },
     {
-      "slug": "saint-louis",
-      "name": "Septic inspectors and radon pros in Saint Louis County, MN",
-      "state": "MN",
-      "page": "https://mnhomesalepros.com/county/saint-louis/",
-      "feed": "https://mnhomesalepros.com/api/county/saint-louis.json",
-      "count": 24,
-      "local_count": 24
-    },
-    {
       "slug": "scott",
       "name": "Septic inspectors and radon pros in Scott County, MN",
       "state": "MN",
@@ -665,8 +656,8 @@
       "state": "MN",
       "page": "https://mnhomesalepros.com/county/st-louis/",
       "feed": "https://mnhomesalepros.com/api/county/st-louis.json",
-      "count": 6,
-      "local_count": 6
+      "count": 30,
+      "local_count": 30
     },
     {
       "slug": "stearns",
