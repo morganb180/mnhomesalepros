@@ -1,142 +1,163 @@
 ---
 title: "Septic Inspectors & Radon Pros in Hubbard County, MN"
-description: "Hubbard County, MN: 4 MPCA-licensed septic (SSTS) inspectors and 3 MDH-licensed radon businesses with a local address, from official records."
+description: "Hubbard County, MN: 4 MPCA-licensed septic inspectors and 3 MDH-licensed radon businesses, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/hubbard/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › Hubbard County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / Hubbard County
 
 # Septic inspectors and radon pros in Hubbard County, MN
 
-**Quick answer:** For sellers, buyers and agents in Hubbard County, MN: MN Home Sale Pros lists 4 MPCA-licensed SSTS (septic) inspector businesses and 3 MDH-licensed radon businesses with an address in Hubbard County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 4 MPCA-licensed septic inspectors and 3 MDH-licensed radon businesses with an address in Hubbard County, Minnesota. Before hiring, ask whether the firm covers your property.
 
-4 MPCA-licensed SSTS inspector businesses and 3 MDH-licensed radon businesses list an address in Hubbard County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in Hubbard County, MN? (4)
+### Septic systems
 
-4 MPCA-licensed SSTS inspector businesses list an address in Hubbard County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed Inspector
+### Radon
 
-### Cass Lake Sewer Service
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-29315 470th St, Laporte, MN 56461  
+## Septic inspectors in Hubbard County (4)
+
+Inspector  
+
+### [Cass Lake Sewer Service](https://mnhomesalepros.com/firms/cass-lake-sewer-service-sl267/)
+
+29315 470th St, Laporte, MN 56461
 
 Certified staff: Jeff M Mellema  
 Also licensed: Designer, Installer, Pipelayer  
 License L267, expires 2026-11-07 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL267)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL267)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL267)
 
-### TBJ Plumbing LLC
+[Details](https://mnhomesalepros.com/firms/cass-lake-sewer-service-sl267/)
 
-33455 State 200, Laporte, MN 56461  
+Inspector  
+
+### [TBJ Plumbing LLC](https://mnhomesalepros.com/firms/tbj-plumbing-llc-sl4253/)
+
+33455 State 200, Laporte, MN 56461
 
 Certified staff: Timothy B Johnson  
 Also licensed: Designer, Installer, Pipelayer  
 License L4253, expires 2028-07-26 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4253)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4253)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4253)
 
-### Tessa's Septic Design & Inspection LLC
+[Details](https://mnhomesalepros.com/firms/tbj-plumbing-llc-sl4253/)
 
-42554 County 45, Laporte, MN 56461  
+Inspector  
+
+### [Tessa's Septic Design & Inspection LLC](https://mnhomesalepros.com/firms/tessa-s-septic-design-inspection-llc-sl4267/)
+
+42554 County 45, Laporte, MN 56461
 
 Certified staff: Tessa J Shepard  
 Also licensed: Designer, Installer, Pipelayer  
 License L4267, expires 2026-12-14 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4267)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4267)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4267)
 
-### Don Umthun
+[Details](https://mnhomesalepros.com/firms/tessa-s-septic-design-inspection-llc-sl4267/)
 
-PO Box 391, Nevis, MN 56467  
+Inspector  
+
+### [Don Umthun](https://mnhomesalepros.com/firms/don-umthun-sl1867/)
+
+PO Box 391, Nevis, MN 56467
 
 Certified staff: Don M Umthun  
 Also licensed: Designer  
 License L1867, expires 2027-05-22 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1867)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1867)
 
-## Who does radon testing and mitigation in Hubbard County, MN? (3)
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL1867)
 
-3 MDH-licensed radon businesses list an address in Hubbard County. Most radon pros list a statewide service area.
+[Details](https://mnhomesalepros.com/firms/don-umthun-sl1867/)
 
-✔ MDH radon license Measurement
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-### Headwaters Home Inspection
+## Radon pros in Hubbard County (3)
 
-24677 County 16, Laporte, MN 56461  
+Measurement  
 
-1 MDH-licensed professional
+### [Headwaters Home Inspection](https://mnhomesalepros.com/firms/headwaters-home-inspection-m090/)
 
-* Robert Potter (RMEA-00002)
+[**5.0** (2) Google](https://mnhomesalepros.com/firms/headwaters-home-inspection-m090/#google-rating)
+
+24677 County 16, Laporte, MN 56461
+
+**1 MDH-licensed professional**
+
+- Robert Potter (RMEA-00002)
 
 Service area (per MDH): 100 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M090)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M090)
 
-✔ MDH radon license MeasurementMitigation
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M090)
 
-### Lakes Area Radon Service
+[Details](https://mnhomesalepros.com/firms/headwaters-home-inspection-m090/)
 
-27949 Northwoods Dr, Laporte, MN 56461  
+Measurement, Mitigation  
 
-1 MDH-licensed professional
+### [Lakes Area Radon Service](https://mnhomesalepros.com/firms/lakes-area-radon-service-m143/)
 
-* Scott Hunke (RMITS-00024)
+27949 Northwoods Dr, Laporte, MN 56461
+
+**1 MDH-licensed professional**
+
+- Scott Hunke (RMITS-00024)
 
 Service area (per MDH): 50 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M143)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M143)
 
-✔ MDH radon license Measurement
+[Details](https://mnhomesalepros.com/firms/lakes-area-radon-service-m143/)
 
-### M4 Inspection Services, LLC
+Measurement  
 
-30098 County 91, Nevis, MN 56467  
+### [M4 Inspection Services, LLC](https://mnhomesalepros.com/firms/m4-inspection-services-llc-m153/)
 
-1 MDH-licensed professional
+30098 County 91, Nevis, MN 56467
 
-* Roger Brandel Jr (RMEA-00667)
+**1 MDH-licensed professional**
+
+- Roger Brandel Jr (RMEA-00667)
 
 Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M153)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M153)
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+[Details](https://mnhomesalepros.com/firms/m4-inspection-services-llc-m153/)
 
-## Want licensed pros in Hubbard County to contact you?
+From the [MDH radon service provider list](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved October 12, 2026. Most radon pros serve the whole state.
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=hubbard)
+**Need licensed pros in Hubbard County?**
 
-## Frequently asked questions
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
 
-**How many licensed septic (SSTS) inspectors are in Hubbard County, MN?**
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=hubbard)
 
-4 MPCA-licensed SSTS inspector businesses list an address in Hubbard County (data last verified 2026-10-12). Many work across counties, so ask whether they cover your property.
+## Neighboring counties
 
-**Do I need a septic inspection to sell a house in Hubbard County, MN?**
+- [Becker County](https://mnhomesalepros.com/county/becker/)
+- [Beltrami County](https://mnhomesalepros.com/county/beltrami/)
+- [Cass County](https://mnhomesalepros.com/county/cass/)
+- [Clearwater County](https://mnhomesalepros.com/county/clearwater/)
+- [Wadena County](https://mnhomesalepros.com/county/wadena/)
+- [All counties](https://mnhomesalepros.com/counties/)
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## Related guides
 
-**Who does radon testing in Hubbard County, MN?**
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
 
-3 MDH-licensed radon businesses list an address in Hubbard County. Most radon pros list a statewide service area, so pros based elsewhere may also cover the county.
-
-**Is a radon test required to sell a home in Minnesota?**
-
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
-
-**How do I get quotes from licensed pros in Hubbard County?**
-
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
-
-## Which counties border Hubbard County, MN?
-
-[Becker County](https://mnhomesalepros.com/county/becker/) · [Beltrami County](https://mnhomesalepros.com/county/beltrami/) · [Cass County](https://mnhomesalepros.com/county/cass/) · [Clearwater County](https://mnhomesalepros.com/county/clearwater/) · [Wadena County](https://mnhomesalepros.com/county/wadena/)
-
-## Guides
-
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+Sources are linked where they are used. General information, not legal advice.

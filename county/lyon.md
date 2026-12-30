@@ -1,172 +1,200 @@
 ---
 title: "Septic Inspectors & Radon Pros in Lyon County, MN"
-description: "Lyon County, MN: 2 MPCA-licensed septic (SSTS) inspectors and 7 MDH-licensed radon businesses with a local address, from official records."
+description: "Lyon County, MN: 2 MPCA-licensed septic inspectors and 7 MDH-licensed radon businesses, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/lyon/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › Lyon County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / Lyon County
 
 # Septic inspectors and radon pros in Lyon County, MN
 
-**Quick answer:** For sellers, buyers and agents in Lyon County, MN: MN Home Sale Pros lists 2 MPCA-licensed SSTS (septic) inspector businesses and 7 MDH-licensed radon businesses with an address in Lyon County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 2 MPCA-licensed septic inspectors and 7 MDH-licensed radon businesses with an address in Lyon County, Minnesota. Before hiring, ask whether the firm covers your property.
 
-2 MPCA-licensed SSTS inspector businesses and 7 MDH-licensed radon businesses list an address in Lyon County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in Lyon County, MN? (2)
+### Septic systems
 
-2 MPCA-licensed SSTS inspector businesses list an address in Lyon County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed Inspector
+### Radon
 
-### Enviro Pump Plus
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-PO Box 393, Balaton, MN 56115  
+## Septic inspectors in Lyon County (2)
+
+Inspector  
+
+### [Enviro Pump Plus](https://mnhomesalepros.com/firms/enviro-pump-plus-sl3989/)
+
+PO Box 393, Balaton, MN 56115
 
 Certified staff: Dylan J Fricke, Jay W Fricke, Levi J Steenhoven  
 Also licensed: Maintainer  
 License L3989, expires 2027-02-05 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL3989)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL3989)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL3989)
 
-### Heartland Mechanical Inc
+[Details](https://mnhomesalepros.com/firms/enviro-pump-plus-sl3989/)
 
-1001 Spink Lake Ave, Balaton, MN 56115  
+Inspector  
+
+### [Heartland Mechanical Inc](https://mnhomesalepros.com/firms/heartland-mechanical-inc-sl328/)
+
+1001 Spink Lake Ave, Balaton, MN 56115
 
 Certified staff: Mitch A Holm  
 Also licensed: Designer, Installer, Pipelayer  
 License L328, expires 2027-03-31 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL328)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL328)
 
-## Who does radon testing and mitigation in Lyon County, MN? (7)
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL328)
 
-7 MDH-licensed radon businesses list an address in Lyon County. Most radon pros list a statewide service area.
+[Details](https://mnhomesalepros.com/firms/heartland-mechanical-inc-sl328/)
 
-✔ MDH radon license Measurement
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-### 4K Construction LLC
+## Radon pros in Lyon County (7)
 
-2374 60th Ave, Balaton, MN 56115  
+Measurement  
 
-1 MDH-licensed professional
+### [4K Construction LLC](https://mnhomesalepros.com/firms/4k-construction-llc-m002/)
 
-* Kerry Louwagie (RMEA-00005)
+2374 60th Ave, Balaton, MN 56115
 
-Service area (per MDH): 100 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M002)
+**1 MDH-licensed professional**
 
-✔ MDH radon license MeasurementMitigation
-
-### Advanced Health Safety and Sec
-
-105 3rd St, Balaton, MN 56115  
-
-1 MDH-licensed professional
-
-* Brian Parrie (RMITS-00067)
+- Kerry Louwagie (RMEA-00005)
 
 Service area (per MDH): 100 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M011)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M002)
 
-✔ MDH radon license Measurement
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M002)
 
-### Camden Valley Home Inspections
+[Details](https://mnhomesalepros.com/firms/4k-construction-llc-m002/)
 
-1860 222nd St, Lynd, MN 56157  
+Measurement, Mitigation  
 
-1 MDH-licensed professional
+### [Advanced Health Safety and Sec](https://mnhomesalepros.com/firms/advanced-health-safety-and-sec-m011/)
 
-* Randall Kor (RMEA-00273)
+105 3rd St, Balaton, MN 56115
+
+**1 MDH-licensed professional**
+
+- Brian Parrie (RMITS-00067)
 
 Service area (per MDH): 100 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M045)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M011)
 
-✔ MDH radon license Measurement
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M011)
 
-### Institute for Environmental Assessment
+[Details](https://mnhomesalepros.com/firms/advanced-health-safety-and-sec-m011/)
 
-1420 E College Dr, #800, Marshall, MN 56258  
+Measurement  
 
-1 MDH-licensed professional
+### [Camden Valley Home Inspections](https://mnhomesalepros.com/firms/camden-valley-home-inspections-m045/)
 
-* John Schaefer (RMEA-00089)
+1860 222nd St, Lynd, MN 56157
+
+**1 MDH-licensed professional**
+
+- Randall Kor (RMEA-00273)
+
+Service area (per MDH): 100 miles  
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M045)
+
+[Details](https://mnhomesalepros.com/firms/camden-valley-home-inspections-m045/)
+
+Measurement  
+
+### [Institute for Environmental Assessment](https://mnhomesalepros.com/firms/institute-for-environmental-assessment-m132/)
+
+[**3.2** (6) Google](https://mnhomesalepros.com/firms/institute-for-environmental-assessment-m132/#google-rating)
+
+1420 E College Dr, #800, Marshall, MN 56258
+
+**1 MDH-licensed professional**
+
+- John Schaefer (RMEA-00089)
 
 Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M132)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M132)
 
-✔ MDH radon license MeasurementMitigation
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M132)
 
-### Scarcely Ltd
+[Details](https://mnhomesalepros.com/firms/institute-for-environmental-assessment-m132/)
 
-2847 269th Ave, Marshall, MN 56258  
+Measurement, Mitigation  
 
-1 MDH-licensed professional
+### [Scarcely Ltd](https://mnhomesalepros.com/firms/scarcely-ltd-m229/)
 
-* Brian Swalboski (RMITS-00055)
+2847 269th Ave, Marshall, MN 56258
+
+**1 MDH-licensed professional**
+
+- Brian Swalboski (RMITS-00055)
 
 Service area (per MDH): 50 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M229)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M229)
 
-✔ MDH radon license MeasurementMitigation
+[Details](https://mnhomesalepros.com/firms/scarcely-ltd-m229/)
 
-### Thor Wiebe Home Inspections
+Measurement, Mitigation  
 
-903 Boxelder Ave, Marshall, MN 56258  
+### [Thor Wiebe Home Inspections](https://mnhomesalepros.com/firms/thor-wiebe-home-inspections-m243/)
 
-1 MDH-licensed professional
+[**5.0** (5) Google](https://mnhomesalepros.com/firms/thor-wiebe-home-inspections-m243/#google-rating)
 
-* Thor Wiebe (RMITS-00001)
+903 Boxelder Ave, Marshall, MN 56258
+
+**1 MDH-licensed professional**
+
+- Thor Wiebe (RMITS-00001)
 
 Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M243)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M243)
 
-✔ MDH radon license Measurement
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M243)
 
-### MG Home Inspections
+[Details](https://mnhomesalepros.com/firms/thor-wiebe-home-inspections-m243/)
 
-2968 160th Ave, Minneota, MN 56264  
+Measurement  
 
-1 MDH-licensed professional
+### [MG Home Inspections](https://mnhomesalepros.com/firms/mg-home-inspections-m158/)
 
-* Matthew Gillund (RMEA-00153)
+2968 160th Ave, Minneota, MN 56264
+
+**1 MDH-licensed professional**
+
+- Matthew Gillund (RMEA-00153)
 
 Service area (per MDH): 100 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M158)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M158)
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+[Details](https://mnhomesalepros.com/firms/mg-home-inspections-m158/)
 
-## Want licensed pros in Lyon County to contact you?
+From the [MDH radon service provider list](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved October 12, 2026. Most radon pros serve the whole state.
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=lyon)
+**Need licensed pros in Lyon County?**
 
-## Frequently asked questions
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
 
-**How many licensed septic (SSTS) inspectors are in Lyon County, MN?**
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=lyon)
 
-2 MPCA-licensed SSTS inspector businesses list an address in Lyon County (data last verified 2026-10-12). Many work across counties, so ask whether they cover your property.
+## Neighboring counties
 
-**Do I need a septic inspection to sell a house in Lyon County, MN?**
+- [Lincoln County](https://mnhomesalepros.com/county/lincoln/)
+- [Murray County](https://mnhomesalepros.com/county/murray/)
+- [Pipestone County](https://mnhomesalepros.com/county/pipestone/)
+- [Redwood County](https://mnhomesalepros.com/county/redwood/)
+- [All counties](https://mnhomesalepros.com/counties/)
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## Related guides
 
-**Who does radon testing in Lyon County, MN?**
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
 
-7 MDH-licensed radon businesses list an address in Lyon County. Most radon pros list a statewide service area, so pros based elsewhere may also cover the county.
-
-**Is a radon test required to sell a home in Minnesota?**
-
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
-
-**How do I get quotes from licensed pros in Lyon County?**
-
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
-
-## Which counties border Lyon County, MN?
-
-[Lincoln County](https://mnhomesalepros.com/county/lincoln/) · [Murray County](https://mnhomesalepros.com/county/murray/) · [Pipestone County](https://mnhomesalepros.com/county/pipestone/) · [Redwood County](https://mnhomesalepros.com/county/redwood/)
-
-## Guides
-
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+Sources are linked where they are used. General information, not legal advice.

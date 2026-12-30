@@ -1,120 +1,139 @@
 ---
 title: "Septic Inspectors & Radon Pros in Chisago County, MN"
-description: "Chisago County, MN: 3 MPCA-licensed septic (SSTS) inspectors and 2 MDH-licensed radon businesses with a local address, from official records."
+description: "Chisago County, MN: 3 MPCA-licensed septic inspectors and 2 MDH-licensed radon businesses, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/chisago/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › Chisago County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / Chisago County
 
 # Septic inspectors and radon pros in Chisago County, MN
 
-**Quick answer:** For sellers, buyers and agents in Chisago County, MN: MN Home Sale Pros lists 3 MPCA-licensed SSTS (septic) inspector businesses and 2 MDH-licensed radon businesses with an address in Chisago County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 3 MPCA-licensed septic inspectors and 2 MDH-licensed radon businesses with an address in Chisago County, Minnesota. Before hiring, ask whether the firm covers your property.
 
-3 MPCA-licensed SSTS inspector businesses and 2 MDH-licensed radon businesses list an address in Chisago County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in Chisago County, MN? (3)
+### Septic systems
 
-3 MPCA-licensed SSTS inspector businesses list an address in Chisago County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed Inspector
+### Radon
 
-### Zierke Soil Testing, LLC
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-28587 Jeffrey Ave, Chisago City, MN 55013  
+## Septic inspectors in Chisago County (3)
+
+Inspector  
+
+### [Zierke Soil Testing, LLC](https://mnhomesalepros.com/firms/zierke-soil-testing-llc-sl119/)
+
+28587 Jeffrey Ave, Chisago City, MN 55013
 
 Certified staff: Benjamin J Zierke  
 Also licensed: Designer  
 License L119, expires 2028-04-14 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL119)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL119)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL119)
 
-### AT Septic Inspection & Design Inc
+[Details](https://mnhomesalepros.com/firms/zierke-soil-testing-llc-sl119/)
 
-49861 Government Rd, Rush City, MN 55069  
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [AT Septic Inspection & Design Inc](https://mnhomesalepros.com/firms/at-septic-inspection-design-inc-sl3886/)
+
+49861 Government Rd, Rush City, MN 55069
 
 Certified staff: Amy J Thompson  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
 License L3886, expires 2027-08-12 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL3886)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL3886)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL3886)
 
-### Thompsons Sewer Service & Soil Testing Inc
+[Details](https://mnhomesalepros.com/firms/at-septic-inspection-design-inc-sl3886/)
 
-49861 Government Rd, Rush City, MN 55069  
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [Thompsons Sewer Service & Soil Testing Inc](https://mnhomesalepros.com/firms/thompsons-sewer-service-soil-testing-inc-sl261/)
+
+[**4.6** (35) Google](https://mnhomesalepros.com/firms/thompsons-sewer-service-soil-testing-inc-sl261/#google-rating)
+
+49861 Government Rd, Rush City, MN 55069
 
 Certified staff: Amy J Thompson, Cindy L Thompson, Gerald P Thompson, Phillip E Thompson  
 Also licensed: Designer, Maintainer, Service provider  
 License L261, expires 2027-03-20 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL261)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL261)
 
-## Who does radon testing and mitigation in Chisago County, MN? (2)
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL261)
 
-2 MDH-licensed radon businesses list an address in Chisago County. Most radon pros list a statewide service area.
+[Details](https://mnhomesalepros.com/firms/thompsons-sewer-service-soil-testing-inc-sl261/)
 
-✔ MDH radon license MeasurementMitigation
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-### Solution Enhance LLC
+## Radon pros in Chisago County (2)
 
-2816 183rd Ave NE, East Bethel, MN 55092  
+Measurement, Mitigation  
 
-2 MDH-licensed professionals
+### [Solution Enhance LLC](https://mnhomesalepros.com/firms/solution-enhance-llc-m234/)
 
-* Ngao Vang (RMEA-00616)
-* Yia Xiong (RMITS-00053)
+[**5.0** (56) Google](https://mnhomesalepros.com/firms/solution-enhance-llc-m234/#google-rating)
 
-Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M234)
+2816 183rd Ave NE, East Bethel, MN 55092
 
-✔ MDH radon license MeasurementMitigation
+**2 MDH-licensed professionals**
 
-### Hss
-
-3140 Viking Blvd NE, Wyoming, MN 55092  
-
-2 MDH-licensed professionals
-
-* Henry Donnay (RMIT-00134)
-* Walt Donnay (RMIT-00027)
+- Ngao Vang (RMEA-00616)
+- Yia Xiong (RMITS-00053)
 
 Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M114)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M234)
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M234)
 
-## Want licensed pros in Chisago County to contact you?
+[Details](https://mnhomesalepros.com/firms/solution-enhance-llc-m234/)
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=chisago)
+Measurement, Mitigation  
 
-## Frequently asked questions
+### [Hss](https://mnhomesalepros.com/firms/hss-m114/)
 
-**How many licensed septic (SSTS) inspectors are in Chisago County, MN?**
+[**4.0** (8) Google](https://mnhomesalepros.com/firms/hss-m114/#google-rating)
 
-3 MPCA-licensed SSTS inspector businesses list an address in Chisago County (data last verified 2026-10-12). Many work across counties, so ask whether they cover your property.
+3140 Viking Blvd NE, Wyoming, MN 55092
 
-**Do I need a septic inspection to sell a house in Chisago County, MN?**
+**2 MDH-licensed professionals**
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+- Henry Donnay (RMIT-00134)
+- Walt Donnay (RMIT-00027)
 
-**Who does radon testing in Chisago County, MN?**
+Service area (per MDH): Statewide  
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M114)
 
-2 MDH-licensed radon businesses list an address in Chisago County. Most radon pros list a statewide service area, so pros based elsewhere may also cover the county.
+[Details](https://mnhomesalepros.com/firms/hss-m114/)
 
-**Is a radon test required to sell a home in Minnesota?**
+From the [MDH radon service provider list](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved October 12, 2026. Most radon pros serve the whole state.
 
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
+**Need licensed pros in Chisago County?**
 
-**How do I get quotes from licensed pros in Chisago County?**
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
 
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=chisago)
 
-## Which counties border Chisago County, MN?
+## Neighboring counties
 
-[Anoka County](https://mnhomesalepros.com/county/anoka/) · [Isanti County](https://mnhomesalepros.com/county/isanti/) · [Kanabec County](https://mnhomesalepros.com/county/kanabec/) · [Pine County](https://mnhomesalepros.com/county/pine/) · [Washington County](https://mnhomesalepros.com/county/washington/)
+- [Anoka County](https://mnhomesalepros.com/county/anoka/)
+- [Isanti County](https://mnhomesalepros.com/county/isanti/)
+- [Kanabec County](https://mnhomesalepros.com/county/kanabec/)
+- [Pine County](https://mnhomesalepros.com/county/pine/)
+- [Washington County](https://mnhomesalepros.com/county/washington/)
+- [All counties](https://mnhomesalepros.com/counties/)
 
-## Guides
+## Related guides
 
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+
+Sources are linked where they are used. General information, not legal advice.

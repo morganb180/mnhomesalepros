@@ -1,228 +1,300 @@
 ---
 title: "Septic Inspectors & Radon Pros in Becker County, MN"
-description: "Becker County, MN: 13 MPCA-licensed septic (SSTS) inspectors and 2 MDH-licensed radon businesses with a local address, from official records."
+description: "Becker County, MN: 13 MPCA-licensed septic inspectors and 2 MDH-licensed radon businesses, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/becker/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › Becker County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / Becker County
 
 # Septic inspectors and radon pros in Becker County, MN
 
-**Quick answer:** For sellers, buyers and agents in Becker County, MN: MN Home Sale Pros lists 13 MPCA-licensed SSTS (septic) inspector businesses and 2 MDH-licensed radon businesses with an address in Becker County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 13 MPCA-licensed septic inspectors and 2 MDH-licensed radon businesses with an address in Becker County, Minnesota. Before hiring, ask whether the firm covers your property.
 
-13 MPCA-licensed SSTS inspector businesses and 2 MDH-licensed radon businesses list an address in Becker County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in Becker County, MN? (13)
+### Septic systems
 
-13 MPCA-licensed SSTS inspector businesses list an address in Becker County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed Inspector
+### Radon
 
-### Ohm Excavating LLC
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-PO Box 273, Audubon, MN 56511  
+## Septic inspectors in Becker County (13)
+
+Inspector  
+
+### [Ohm Excavating LLC](https://mnhomesalepros.com/firms/ohm-excavating-llc-sl4034/)
+
+[**3.2** (5) Google](https://mnhomesalepros.com/firms/ohm-excavating-llc-sl4034/#google-rating)
+
+PO Box 273, Audubon, MN 56511
 
 Certified staff: Chris M Ohm, Olivia G Ohm  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
 License L4034, expires 2026-10-24 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4034)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4034)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4034)
 
-### Ohm Septic Design & Inspection LLC
+[Details](https://mnhomesalepros.com/firms/ohm-excavating-llc-sl4034/)
 
-PO Box 273, Audubon, MN 56511  
+Inspector  
+
+### [Ohm Septic Design & Inspection LLC](https://mnhomesalepros.com/firms/ohm-septic-design-inspection-llc-sl4423/)
+
+PO Box 273, Audubon, MN 56511
 
 Certified staff: Chris M Ohm, Olivia G Ohm  
 Also licensed: Designer, Maintainer, Service provider  
 License L4423, expires 2027-02-26 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4423)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4423)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4423)
 
-### Renner Excavating LLC
+[Details](https://mnhomesalepros.com/firms/ohm-septic-design-inspection-llc-sl4423/)
 
-14306 County Hwy 11, Audubon, MN 56511  
+Inspector  
+
+### [Renner Excavating LLC](https://mnhomesalepros.com/firms/renner-excavating-llc-sl2567/)
+
+[**5.0** (4) Google](https://mnhomesalepros.com/firms/renner-excavating-llc-sl2567/#google-rating)
+
+14306 County Hwy 11, Audubon, MN 56511
 
 Certified staff: Rick A Renner  
 Also licensed: Designer, Installer, Pipelayer  
 License L2567, expires 2027-03-29 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2567)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2567)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2567)
 
-### A1 Septic Service and Excavating LLC
+[Details](https://mnhomesalepros.com/firms/renner-excavating-llc-sl2567/)
 
-308 Shorewood Cir, Detroit Lakes, MN 56501  
+Inspector  
+
+### [A1 Septic Service and Excavating LLC](https://mnhomesalepros.com/firms/a1-septic-service-and-excavating-llc-sl2029/)
+
+308 Shorewood Cir, Detroit Lakes, MN 56501
 
 Certified staff: Patricia M Stock  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
 License L2029, expires 2026-11-07 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2029)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2029)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2029)
 
-### Hough Inc of Detroit Lakes
+[Details](https://mnhomesalepros.com/firms/a1-septic-service-and-excavating-llc-sl2029/)
 
-PO Box 2, Detroit Lakes, MN 56502  
+Inspector  
+
+### [Hough Inc of Detroit Lakes](https://mnhomesalepros.com/firms/hough-inc-of-detroit-lakes-sl770/)
+
+[**4.2** (21) Google](https://mnhomesalepros.com/firms/hough-inc-of-detroit-lakes-sl770/#google-rating)
+
+PO Box 2, Detroit Lakes, MN 56502
 
 Certified staff: Michael G Hough  
 Also licensed: Designer, Installer, Pipelayer  
 License L770, expires 2028-05-22 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL770)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL770)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL770)
 
-### Stenger Excavating LLC
+[Details](https://mnhomesalepros.com/firms/hough-inc-of-detroit-lakes-sl770/)
 
-35295 State Hwy 34, Detroit Lakes, MN 56501  
+Inspector  
+
+### [Stenger Excavating LLC](https://mnhomesalepros.com/firms/stenger-excavating-llc-sl553/)
+
+35295 State Hwy 34, Detroit Lakes, MN 56501
 
 Certified staff: Christopher L Stenger, Timothy L Stenger  
 Also licensed: Designer, Installer, Pipelayer  
 License L553, expires 2027-03-15 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL553)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL553)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL553)
 
-### Vareberg Backhoe Services
+[Details](https://mnhomesalepros.com/firms/stenger-excavating-llc-sl553/)
 
-19458 US Hwy 59, Detroit Lakes, MN 56501  
+Inspector  
+
+### [Vareberg Backhoe Services](https://mnhomesalepros.com/firms/vareberg-backhoe-services-sl1910/)
+
+[**5.0** (2) Google](https://mnhomesalepros.com/firms/vareberg-backhoe-services-sl1910/#google-rating)
+
+19458 US Hwy 59, Detroit Lakes, MN 56501
 
 Certified staff: Richard A Vareberg  
 Also licensed: Designer, Installer, Pipelayer  
 License L1910, expires 2026-10-29 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1910)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1910)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL1910)
 
-### JenCo Services, LLC
+[Details](https://mnhomesalepros.com/firms/vareberg-backhoe-services-sl1910/)
 
-30694 137th St, Frazee, MN 56544  
+Inspector  
+
+### [JenCo Services, LLC](https://mnhomesalepros.com/firms/jenco-services-llc-sl4041/)
+
+30694 137th St, Frazee, MN 56544
 
 Certified staff: James R Piper, Torey A Sonnenberg  
 Also licensed: Designer  
 License L4041, expires 2027-05-07 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4041)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4041)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4041)
 
-### Cubed B LLC
+[Details](https://mnhomesalepros.com/firms/jenco-services-llc-sl4041/)
 
-13248 US Hwy 10, Lake Park, MN 56554  
+Inspector  
+
+### [Cubed B LLC](https://mnhomesalepros.com/firms/cubed-b-llc-sl4142/)
+
+[**3.5** (13) Google](https://mnhomesalepros.com/firms/cubed-b-llc-sl4142/#google-rating)
+
+13248 US Hwy 10, Lake Park, MN 56554
 
 Certified staff: Brant B Bigger  
 Also licensed: Designer, Service provider  
 License L4142, expires 2026-12-08 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4142)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4142)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4142)
 
-### Deweys Septic Service LLC
+[Details](https://mnhomesalepros.com/firms/cubed-b-llc-sl4142/)
 
-13384 County Hwy 4, Lake Park, MN 56554  
+Inspector  
+
+### [Deweys Septic Service LLC](https://mnhomesalepros.com/firms/deweys-septic-service-llc-sl2884/)
+
+[**4.9** (14) Google](https://mnhomesalepros.com/firms/deweys-septic-service-llc-sl2884/#google-rating)
+
+13384 County Hwy 4, Lake Park, MN 56554
 
 Certified staff: David L Ohm, Timothy D Smith  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
 License L2884, expires 2027-06-30 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2884)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2884)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2884)
 
-### Racer Construction Inc
+[Details](https://mnhomesalepros.com/firms/deweys-septic-service-llc-sl2884/)
 
-26299 Eagle Bay Ave, Osage, MN 56570  
+Inspector  
+
+### [Racer Construction Inc](https://mnhomesalepros.com/firms/racer-construction-inc-sl2122/)
+
+[**5.0** (5) Google](https://mnhomesalepros.com/firms/racer-construction-inc-sl2122/#google-rating)
+
+26299 Eagle Bay Ave, Osage, MN 56570
 
 Certified staff: Jody A Yliniemi, Joshua A Yliniemi, Mason K Yliniemi  
 Also licensed: Designer, Installer, Pipelayer  
 License L2122, expires 2029-03-08 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2122)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2122)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2122)
 
-### Winterberger Inspections
+[Details](https://mnhomesalepros.com/firms/racer-construction-inc-sl2122/)
 
-24685 Washington Dr, Osage, MN 56570  
+Inspector  
+
+### [Winterberger Inspections](https://mnhomesalepros.com/firms/winterberger-inspections-sl1565/)
+
+24685 Washington Dr, Osage, MN 56570
 
 Certified staff: Alan Winterberger  
 Also licensed: Designer  
 License L1565, expires 2027-01-10 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1565)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1565)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL1565)
 
-### Darryl Bergstrom Backhoe Services
+[Details](https://mnhomesalepros.com/firms/winterberger-inspections-sl1565/)
 
-36554 SW Height Of Land Dr, Rochert, MN 56578  
+Inspector  
+
+### [Darryl Bergstrom Backhoe Services](https://mnhomesalepros.com/firms/darryl-bergstrom-backhoe-services-sl478/)
+
+36554 SW Height Of Land Dr, Rochert, MN 56578
 
 Certified staff: Darryl W Bergstrom  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
 License L478, expires 2027-03-13 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL478)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL478)
 
-## Who does radon testing and mitigation in Becker County, MN? (2)
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL478)
 
-2 MDH-licensed radon businesses list an address in Becker County. Most radon pros list a statewide service area.
+[Details](https://mnhomesalepros.com/firms/darryl-bergstrom-backhoe-services-sl478/)
 
-✔ MDH radon license Measurement
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-### Horizon Inspections LLC
+## Radon pros in Becker County (2)
 
-PO Box 1465, Detroit Lakes, MN 56502  
+Measurement  
 
-1 MDH-licensed professional
+### [Horizon Inspections LLC](https://mnhomesalepros.com/firms/horizon-inspections-llc-m113/)
 
-* Chris Songstad (RMEA-00234)
+[**5.0** (240) Google](https://mnhomesalepros.com/firms/horizon-inspections-llc-m113/#google-rating)
 
-Service area (per MDH): 100 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M113)
+PO Box 1465, Detroit Lakes, MN 56502
 
-✔ MDH radon license Measurement
+**1 MDH-licensed professional**
 
-### Plains to Lakes Home Inspections LLC
-
-22857 Pearl Cir., Detroit Lakes, MN 56501  
-
-1 MDH-licensed professional
-
-* Shawn Dawson (RMEA-00506)
+- Chris Songstad (RMEA-00234)
 
 Service area (per MDH): 100 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M183)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M113)
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M113)
 
-## Want licensed pros in Becker County to contact you?
+[Details](https://mnhomesalepros.com/firms/horizon-inspections-llc-m113/)
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=becker)
+Measurement  
 
-## Frequently asked questions
+### [Plains to Lakes Home Inspections LLC](https://mnhomesalepros.com/firms/plains-to-lakes-home-inspections-llc-m183/)
 
-**How many licensed septic (SSTS) inspectors are in Becker County, MN?**
+22857 Pearl Cir., Detroit Lakes, MN 56501
 
-13 MPCA-licensed SSTS inspector businesses list an address in Becker County (data last verified 2026-10-12). Many work across counties, so ask whether they cover your property.
+**1 MDH-licensed professional**
 
-**Do I need a septic inspection to sell a house in Becker County, MN?**
+- Shawn Dawson (RMEA-00506)
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+Service area (per MDH): 100 miles  
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M183)
 
-**Who does radon testing in Becker County, MN?**
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M183)
 
-2 MDH-licensed radon businesses list an address in Becker County. Most radon pros list a statewide service area, so pros based elsewhere may also cover the county.
+[Details](https://mnhomesalepros.com/firms/plains-to-lakes-home-inspections-llc-m183/)
 
-**Is a radon test required to sell a home in Minnesota?**
+From the [MDH radon service provider list](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved October 12, 2026. Most radon pros serve the whole state.
 
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
+**Need licensed pros in Becker County?**
 
-**How do I get quotes from licensed pros in Becker County?**
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
 
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=becker)
 
-## Which counties border Becker County, MN?
+## Neighboring counties
 
-[Clay County](https://mnhomesalepros.com/county/clay/) · [Clearwater County](https://mnhomesalepros.com/county/clearwater/) · [Hubbard County](https://mnhomesalepros.com/county/hubbard/) · [Mahnomen County](https://mnhomesalepros.com/county/mahnomen/) · [Otter Tail County](https://mnhomesalepros.com/county/otter-tail/) · [Wadena County](https://mnhomesalepros.com/county/wadena/)
+- [Clay County](https://mnhomesalepros.com/county/clay/)
+- [Clearwater County](https://mnhomesalepros.com/county/clearwater/)
+- [Hubbard County](https://mnhomesalepros.com/county/hubbard/)
+- [Mahnomen County](https://mnhomesalepros.com/county/mahnomen/)
+- [Otter Tail County](https://mnhomesalepros.com/county/otter-tail/)
+- [Wadena County](https://mnhomesalepros.com/county/wadena/)
+- [All counties](https://mnhomesalepros.com/counties/)
 
-## Guides
+## Related guides
 
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+
+Sources are linked where they are used. General information, not legal advice.

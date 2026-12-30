@@ -1,233 +1,291 @@
 ---
 title: "Septic Inspectors & Radon Pros in Crow Wing County, MN"
-description: "Crow Wing County, MN: 11 MPCA-licensed septic (SSTS) inspectors and 4 MDH-licensed radon businesses with a local address, from official records."
+description: "Crow Wing County, MN: 11 MPCA-licensed septic inspectors and 4 MDH-licensed radon businesses, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/crow-wing/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › Crow Wing County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / Crow Wing County
 
 # Septic inspectors and radon pros in Crow Wing County, MN
 
-**Quick answer:** For sellers, buyers and agents in Crow Wing County, MN: MN Home Sale Pros lists 11 MPCA-licensed SSTS (septic) inspector businesses and 4 MDH-licensed radon businesses with an address in Crow Wing County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 11 MPCA-licensed septic inspectors and 4 MDH-licensed radon businesses with an address in Crow Wing County, Minnesota. Before hiring, ask whether the firm covers your property.
 
-11 MPCA-licensed SSTS inspector businesses and 4 MDH-licensed radon businesses list an address in Crow Wing County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in Crow Wing County, MN? (11)
+### Septic systems
 
-11 MPCA-licensed SSTS inspector businesses list an address in Crow Wing County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed Inspector
+### Radon
 
-### 218 Septic LLC
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-6585 Wetherbee Rd, Brainerd, MN 56401  
+## Septic inspectors in Crow Wing County (11)
+
+Inspector  
+
+### [218 Septic LLC](https://mnhomesalepros.com/firms/218-septic-llc-sl4197/)
+
+6585 Wetherbee Rd, Brainerd, MN 56401
 
 Certified staff: Raini A Kohl  
 Also licensed: Designer  
 License L4197, expires 2027-03-03 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4197)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4197)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4197)
 
-### BT Services LLC
+[Details](https://mnhomesalepros.com/firms/218-septic-llc-sl4197/)
 
-PO Box 62, Brainerd, MN 56401  
+Inspector  
+
+### [BT Services LLC](https://mnhomesalepros.com/firms/bt-services-llc-sl2088/)
+
+PO Box 62, Brainerd, MN 56401
 
 Certified staff: Robert W Bartel  
 Also licensed: Designer, Installer, Pipelayer  
 License L2088, expires 2027-01-08 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2088)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2088)
 
-✔ MPCA SSTS licensed Inspector
+[Details](https://mnhomesalepros.com/firms/bt-services-llc-sl2088/)
 
-### Brummer Septic LLC
+Inspector  
 
-14650 Agate Ridge Rd, Brainerd, MN 56401  
+### [Brummer Septic LLC](https://mnhomesalepros.com/firms/brummer-septic-llc-sl1347/)
+
+14650 Agate Ridge Rd, Brainerd, MN 56401
 
 Certified staff: Jeffrey G Brummer  
 Also licensed: Designer  
 License L1347, expires 2027-05-20 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1347)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1347)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL1347)
 
-### Maschler Septic Consultants
+[Details](https://mnhomesalepros.com/firms/brummer-septic-llc-sl1347/)
 
-16333 County Rd 142, Brainerd, MN 56401  
+Inspector  
+
+### [Maschler Septic Consultants](https://mnhomesalepros.com/firms/maschler-septic-consultants-sl2264/)
+
+16333 County Rd 142, Brainerd, MN 56401
 
 Certified staff: Daniel W Maschler, Kaos W Maschler, LouAnn Maschler  
 Also licensed: Designer, Installer, Pipelayer  
 License L2264, expires 2027-01-18 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2264)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2264)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2264)
 
-### Lakes Area Septic LLC
+[Details](https://mnhomesalepros.com/firms/maschler-septic-consultants-sl2264/)
 
-37753 Ox Lake Landing, Crosslake, MN 56442  
+Inspector  
+
+### [Lakes Area Septic LLC](https://mnhomesalepros.com/firms/lakes-area-septic-llc-sl1840/)
+
+[**4.9** (39) Google](https://mnhomesalepros.com/firms/lakes-area-septic-llc-sl1840/#google-rating)
+
+37753 Ox Lake Landing, Crosslake, MN 56442
 
 Certified staff: Amy A Wannebo, Seth R Wannebo  
 Also licensed: Designer  
 License L1840, expires 2027-02-24 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1840)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1840)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL1840)
 
-### Antonsen Excavating Inc
+[Details](https://mnhomesalepros.com/firms/lakes-area-septic-llc-sl1840/)
 
-17633 State Hwy 6, Deerwood, MN 56444  
+Inspector  
+
+### [Antonsen Excavating Inc](https://mnhomesalepros.com/firms/antonsen-excavating-inc-sl1054/)
+
+[**5.0** (3) Google](https://mnhomesalepros.com/firms/antonsen-excavating-inc-sl1054/#google-rating)
+
+17633 State Hwy 6, Deerwood, MN 56444
 
 Certified staff: Thomas L Antonsen  
 Also licensed: Designer, Installer, Pipelayer  
 License L1054, expires 2027-04-23 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1054)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1054)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL1054)
 
-### Borden Excavating Inc
+[Details](https://mnhomesalepros.com/firms/antonsen-excavating-inc-sl1054/)
 
-13110 Borden Rd, Merrifield, MN 56465  
+Inspector  
+
+### [Borden Excavating Inc](https://mnhomesalepros.com/firms/borden-excavating-inc-sl1792/)
+
+13110 Borden Rd, Merrifield, MN 56465
 
 Certified staff: Matthew T Borden  
 Also licensed: Designer, Installer, Pipelayer  
 License L1792, expires 2027-01-10 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1792)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1792)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL1792)
 
-### Martin Joyce Septic Service Inc.
+[Details](https://mnhomesalepros.com/firms/borden-excavating-inc-sl1792/)
 
-27604 County Rd 3, Merrifield, MN 56465  
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [Martin Joyce Septic Service Inc.](https://mnhomesalepros.com/firms/martin-joyce-septic-service-inc-sl2129/)
+
+27604 County Rd 3, Merrifield, MN 56465
 
 Certified staff: Carrie M Joyce, Martin J Joyce  
 Also licensed: Designer, Service provider, Pipelayer  
 License L2129, expires 2027-03-03 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2129)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2129)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2129)
 
-### Pratt's Affordable Excavating Inc
+[Details](https://mnhomesalepros.com/firms/martin-joyce-septic-service-inc-sl2129/)
 
-23069 Swan Ln, Merrifield, MN 56465  
+Inspector  
+
+### [Pratt's Affordable Excavating Inc](https://mnhomesalepros.com/firms/pratt-s-affordable-excavating-inc-sl1341/)
+
+[**3.8** (4) Google](https://mnhomesalepros.com/firms/pratt-s-affordable-excavating-inc-sl1341/#google-rating)
+
+23069 Swan Ln, Merrifield, MN 56465
 
 Certified staff: Shawn G Pratt  
 Also licensed: Designer, Installer, Pipelayer  
 License L1341, expires 2027-07-11 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1341)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1341)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL1341)
 
-### Paul Smith Contracting
+[Details](https://mnhomesalepros.com/firms/pratt-s-affordable-excavating-inc-sl1341/)
 
-23571 Mollie Lake Rd, Nisswa, MN 56468  
+Inspector  
+
+### [Paul Smith Contracting](https://mnhomesalepros.com/firms/paul-smith-contracting-sl3464/)
+
+23571 Mollie Lake Rd, Nisswa, MN 56468
 
 Certified staff: Paul J Smith  
 Also licensed: Designer, Installer, Pipelayer  
 License L3464, expires 2027-08-01 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL3464)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL3464)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL3464)
 
-### Underground Designs LLC
+[Details](https://mnhomesalepros.com/firms/paul-smith-contracting-sl3464/)
 
-10199 Ossawinnamakee Rd, Pequot Lakes, MN 56472  
+Inspector  
+
+### [Underground Designs LLC](https://mnhomesalepros.com/firms/underground-designs-llc-sl2951/)
+
+10199 Ossawinnamakee Rd, Pequot Lakes, MN 56472
 
 Certified staff: Seth A Gravdahl  
 Also licensed: Designer, Installer, Pipelayer  
 License L2951, expires 2028-07-02 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2951)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2951)
 
-## Who does radon testing and mitigation in Crow Wing County, MN? (4)
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2951)
 
-4 MDH-licensed radon businesses list an address in Crow Wing County. Most radon pros list a statewide service area.
+[Details](https://mnhomesalepros.com/firms/underground-designs-llc-sl2951/)
 
-✔ MDH radon license Measurement
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-### IEA Inc
+## Radon pros in Crow Wing County (4)
 
-601 NW 5th St Suite #4 Suite 600, Brainerd, MN 56401  
+Measurement  
 
-1 MDH-licensed professional
+### [IEA Inc](https://mnhomesalepros.com/firms/iea-inc-m117/)
 
-* Leah Thomas (RMEA-00665)
+601 NW 5th St Suite #4 Suite 600, Brainerd, MN 56401
 
-Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M117)
+**1 MDH-licensed professional**
 
-✔ MDH radon license Measurement
-
-### Institute for Environmental Assessment
-
-601 NW 5th St, Suite #4, Brainerd, MN 56401  
-
-1 MDH-licensed professional
-
-* Grant Chapa (RMEA-00039)
+- Leah Thomas (RMEA-00665)
 
 Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M131)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M117)
 
-✔ MDH radon license MeasurementMitigation
+[Details](https://mnhomesalepros.com/firms/iea-inc-m117/)
 
-### Professional House Doctors of MN LLC
+Measurement  
 
-22680 Agate Shores Rd, Deerwood, MN 56444  
+### [Institute for Environmental Assessment](https://mnhomesalepros.com/firms/institute-for-environmental-assessment-m131/)
 
-1 MDH-licensed professional
+[**3.2** (6) Google](https://mnhomesalepros.com/firms/institute-for-environmental-assessment-m131/#google-rating)
 
-* Brian Delmore (RMITS-00037)
+601 NW 5th St, Suite #4, Brainerd, MN 56401
+
+**1 MDH-licensed professional**
+
+- Grant Chapa (RMEA-00039)
+
+Service area (per MDH): Statewide  
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M131)
+
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M131)
+
+[Details](https://mnhomesalepros.com/firms/institute-for-environmental-assessment-m131/)
+
+Measurement, Mitigation  
+
+### [Professional House Doctors of MN LLC](https://mnhomesalepros.com/firms/professional-house-doctors-of-mn-llc-m193/)
+
+[**5.0** (1) Google](https://mnhomesalepros.com/firms/professional-house-doctors-of-mn-llc-m193/#google-rating)
+
+22680 Agate Shores Rd, Deerwood, MN 56444
+
+**1 MDH-licensed professional**
+
+- Brian Delmore (RMITS-00037)
 
 Service area (per MDH): 100 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M193)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M193)
 
-✔ MDH radon license Measurement
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M193)
 
-### HomeTeam Inspection Service
+[Details](https://mnhomesalepros.com/firms/professional-house-doctors-of-mn-llc-m193/)
 
-34043 W Clear Lake Rd, Pequot Lakes, MN 56472  
+Measurement  
 
-2 MDH-licensed professionals
+### [HomeTeam Inspection Service](https://mnhomesalepros.com/firms/hometeam-inspection-service-m110/)
 
-* Kyle Holm (RMEA-00342)
-* Pam Holm (RMEA-00343)
+34043 W Clear Lake Rd, Pequot Lakes, MN 56472
+
+**2 MDH-licensed professionals**
+
+- Kyle Holm (RMEA-00342)
+- Pam Holm (RMEA-00343)
 
 Service area (per MDH): 50 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M110)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M110)
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+[Details](https://mnhomesalepros.com/firms/hometeam-inspection-service-m110/)
 
-## Want licensed pros in Crow Wing County to contact you?
+From the [MDH radon service provider list](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved October 12, 2026. Most radon pros serve the whole state.
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=crow-wing)
+**Need licensed pros in Crow Wing County?**
 
-## Frequently asked questions
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
 
-**How many licensed septic (SSTS) inspectors are in Crow Wing County, MN?**
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=crow-wing)
 
-11 MPCA-licensed SSTS inspector businesses list an address in Crow Wing County (data last verified 2026-10-12). Many work across counties, so ask whether they cover your property.
+## Neighboring counties
 
-**Do I need a septic inspection to sell a house in Crow Wing County, MN?**
+- [Aitkin County](https://mnhomesalepros.com/county/aitkin/)
+- [Cass County](https://mnhomesalepros.com/county/cass/)
+- [Mille Lacs County](https://mnhomesalepros.com/county/mille-lacs/)
+- [Morrison County](https://mnhomesalepros.com/county/morrison/)
+- [All counties](https://mnhomesalepros.com/counties/)
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## Related guides
 
-**Who does radon testing in Crow Wing County, MN?**
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
 
-4 MDH-licensed radon businesses list an address in Crow Wing County. Most radon pros list a statewide service area, so pros based elsewhere may also cover the county.
-
-**Is a radon test required to sell a home in Minnesota?**
-
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
-
-**How do I get quotes from licensed pros in Crow Wing County?**
-
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
-
-## Which counties border Crow Wing County, MN?
-
-[Aitkin County](https://mnhomesalepros.com/county/aitkin/) · [Cass County](https://mnhomesalepros.com/county/cass/) · [Mille Lacs County](https://mnhomesalepros.com/county/mille-lacs/) · [Morrison County](https://mnhomesalepros.com/county/morrison/)
-
-## Guides
-
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+Sources are linked where they are used. General information, not legal advice.

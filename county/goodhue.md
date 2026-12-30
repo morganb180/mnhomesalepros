@@ -1,154 +1,183 @@
 ---
 title: "Septic Inspectors & Radon Pros in Goodhue County, MN"
-description: "Goodhue County, MN: 5 MPCA-licensed septic (SSTS) inspectors and 3 MDH-licensed radon businesses with a local address, from official records."
+description: "Goodhue County, MN: 5 MPCA-licensed septic inspectors and 3 MDH-licensed radon businesses, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/goodhue/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › Goodhue County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / Goodhue County
 
 # Septic inspectors and radon pros in Goodhue County, MN
 
-**Quick answer:** For sellers, buyers and agents in Goodhue County, MN: MN Home Sale Pros lists 5 MPCA-licensed SSTS (septic) inspector businesses and 3 MDH-licensed radon businesses with an address in Goodhue County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 5 MPCA-licensed septic inspectors and 3 MDH-licensed radon businesses with an address in Goodhue County, Minnesota. Before hiring, ask whether the firm covers your property.
 
-5 MPCA-licensed SSTS inspector businesses and 3 MDH-licensed radon businesses list an address in Goodhue County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in Goodhue County, MN? (5)
+### Septic systems
 
-5 MPCA-licensed SSTS inspector businesses list an address in Goodhue County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed Inspector
+### Radon
 
-### Environmental Design Group Inc
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-30581 Wild Turkey Ct, Frontenac, MN 55026  
+## Septic inspectors in Goodhue County (5)
+
+Inspector  
+
+### [Environmental Design Group Inc](https://mnhomesalepros.com/firms/environmental-design-group-inc-sl1955/)
+
+30581 Wild Turkey Ct, Frontenac, MN 55026
 
 Certified staff: Chris A Bosshart, Ryan M Langhans  
 Also licensed: Designer, Service provider  
 License L1955, expires 2027-04-10 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1955)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1955)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL1955)
 
-### Bruce's Backhoe Service
+[Details](https://mnhomesalepros.com/firms/environmental-design-group-inc-sl1955/)
 
-36130 Cty 2 Blvd, Goodhue, MN 55027  
+Inspector  
+
+### [Bruce's Backhoe Service](https://mnhomesalepros.com/firms/bruce-s-backhoe-service-sl1993/)
+
+36130 Cty 2 Blvd, Goodhue, MN 55027
 
 Certified staff: Bruce W Holst  
 Also licensed: Designer, Installer, Pipelayer  
 License L1993, expires 2026-10-16 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1993)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1993)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Details](https://mnhomesalepros.com/firms/bruce-s-backhoe-service-sl1993/)
 
-### Voight Electric & Construction Inc
+Inspector, Intermediate Inspector, Advanced Inspector  
 
-32977 County 7 Blvd, Goodhue, MN 55027  
+### [Voight Electric & Construction Inc](https://mnhomesalepros.com/firms/voight-electric-construction-inc-sl3330/)
+
+[**5.0** (1) Google](https://mnhomesalepros.com/firms/voight-electric-construction-inc-sl3330/#google-rating)
+
+32977 County 7 Blvd, Goodhue, MN 55027
 
 Certified staff: Daniel J Voight  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
 License L3330, expires 2027-05-20 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL3330)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL3330)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL3330)
 
-### MJS of Red Wing Inc
+[Details](https://mnhomesalepros.com/firms/voight-electric-construction-inc-sl3330/)
 
-PO Box 46, Red Wing, MN 55066  
+Inspector  
+
+### [MJS of Red Wing Inc](https://mnhomesalepros.com/firms/mjs-of-red-wing-inc-sl1575/)
+
+[**4.4** (7) Google](https://mnhomesalepros.com/firms/mjs-of-red-wing-inc-sl1575/#google-rating)
+
+PO Box 46, Red Wing, MN 55066
 
 Certified staff: David F Klair, Debbie J Kull, James K Kull, Larry S Kull  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
 License L1575, expires 2027-03-27 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1575)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1575)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL1575)
 
-### EcoSense Septic Services, LLC
+[Details](https://mnhomesalepros.com/firms/mjs-of-red-wing-inc-sl1575/)
 
-32075 County 7 Blvd, Welch, MN 55089  
+Inspector  
+
+### [EcoSense Septic Services, LLC](https://mnhomesalepros.com/firms/ecosense-septic-services-llc-sl4177/)
+
+[**4.7** (61) Google](https://mnhomesalepros.com/firms/ecosense-septic-services-llc-sl4177/#google-rating)
+
+32075 County 7 Blvd, Welch, MN 55089
 
 Certified staff: Montana D Sense  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
 License L4177, expires 2027-06-14 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4177)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4177)
 
-## Who does radon testing and mitigation in Goodhue County, MN? (3)
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4177)
 
-3 MDH-licensed radon businesses list an address in Goodhue County. Most radon pros list a statewide service area.
+[Details](https://mnhomesalepros.com/firms/ecosense-septic-services-llc-sl4177/)
 
-✔ MDH radon license MeasurementMitigation
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-### Radon Defense Systems
+## Radon pros in Goodhue County (3)
 
-11467 260th St E, Cannon Falls, MN 55009  
+Measurement, Mitigation  
 
-1 MDH-licensed professional
+### [Radon Defense Systems](https://mnhomesalepros.com/firms/radon-defense-systems-m207/)
 
-* Richard Beckman (RMIT-00066)
+[**4.4** (25) Google](https://mnhomesalepros.com/firms/radon-defense-systems-m207/#google-rating)
+
+11467 260th St E, Cannon Falls, MN 55009
+
+**1 MDH-licensed professional**
+
+- Richard Beckman (RMIT-00066)
 
 Service area (per MDH): 50 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M207)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M207)
 
-✔ MDH radon license Measurement
+[Details](https://mnhomesalepros.com/firms/radon-defense-systems-m207/)
 
-### Northwoods Home Inspection Group LLC
+Measurement  
 
-50710 20th Ave, Kenyon, MN 55946  
+### [Northwoods Home Inspection Group LLC](https://mnhomesalepros.com/firms/northwoods-home-inspection-group-llc-m169/)
 
-2 MDH-licensed professionals
+50710 20th Ave, Kenyon, MN 55946
 
-* James Franklin (RMEA-00650)
-* Ryan Moore (RMEA-00463)
+**2 MDH-licensed professionals**
+
+- James Franklin (RMEA-00650)
+- Ryan Moore (RMEA-00463)
 
 Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M169)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M169)
 
-✔ MDH radon license Measurement
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M169)
 
-### Olander Home Inspection Services LLC
+[Details](https://mnhomesalepros.com/firms/northwoods-home-inspection-group-llc-m169/)
 
-31109 Ski Rd Trail, Red Wing, MN 55066  
+Measurement  
 
-1 MDH-licensed professional
+### [Olander Home Inspection Services LLC](https://mnhomesalepros.com/firms/olander-home-inspection-services-llc-m172/)
 
-* Evan Olander (RMEA-00329)
+31109 Ski Rd Trail, Red Wing, MN 55066
+
+**1 MDH-licensed professional**
+
+- Evan Olander (RMEA-00329)
 
 Service area (per MDH): 100 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M172)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M172)
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+[Details](https://mnhomesalepros.com/firms/olander-home-inspection-services-llc-m172/)
 
-## Want licensed pros in Goodhue County to contact you?
+From the [MDH radon service provider list](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved October 12, 2026. Most radon pros serve the whole state.
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=goodhue)
+**Need licensed pros in Goodhue County?**
 
-## Frequently asked questions
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
 
-**How many licensed septic (SSTS) inspectors are in Goodhue County, MN?**
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=goodhue)
 
-5 MPCA-licensed SSTS inspector businesses list an address in Goodhue County (data last verified 2026-10-12). Many work across counties, so ask whether they cover your property.
+## Neighboring counties
 
-**Do I need a septic inspection to sell a house in Goodhue County, MN?**
+- [Dakota County](https://mnhomesalepros.com/county/dakota/)
+- [Dodge County](https://mnhomesalepros.com/county/dodge/)
+- [Olmsted County](https://mnhomesalepros.com/county/olmsted/)
+- [Rice County](https://mnhomesalepros.com/county/rice/)
+- [Wabasha County](https://mnhomesalepros.com/county/wabasha/)
+- [All counties](https://mnhomesalepros.com/counties/)
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## Related guides
 
-**Who does radon testing in Goodhue County, MN?**
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
 
-3 MDH-licensed radon businesses list an address in Goodhue County. Most radon pros list a statewide service area, so pros based elsewhere may also cover the county.
-
-**Is a radon test required to sell a home in Minnesota?**
-
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
-
-**How do I get quotes from licensed pros in Goodhue County?**
-
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
-
-## Which counties border Goodhue County, MN?
-
-[Dakota County](https://mnhomesalepros.com/county/dakota/) · [Dodge County](https://mnhomesalepros.com/county/dodge/) · [Olmsted County](https://mnhomesalepros.com/county/olmsted/) · [Rice County](https://mnhomesalepros.com/county/rice/) · [Wabasha County](https://mnhomesalepros.com/county/wabasha/)
-
-## Guides
-
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+Sources are linked where they are used. General information, not legal advice.

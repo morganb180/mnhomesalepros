@@ -1,400 +1,529 @@
 ---
 title: "Septic Inspectors & Radon Pros in St. Louis County, MN"
-description: "St. Louis County, MN: 24 MPCA-licensed septic (SSTS) inspectors and 6 MDH-licensed radon businesses with a local address, from official records."
+description: "St. Louis County, MN: 24 MPCA-licensed septic inspectors and 6 MDH-licensed radon businesses, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/st-louis/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › St. Louis County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / St. Louis County
 
 # Septic inspectors and radon pros in St. Louis County, MN
 
-**Quick answer:** For sellers, buyers and agents in St. Louis County, MN: MN Home Sale Pros lists 24 MPCA-licensed SSTS (septic) inspector businesses and 6 MDH-licensed radon businesses with an address in St. Louis County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 24 MPCA-licensed septic inspectors and 6 MDH-licensed radon businesses with an address in St. Louis County, Minnesota. Before hiring, ask whether the firm covers your property.
 
-24 MPCA-licensed SSTS inspector businesses and 6 MDH-licensed radon businesses list an address in St. Louis County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in St. Louis County, MN? (24)
+### Septic systems
 
-24 MPCA-licensed SSTS inspector businesses list an address in St. Louis County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed Inspector
+### Radon
 
-### Larry Marks Trucking
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-3059 County Rd 904, Babbitt, MN 55706  
+## Septic inspectors in St. Louis County (24)
+
+Inspector  
+
+### [Larry Marks Trucking](https://mnhomesalepros.com/firms/larry-marks-trucking-sl1831/)
+
+3059 County Rd 904, Babbitt, MN 55706
 
 Certified staff: Dawn M Marks  
 Also licensed: Designer, Installer, Pipelayer  
 License L1831, expires 2027-05-19 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1831)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1831)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Details](https://mnhomesalepros.com/firms/larry-marks-trucking-sl1831/)
 
-### Orton Construction and Consulting LLC
+Inspector, Intermediate Inspector, Advanced Inspector  
 
-7182 N Dark Lake Rd, Britt, MN 55710  
+### [Orton Construction and Consulting LLC](https://mnhomesalepros.com/firms/orton-construction-and-consulting-llc-sl1236/)
+
+7182 N Dark Lake Rd, Britt, MN 55710
 
 Certified staff: James K Orton  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
 License L1236, expires 2027-04-28 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1236)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1236)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL1236)
 
-### Frank Sever Dirt Works, LLC
+[Details](https://mnhomesalepros.com/firms/orton-construction-and-consulting-llc-sl1236/)
 
-5609 Sever Rd, Chisholm, MN 55719  
+Inspector  
+
+### [Frank Sever Dirt Works, LLC](https://mnhomesalepros.com/firms/frank-sever-dirt-works-llc-sl4295/)
+
+5609 Sever Rd, Chisholm, MN 55719
 
 Certified staff: Frank K Sever  
 Also licensed: Designer, Installer, Pipelayer  
 License L4295, expires 2029-04-25 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4295)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4295)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4295)
 
-### Leustek Sand & Gravel Company
+[Details](https://mnhomesalepros.com/firms/frank-sever-dirt-works-llc-sl4295/)
 
-5525 Hwy 73 N, Chisholm, MN 55719  
+Inspector  
+
+### [Leustek Sand & Gravel Company](https://mnhomesalepros.com/firms/leustek-sand-gravel-company-sl558/)
+
+5525 Hwy 73 N, Chisholm, MN 55719
 
 Certified staff: Charles A Leustek  
 Also licensed: Designer, Installer, Pipelayer  
 License L558, expires 2027-02-28 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL558)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL558)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL558)
 
-### Cloquet Constructors
+[Details](https://mnhomesalepros.com/firms/leustek-sand-gravel-company-sl558/)
 
-8432 Surakka Rd, Cloquet, MN 55720  
+Inspector  
+
+### [Cloquet Constructors](https://mnhomesalepros.com/firms/cloquet-constructors-sl941/)
+
+8432 Surakka Rd, Cloquet, MN 55720
 
 Certified staff: Matt R Vukonich, Richard E Vukonich  
 Also licensed: Designer, Installer, Pipelayer  
 License L941, expires 2027-05-01 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL941)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL941)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL941)
 
-### Bodri Enterprises, Inc.
+[Details](https://mnhomesalepros.com/firms/cloquet-constructors-sl941/)
 
-8675 Hwy 115, Cook, MN 55723  
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [Bodri Enterprises, Inc.](https://mnhomesalepros.com/firms/bodri-enterprises-inc-sl4284/)
+
+8675 Hwy 115, Cook, MN 55723
 
 Certified staff: Michael S Bodri  
 Also licensed: Designer, Service provider  
 License L4284, expires 2029-03-22 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4284)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4284)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4284)
 
-### JP Dirt Work LLC
+[Details](https://mnhomesalepros.com/firms/bodri-enterprises-inc-sl4284/)
 
-9243 Armstrong Rd, Cook, MN 55723  
+Inspector  
+
+### [JP Dirt Work LLC](https://mnhomesalepros.com/firms/jp-dirt-work-llc-sl4453/)
+
+9243 Armstrong Rd, Cook, MN 55723
 
 Certified staff: Joe T Paakkonen  
 Also licensed: Designer, Installer, Pipelayer  
 License L4453, expires 2027-06-18 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4453)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4453)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4453)
 
-### Viitas Excavating Inc
+[Details](https://mnhomesalepros.com/firms/jp-dirt-work-llc-sl4453/)
 
-10520 Buboltz Rd, Cook, MN 55723  
+Inspector  
+
+### [Viitas Excavating Inc](https://mnhomesalepros.com/firms/viitas-excavating-inc-sl1724/)
+
+[**4.9** (13) Google](https://mnhomesalepros.com/firms/viitas-excavating-inc-sl1724/#google-rating)
+
+10520 Buboltz Rd, Cook, MN 55723
 
 Certified staff: Richard E Viita  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
 License L1724, expires 2029-05-11 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1724)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1724)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL1724)
 
-### Digger DJ, Inc.
+[Details](https://mnhomesalepros.com/firms/viitas-excavating-inc-sl1724/)
 
-5776 Rice Lake Rd, Duluth, MN 55803  
+Inspector  
+
+### [Digger DJ, Inc.](https://mnhomesalepros.com/firms/digger-dj-inc-sl1613/)
+
+[**5.0** (6) Google](https://mnhomesalepros.com/firms/digger-dj-inc-sl1613/#google-rating)
+
+5776 Rice Lake Rd, Duluth, MN 55803
 
 Certified staff: Darrel D Johnson  
 Also licensed: Designer, Installer, Pipelayer  
 License L1613, expires 2029-04-09 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1613)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1613)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Details](https://mnhomesalepros.com/firms/digger-dj-inc-sl1613/)
 
-### Jeff Crosby
+Inspector, Intermediate Inspector, Advanced Inspector  
 
-1608 Middle Rd, Duluth, MN 55811  
+### [Jeff Crosby](https://mnhomesalepros.com/firms/jeff-crosby-sl2928/)
+
+1608 Middle Rd, Duluth, MN 55811
 
 Certified staff: Jeffrey L Crosby  
 Also licensed: Designer  
 License L2928, expires 2027-06-26 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2928)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2928)
 
-✔ MPCA SSTS licensed Inspector
+[Details](https://mnhomesalepros.com/firms/jeff-crosby-sl2928/)
 
-### Northern Environmental Solutions LLC
+Inspector  
 
-3867 Sandberg Rd, Duluth, MN 55810  
+### [Northern Environmental Solutions LLC](https://mnhomesalepros.com/firms/northern-environmental-solutions-llc-sl4072/)
+
+[**5.0** (3) Google](https://mnhomesalepros.com/firms/northern-environmental-solutions-llc-sl4072/#google-rating)
+
+3867 Sandberg Rd, Duluth, MN 55810
 
 Certified staff: Anna L Parrott, Mike W Parrott  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
 License L4072, expires 2027-08-20 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4072)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4072)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4072)
 
-### Northern Lakes Septic LLC
+[Details](https://mnhomesalepros.com/firms/northern-environmental-solutions-llc-sl4072/)
 
-5327 Ugstad Junction Rd, Duluth, MN 55810  
+Inspector  
+
+### [Northern Lakes Septic LLC](https://mnhomesalepros.com/firms/northern-lakes-septic-llc-sl4463/)
+
+[**5.0** (1) Google](https://mnhomesalepros.com/firms/northern-lakes-septic-llc-sl4463/#google-rating)
+
+5327 Ugstad Junction Rd, Duluth, MN 55810
 
 Certified staff: Bradley J Furlong  
 Also licensed: Service provider  
 License L4463, expires 2027-08-18 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4463)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4463)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4463)
 
-### Spectrum Research, Inc.
+[Details](https://mnhomesalepros.com/firms/northern-lakes-septic-llc-sl4463/)
 
-211 Mygatt Ave, Duluth, MN 55803  
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [Spectrum Research, Inc.](https://mnhomesalepros.com/firms/spectrum-research-inc-sl2215/)
+
+[**5.0** (1) Google](https://mnhomesalepros.com/firms/spectrum-research-inc-sl2215/#google-rating)
+
+211 Mygatt Ave, Duluth, MN 55803
 
 Certified staff: James C Balogh PSS  
 Also licensed: Designer, Service provider  
 License L2215, expires 2027-05-29 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2215)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2215)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2215)
 
-### Swampthing Environmental LLC
+[Details](https://mnhomesalepros.com/firms/spectrum-research-inc-sl2215/)
 
-4057 Emerson Rd, Duluth, MN 55803  
+Inspector  
+
+### [Swampthing Environmental LLC](https://mnhomesalepros.com/firms/swampthing-environmental-llc-sl2142/)
+
+4057 Emerson Rd, Duluth, MN 55803
 
 Certified staff: Mitchum A Johnson  
 Also licensed: Designer, Service provider  
 License L2142, expires 2027-12-23 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2142)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2142)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2142)
 
-### Northern Geoseptic Inc
+[Details](https://mnhomesalepros.com/firms/swampthing-environmental-llc-sl2142/)
 
-201 E Boundary St, Ely, MN 55731  
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [Northern Geoseptic Inc](https://mnhomesalepros.com/firms/northern-geoseptic-inc-sl4321/)
+
+201 E Boundary St, Ely, MN 55731
 
 Certified staff: Michael T Heiman  
 Also licensed: Designer, Service provider  
 License L4321, expires 2029-07-06 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4321)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4321)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4321)
 
-### A1 Services Inc
+[Details](https://mnhomesalepros.com/firms/northern-geoseptic-inc-sl4321/)
 
-2715 Hwy 37, Eveleth, MN 55734  
+Inspector  
+
+### [A1 Services Inc](https://mnhomesalepros.com/firms/a1-services-inc-sl315/)
+
+[**5.0** (148) Google](https://mnhomesalepros.com/firms/a1-services-inc-sl315/#google-rating)
+
+2715 Hwy 37, Eveleth, MN 55734
 
 Certified staff: James A Bertucci, James E Bertucci  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
 License L315, expires 2027-03-25 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL315)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL315)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL315)
 
-### Bougalis Construction Inc
+[Details](https://mnhomesalepros.com/firms/a1-services-inc-sl315/)
 
-800 Greyhound Blvd, Hibbing, MN 55746  
+Inspector  
+
+### [Bougalis Construction Inc](https://mnhomesalepros.com/firms/bougalis-construction-inc-sl2695/)
+
+[**4.2** (13) Google](https://mnhomesalepros.com/firms/bougalis-construction-inc-sl2695/#google-rating)
+
+800 Greyhound Blvd, Hibbing, MN 55746
 
 Certified staff: Christopher G Bougalis, Nickolas G Bougalis  
 Also licensed: Designer, Installer, Pipelayer  
 License L2695, expires 2027-04-05 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2695)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2695)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2695)
 
-### Emerging Technical Group Inc
+[Details](https://mnhomesalepros.com/firms/bougalis-construction-inc-sl2695/)
 
-3024 Anderson Rd, Hibbing, MN 55746  
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [Emerging Technical Group Inc](https://mnhomesalepros.com/firms/emerging-technical-group-inc-sl2386/)
+
+3024 Anderson Rd, Hibbing, MN 55746
 
 Certified staff: Timothy A Warzecha  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
 License L2386, expires 2026-11-01 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2386)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2386)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2386)
 
-### JBN Inc
+[Details](https://mnhomesalepros.com/firms/emerging-technical-group-inc-sl2386/)
 
-8842 Hwy 37, Iron, MN 55751  
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [JBN Inc](https://mnhomesalepros.com/firms/jbn-inc-sl2645/)
+
+[**5.0** (5) Google](https://mnhomesalepros.com/firms/jbn-inc-sl2645/#google-rating)
+
+8842 Hwy 37, Iron, MN 55751
 
 Certified staff: Bradley J Nygaard  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
 License L2645, expires 2029-07-19 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2645)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2645)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2645)
 
-### J C Design
+[Details](https://mnhomesalepros.com/firms/jbn-inc-sl2645/)
 
-8783 Iron Junction Rd, Iron Junction, MN 55751  
+Inspector  
+
+### [J C Design](https://mnhomesalepros.com/firms/j-c-design-sl1688/)
+
+8783 Iron Junction Rd, Iron Junction, MN 55751
 
 Certified staff: Janet K Coon  
 Also licensed: Designer  
 License L1688, expires 2027-05-08 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1688)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1688)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL1688)
 
-### CJ Septic and Repair LLC
+[Details](https://mnhomesalepros.com/firms/j-c-design-sl1688/)
 
-208 6th Ave, Proctor, MN 55810  
+Inspector  
+
+### [CJ Septic and Repair LLC](https://mnhomesalepros.com/firms/cj-septic-and-repair-llc-sl4319/)
+
+208 6th Ave, Proctor, MN 55810
 
 Certified staff: Cindy J Skibicki  
 Also licensed: Service provider  
 License L4319, expires 2027-06-26 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4319)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4319)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4319)
 
-### MATRIX Soils and Systems, Inc.
+[Details](https://mnhomesalepros.com/firms/cj-septic-and-repair-llc-sl4319/)
 
-3990 Fairview Rd, Rice Lake, MN 55803  
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [MATRIX Soils and Systems, Inc.](https://mnhomesalepros.com/firms/matrix-soils-and-systems-inc-sl2028/)
+
+3990 Fairview Rd, Rice Lake, MN 55803
 
 Certified staff: Robert W Whitmyer PSS  
 Also licensed: Designer, Service provider  
 License L2028, expires 2027-08-07 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2028)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2028)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2028)
 
-### DeCaigny Excavating Inc
+[Details](https://mnhomesalepros.com/firms/matrix-soils-and-systems-inc-sl2028/)
 
-PO Box 100, Sawyer, MN 55780  
+Inspector  
+
+### [DeCaigny Excavating Inc](https://mnhomesalepros.com/firms/decaigny-excavating-inc-sl957/)
+
+[**4.3** (4) Google](https://mnhomesalepros.com/firms/decaigny-excavating-inc-sl957/#google-rating)
+
+PO Box 100, Sawyer, MN 55780
 
 Certified staff: Madelyn F DeCaigny, Matthew W DeCaigny  
 Also licensed: Designer, Installer, Pipelayer  
 License L957, expires 2027-07-21 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL957)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL957)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL957)
 
-### Jeff Schanche
+[Details](https://mnhomesalepros.com/firms/decaigny-excavating-inc-sl957/)
 
-12570 E Rd, Side Lake, MN 55781  
+Inspector  
+
+### [Jeff Schanche](https://mnhomesalepros.com/firms/jeff-schanche-sl4053/)
+
+12570 E Rd, Side Lake, MN 55781
 
 Certified staff: Jeffrey W Schanche  
 Also licensed: Designer  
 License L4053, expires 2027-05-07 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4053)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4053)
 
-## Who does radon testing and mitigation in St. Louis County, MN? (6)
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4053)
 
-✔ MDH radon license Mitigation
+[Details](https://mnhomesalepros.com/firms/jeff-schanche-sl4053/)
 
-### Adamski Builders LLC
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-239 E Myrtle St, Duluth, MN 55811  
+## Radon pros in St. Louis County (6)
 
-1 MDH-licensed professional
+Mitigation  
 
-* Jamie Adamski (RMITS-00010)
+### [Adamski Builders LLC](https://mnhomesalepros.com/firms/adamski-builders-llc-m009/)
 
-Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M009)
+[**5.0** (1) Google](https://mnhomesalepros.com/firms/adamski-builders-llc-m009/#google-rating)
 
-✔ MDH radon license Measurement
+239 E Myrtle St, Duluth, MN 55811
 
-### Bluewater Professional Inspections
+**1 MDH-licensed professional**
 
-5220 Otsego St, Duluth, MN 55804  
-
-1 MDH-licensed professional
-
-* Dana Dargontina (RMEA-00430)
+- Jamie Adamski (RMITS-00010)
 
 Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M040)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M009)
 
-✔ MDH radon license Measurement
+[Details](https://mnhomesalepros.com/firms/adamski-builders-llc-m009/)
 
-### Van Dyke Home Inspections LLC
+Measurement  
 
-2003 Minnesota Ave, Duluth, MN 55802  
+### [Bluewater Professional Inspections](https://mnhomesalepros.com/firms/bluewater-professional-inspections-m040/)
 
-1 MDH-licensed professional
+5220 Otsego St, Duluth, MN 55804
 
-* Kenneth Van Dyke (RMEA-00033)
+**1 MDH-licensed professional**
+
+- Dana Dargontina (RMEA-00430)
+
+Service area (per MDH): Statewide  
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M040)
+
+[Details](https://mnhomesalepros.com/firms/bluewater-professional-inspections-m040/)
+
+Measurement  
+
+### [Van Dyke Home Inspections LLC](https://mnhomesalepros.com/firms/van-dyke-home-inspections-llc-m254/)
+
+2003 Minnesota Ave, Duluth, MN 55802
+
+**1 MDH-licensed professional**
+
+- Kenneth Van Dyke (RMEA-00033)
 
 Service area (per MDH): 100 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M254)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M254)
 
-✔ MDH radon license MeasurementMitigation
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M254)
 
-### Glenn’s Fix It LLC
+[Details](https://mnhomesalepros.com/firms/van-dyke-home-inspections-llc-m254/)
 
-422 Highland Dr, Box 165, Hibbing, MN 55746  
+Measurement, Mitigation  
 
-1 MDH-licensed professional
+### [Glenn’s Fix It LLC](https://mnhomesalepros.com/firms/glenn-s-fix-it-llc-m085/)
 
-* Glenn Muster (RMITS-00020)
+422 Highland Dr, Box 165, Hibbing, MN 55746
 
-Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M085)
+**1 MDH-licensed professional**
 
-✔ MDH radon license Measurement
-
-### Institute for Environmental Assessment
-
-5525 Emerald Ave, Mountain Iron, MN 55768  
-
-1 MDH-licensed professional
-
-* Amanda Harten (RMEA-00283)
+- Glenn Muster (RMITS-00020)
 
 Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M128)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M085)
 
-✔ MDH radon license MeasurementMitigation
+[Details](https://mnhomesalepros.com/firms/glenn-s-fix-it-llc-m085/)
 
-### Advanced Radon Solutions
+Measurement  
 
-914 Bass Blvd, Proctor, MN 55810  
+### [Institute for Environmental Assessment](https://mnhomesalepros.com/firms/institute-for-environmental-assessment-m128/)
 
-2 MDH-licensed professionals
+[**3.2** (6) Google](https://mnhomesalepros.com/firms/institute-for-environmental-assessment-m128/#google-rating)
 
-* John Ellestad (RMIT-00136)
-* Zackary Ellestad (RMIT-00139)
+5525 Emerald Ave, Mountain Iron, MN 55768
+
+**1 MDH-licensed professional**
+
+- Amanda Harten (RMEA-00283)
 
 Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M013)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M128)
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M128)
 
-## Want licensed pros in St. Louis County to contact you?
+[Details](https://mnhomesalepros.com/firms/institute-for-environmental-assessment-m128/)
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=st-louis)
+Measurement, Mitigation  
 
-## Frequently asked questions
+### [Advanced Radon Solutions](https://mnhomesalepros.com/firms/advanced-radon-solutions-m013/)
 
-**How many licensed septic (SSTS) inspectors are in St. Louis County, MN?**
+[**5.0** (22) Google](https://mnhomesalepros.com/firms/advanced-radon-solutions-m013/#google-rating)
 
-24 MPCA-licensed SSTS inspector businesses list an address in St. Louis County. Many work across counties, so ask whether they cover your property.
+914 Bass Blvd, Proctor, MN 55810
 
-**Do I need a septic inspection to sell a house in St. Louis County, MN?**
+**2 MDH-licensed professionals**
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+- John Ellestad (RMIT-00136)
+- Zackary Ellestad (RMIT-00139)
 
-**Who does radon testing in St. Louis County, MN?**
+Service area (per MDH): Statewide  
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M013)
 
-6 MDH-licensed radon businesses list an address in St. Louis County. Most radon pros list a statewide service area, so pros based elsewhere may also cover the county.
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M013)
 
-**Is a radon test required to sell a home in Minnesota?**
+[Details](https://mnhomesalepros.com/firms/advanced-radon-solutions-m013/)
 
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
+From the [MDH radon service provider list](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved October 12, 2026. Most radon pros serve the whole state.
 
-**How do I get quotes from licensed pros in St. Louis County?**
+**Need licensed pros in St. Louis County?**
 
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
 
-## Which counties border St. Louis County, MN?
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=st-louis)
 
-[Aitkin County](https://mnhomesalepros.com/county/aitkin/) · [Carlton County](https://mnhomesalepros.com/county/carlton/) · [Itasca County](https://mnhomesalepros.com/county/itasca/) · [Koochiching County](https://mnhomesalepros.com/county/koochiching/) · [Lake County](https://mnhomesalepros.com/county/lake/)
+## Neighboring counties
 
-## Guides
+- [Aitkin County](https://mnhomesalepros.com/county/aitkin/)
+- [Carlton County](https://mnhomesalepros.com/county/carlton/)
+- [Itasca County](https://mnhomesalepros.com/county/itasca/)
+- [Koochiching County](https://mnhomesalepros.com/county/koochiching/)
+- [Lake County](https://mnhomesalepros.com/county/lake/)
+- [All counties](https://mnhomesalepros.com/counties/)
 
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+## Related guides
+
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+
+Sources are linked where they are used. General information, not legal advice.

@@ -1,146 +1,182 @@
 ---
 title: "Septic Inspectors & Radon Pros in Mille Lacs County, MN"
-description: "Mille Lacs County, MN: 8 MPCA-licensed septic (SSTS) inspectors and 0 MDH-licensed radon businesses with a local address, from official records."
+description: "Mille Lacs County, MN: 8 MPCA-licensed septic inspectors and 0 MDH-licensed radon businesses, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/mille-lacs/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › Mille Lacs County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / Mille Lacs County
 
 # Septic inspectors and radon pros in Mille Lacs County, MN
 
-**Quick answer:** For sellers, buyers and agents in Mille Lacs County, MN: MN Home Sale Pros lists 8 MPCA-licensed SSTS (septic) inspector businesses and 0 MDH-licensed radon businesses with an address in Mille Lacs County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 8 MPCA-licensed septic inspectors with an address in Mille Lacs County, Minnesota, and no radon businesses based in the county. Before hiring, ask whether the firm covers your property.
 
-8 MPCA-licensed SSTS inspector businesses and 0 MDH-licensed radon businesses list an address in Mille Lacs County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in Mille Lacs County, MN? (8)
+### Septic systems
 
-8 MPCA-licensed SSTS inspector businesses list an address in Mille Lacs County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed Inspector
+### Radon
 
-### Absolute Septic Inc.
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-12245 120th St, Milaca, MN 56353  
+## Septic inspectors in Mille Lacs County (8)
+
+Inspector  
+
+### [Absolute Septic Inc.](https://mnhomesalepros.com/firms/absolute-septic-inc-sl2633/)
+
+[**4.8** (16) Google](https://mnhomesalepros.com/firms/absolute-septic-inc-sl2633/#google-rating)
+
+12245 120th St, Milaca, MN 56353
 
 Certified staff: Cole R Earl, Dennis P Earl, Erika E Earl, Jacob D Earl  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
 License L2633, expires 2027-08-14 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2633)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2633)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2633)
 
-### Johnson Septic Systems & Excavating, Inc.
+[Details](https://mnhomesalepros.com/firms/absolute-septic-inc-sl2633/)
 
-8291 140th St, Milaca, MN 56353  
+Inspector  
+
+### [Johnson Septic Systems & Excavating, Inc.](https://mnhomesalepros.com/firms/johnson-septic-systems-excavating-inc-sl1023/)
+
+[**4.9** (32) Google](https://mnhomesalepros.com/firms/johnson-septic-systems-excavating-inc-sl1023/#google-rating)
+
+8291 140th St, Milaca, MN 56353
 
 Certified staff: Jeremiah R Johnson  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
 License L1023, expires 2027-06-17 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1023)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1023)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL1023)
 
-### Knapp and Sons Septic LLC
+[Details](https://mnhomesalepros.com/firms/johnson-septic-systems-excavating-inc-sl1023/)
 
-13574 110th St, Milaca, MN 56353  
+Inspector  
+
+### [Knapp and Sons Septic LLC](https://mnhomesalepros.com/firms/knapp-and-sons-septic-llc-sl2930/)
+
+13574 110th St, Milaca, MN 56353
 
 Certified staff: Johnathan J Knapp, Joseph E Knapp  
 Also licensed: Designer, Installer, Pipelayer  
 License L2930, expires 2027-02-28 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2930)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2930)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2930)
 
-### Logan's Excavating Inc.
+[Details](https://mnhomesalepros.com/firms/knapp-and-sons-septic-llc-sl2930/)
 
-16349 130th Ave, Milaca, MN 56353  
+Inspector  
+
+### [Logan's Excavating Inc.](https://mnhomesalepros.com/firms/logan-s-excavating-inc-sl4030/)
+
+[**5.0** (11) Google](https://mnhomesalepros.com/firms/logan-s-excavating-inc-sl4030/#google-rating)
+
+16349 130th Ave, Milaca, MN 56353
 
 Certified staff: Dillon L Hayes, Logan M Hayes  
 Also licensed: Designer, Installer, Pipelayer  
 License L4030, expires 2027-10-04 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4030)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4030)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4030)
 
-### Mama T's Septic Service, LLC
+[Details](https://mnhomesalepros.com/firms/logan-s-excavating-inc-sl4030/)
 
-17188 60th Ave, Milaca, MN 56353  
+Inspector  
+
+### [Mama T's Septic Service, LLC](https://mnhomesalepros.com/firms/mama-t-s-septic-service-llc-sl2615/)
+
+17188 60th Ave, Milaca, MN 56353
 
 Certified staff: Traci L Beckstrom  
 License L2615, expires 2027-09-21 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2615)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2615)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2615)
 
-### Septic Check
+[Details](https://mnhomesalepros.com/firms/mama-t-s-septic-service-llc-sl2615/)
 
-6074 Keystone Rd, Milaca, MN 56353  
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [Septic Check](https://mnhomesalepros.com/firms/septic-check-sl2624/)
+
+[**4.9** (749) Google](https://mnhomesalepros.com/firms/septic-check-sl2624/#google-rating)
+
+6074 Keystone Rd, Milaca, MN 56353
 
 Certified staff: Alex C Waldowski, Brandon J Ligneel, Brian R Koski, David J Blesener, Joshua J Holm, Kyle L Wade  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
 License L2624, expires 2027-02-21 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2624)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2624)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2624)
 
-### R & R Septic
+[Details](https://mnhomesalepros.com/firms/septic-check-sl2624/)
 
-11603 290th St, Onamia, MN 56359  
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [R & R Septic](https://mnhomesalepros.com/firms/r-r-septic-sl2846/)
+
+11603 290th St, Onamia, MN 56359
 
 Certified staff: Robin A Straka, Ronald C Straka  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
 License L2846, expires 2028-04-11 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2846)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2846)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2846)
 
-### Rosevold Inspection Services
+[Details](https://mnhomesalepros.com/firms/r-r-septic-sl2846/)
 
-307 7th Ave S, Princeton, MN 55371  
+Inspector  
+
+### [Rosevold Inspection Services](https://mnhomesalepros.com/firms/rosevold-inspection-services-sl1790/)
+
+307 7th Ave S, Princeton, MN 55371
 
 Certified staff: Scot O Rosevold  
 Also licensed: Designer  
 License L1790, expires 2027-04-21 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1790)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1790)
 
-## Who does radon testing in Mille Lacs County, MN?
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL1790)
 
-No MDH-licensed radon businesses list a Mille Lacs County address. See [statewide radon pros](https://mnhomesalepros.com/radon/).
+[Details](https://mnhomesalepros.com/firms/rosevold-inspection-services-sl1790/)
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-## Want licensed pros in Mille Lacs County to contact you?
+## Radon testing in Mille Lacs County
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=mille-lacs)
+Radon businesses based elsewhere may still serve you; many list a statewide service area. See the [statewide list of radon pros](https://mnhomesalepros.com/radon/) for service details.
 
-## Frequently asked questions
+**Need licensed pros in Mille Lacs County?**
 
-**How many licensed septic (SSTS) inspectors are in Mille Lacs County, MN?**
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
 
-8 MPCA-licensed SSTS inspector businesses list an address in Mille Lacs County (data last verified 2026-10-12). Many work across counties, so ask whether they cover your property.
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=mille-lacs)
 
-**Do I need a septic inspection to sell a house in Mille Lacs County, MN?**
+## Neighboring counties
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+- [Aitkin County](https://mnhomesalepros.com/county/aitkin/)
+- [Crow Wing County](https://mnhomesalepros.com/county/crow-wing/)
+- [Isanti County](https://mnhomesalepros.com/county/isanti/)
+- [Kanabec County](https://mnhomesalepros.com/county/kanabec/)
+- [Morrison County](https://mnhomesalepros.com/county/morrison/)
+- [Sherburne County](https://mnhomesalepros.com/county/sherburne/)
+- [All counties](https://mnhomesalepros.com/counties/)
 
-**Who does radon testing in Mille Lacs County, MN?**
+## Related guides
 
-No MDH-licensed radon businesses list an address in Mille Lacs County. Most radon pros list a statewide service area: see [statewide radon pros](https://mnhomesalepros.com/radon/).
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
 
-**Is a radon test required to sell a home in Minnesota?**
-
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
-
-**How do I get quotes from licensed pros in Mille Lacs County?**
-
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
-
-## Which counties border Mille Lacs County, MN?
-
-[Aitkin County](https://mnhomesalepros.com/county/aitkin/) · [Crow Wing County](https://mnhomesalepros.com/county/crow-wing/) · [Isanti County](https://mnhomesalepros.com/county/isanti/) · [Kanabec County](https://mnhomesalepros.com/county/kanabec/) · [Morrison County](https://mnhomesalepros.com/county/morrison/) · [Sherburne County](https://mnhomesalepros.com/county/sherburne/)
-
-## Guides
-
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+Sources are linked where they are used. General information, not legal advice.

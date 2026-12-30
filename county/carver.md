@@ -1,136 +1,154 @@
 ---
 title: "Septic Inspectors & Radon Pros in Carver County, MN"
-description: "Carver County, MN: 2 MPCA-licensed septic (SSTS) inspectors and 4 MDH-licensed radon businesses with a local address, from official records."
+description: "Carver County, MN: 2 MPCA-licensed septic inspectors and 4 MDH-licensed radon businesses, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/carver/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › Carver County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / Carver County
 
 # Septic inspectors and radon pros in Carver County, MN
 
-**Quick answer:** For sellers, buyers and agents in Carver County, MN: MN Home Sale Pros lists 2 MPCA-licensed SSTS (septic) inspector businesses and 4 MDH-licensed radon businesses with an address in Carver County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 2 MPCA-licensed septic inspectors and 4 MDH-licensed radon businesses with an address in Carver County, Minnesota. Before hiring, ask whether the firm covers your property.
 
-2 MPCA-licensed SSTS inspector businesses and 4 MDH-licensed radon businesses list an address in Carver County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in Carver County, MN? (2)
+### Septic systems
 
-2 MPCA-licensed SSTS inspector businesses list an address in Carver County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed Inspector
+### Radon
 
-### Stantec Consulting Services Inc.
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-PO Box 249, Maple Plain, MN 55359  
+## Septic inspectors in Carver County (2)
+
+Inspector  
+
+### [Stantec Consulting Services Inc.](https://mnhomesalepros.com/firms/stantec-consulting-services-inc-sl4165/)
+
+PO Box 249, Maple Plain, MN 55359
 
 Certified staff: Eric M Blasing, Matthew T Summers PSS  
 Also licensed: Designer  
 License L4165, expires 2029-08-02 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4165)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4165)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Details](https://mnhomesalepros.com/firms/stantec-consulting-services-inc-sl4165/)
 
-### Halling Engineering, Inc.
+Inspector, Intermediate Inspector, Advanced Inspector  
 
-1121 Landings Ln, Watertown, MN 55388  
+### [Halling Engineering, Inc.](https://mnhomesalepros.com/firms/halling-engineering-inc-sl340/)
+
+1121 Landings Ln, Watertown, MN 55388
 
 Certified staff: Gregory R Halling PE  
 Also licensed: Designer  
 License L340, expires 2027-04-19 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL340)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL340)
 
-## Who does radon testing and mitigation in Carver County, MN? (4)
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL340)
 
-4 MDH-licensed radon businesses list an address in Carver County. Most radon pros list a statewide service area.
+[Details](https://mnhomesalepros.com/firms/halling-engineering-inc-sl340/)
 
-✔ MDH radon license Measurement
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-### Branch Property Investigations
+## Radon pros in Carver County (4)
 
-7460 Frontier Trail, Chanhassen, MN 55317  
+Measurement  
 
-4 MDH-licensed professionals
+### [Branch Property Investigations](https://mnhomesalepros.com/firms/branch-property-investigations-m042/)
 
-* Daniel Haugh (RMEA-00554)
-* Mark Comparato (RMEA-00636)
-* Thomas Geoffroy (RMEA-00030)
-* Todd Nelson (RMEA-00346)
+[**5.0** (165) Google](https://mnhomesalepros.com/firms/branch-property-investigations-m042/#google-rating)
+
+7460 Frontier Trail, Chanhassen, MN 55317
+
+**4 MDH-licensed professionals**
+
+- Daniel Haugh (RMEA-00554)
+- Mark Comparato (RMEA-00636)
+- Thomas Geoffroy (RMEA-00030)
+- Todd Nelson (RMEA-00346)
 
 Service area (per MDH): 50 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M042)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M042)
 
-✔ MDH radon license MeasurementMitigation
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M042)
 
-### MN Radon Experts
+[Details](https://mnhomesalepros.com/firms/branch-property-investigations-m042/)
 
-8501 Powers Pl, Chanhassen, MN 55317  
+Measurement, Mitigation  
 
-1 MDH-licensed professional
+### [MN Radon Experts](https://mnhomesalepros.com/firms/mn-radon-experts-m162/)
 
-* Joe Welu (RMITS-00050)
+8501 Powers Pl, Chanhassen, MN 55317
 
-Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M162)
+**1 MDH-licensed professional**
 
-✔ MDH radon license Measurement
-
-### Holm Inspections LLC
-
-314 Shady Ln, Nya, MN 55397  
-
-1 MDH-licensed professional
-
-* Paul Holm (RMEA-00258)
+- Joe Welu (RMITS-00050)
 
 Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M098)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M162)
 
-✔ MDH radon license Measurement
+[Details](https://mnhomesalepros.com/firms/mn-radon-experts-m162/)
 
-### HomeSpex of Minnesota LLC
+Measurement  
 
-1843 Campfire Dr E, Waconia, MN 55387  
+### [Holm Inspections LLC](https://mnhomesalepros.com/firms/holm-inspections-llc-m098/)
 
-1 MDH-licensed professional
+[**5.0** (3) Google](https://mnhomesalepros.com/firms/holm-inspections-llc-m098/#google-rating)
 
-* Rod Reinhardt (RMEA-00318)
+314 Shady Ln, Nya, MN 55397
+
+**1 MDH-licensed professional**
+
+- Paul Holm (RMEA-00258)
 
 Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M109)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M098)
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+[Details](https://mnhomesalepros.com/firms/holm-inspections-llc-m098/)
 
-## Want licensed pros in Carver County to contact you?
+Measurement  
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=carver)
+### [HomeSpex of Minnesota LLC](https://mnhomesalepros.com/firms/homespex-of-minnesota-llc-m109/)
 
-## Frequently asked questions
+[**5.0** (19) Google](https://mnhomesalepros.com/firms/homespex-of-minnesota-llc-m109/#google-rating)
 
-**How many licensed septic (SSTS) inspectors are in Carver County, MN?**
+1843 Campfire Dr E, Waconia, MN 55387
 
-2 MPCA-licensed SSTS inspector businesses list an address in Carver County (data last verified 2026-10-12). Many work across counties, so ask whether they cover your property.
+**1 MDH-licensed professional**
 
-**Do I need a septic inspection to sell a house in Carver County, MN?**
+- Rod Reinhardt (RMEA-00318)
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+Service area (per MDH): Statewide  
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M109)
 
-**Who does radon testing in Carver County, MN?**
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M109)
 
-4 MDH-licensed radon businesses list an address in Carver County. Most radon pros list a statewide service area, so pros based elsewhere may also cover the county.
+[Details](https://mnhomesalepros.com/firms/homespex-of-minnesota-llc-m109/)
 
-**Is a radon test required to sell a home in Minnesota?**
+From the [MDH radon service provider list](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved October 12, 2026. Most radon pros serve the whole state.
 
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
+**Need licensed pros in Carver County?**
 
-**How do I get quotes from licensed pros in Carver County?**
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
 
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=carver)
 
-## Which counties border Carver County, MN?
+## Neighboring counties
 
-[Hennepin County](https://mnhomesalepros.com/county/hennepin/) · [McLeod County](https://mnhomesalepros.com/county/mcleod/) · [Scott County](https://mnhomesalepros.com/county/scott/) · [Wright County](https://mnhomesalepros.com/county/wright/)
+- [Hennepin County](https://mnhomesalepros.com/county/hennepin/)
+- [McLeod County](https://mnhomesalepros.com/county/mcleod/)
+- [Scott County](https://mnhomesalepros.com/county/scott/)
+- [Wright County](https://mnhomesalepros.com/county/wright/)
+- [All counties](https://mnhomesalepros.com/counties/)
 
-## Guides
+## Related guides
 
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+
+Sources are linked where they are used. General information, not legal advice.

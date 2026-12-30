@@ -1,114 +1,136 @@
 ---
 title: "Septic Inspectors & Radon Pros in Todd County, MN"
-description: "Todd County, MN: 5 MPCA-licensed septic (SSTS) inspectors and 0 MDH-licensed radon businesses with a local address, from official records."
+description: "Todd County, MN: 5 MPCA-licensed septic inspectors and 0 MDH-licensed radon businesses, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/todd/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › Todd County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / Todd County
 
 # Septic inspectors and radon pros in Todd County, MN
 
-**Quick answer:** For sellers, buyers and agents in Todd County, MN: MN Home Sale Pros lists 5 MPCA-licensed SSTS (septic) inspector businesses and 0 MDH-licensed radon businesses with an address in Todd County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 5 MPCA-licensed septic inspectors with an address in Todd County, Minnesota, and no radon businesses based in the county. Before hiring, ask whether the firm covers your property.
 
-5 MPCA-licensed SSTS inspector businesses and 0 MDH-licensed radon businesses list an address in Todd County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in Todd County, MN? (5)
+### Septic systems
 
-5 MPCA-licensed SSTS inspector businesses list an address in Todd County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed Inspector
+### Radon
 
-### Horseshoe Septic Service
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-31525 Killdeer Dr, Browerville, MN 56438  
+## Septic inspectors in Todd County (5)
+
+Inspector  
+
+### [Horseshoe Septic Service](https://mnhomesalepros.com/firms/horseshoe-septic-service-sl617/)
+
+31525 Killdeer Dr, Browerville, MN 56438
 
 Certified staff: Robert P Betsinger  
 Also licensed: Maintainer  
 License L617, expires 2027-03-15 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL617)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL617)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL617)
 
-### McKelvey Septic LLC
+[Details](https://mnhomesalepros.com/firms/horseshoe-septic-service-sl617/)
 
-25241 County 16, Browerville, MN 56438  
+Inspector  
+
+### [McKelvey Septic LLC](https://mnhomesalepros.com/firms/mckelvey-septic-llc-sl4370/)
+
+25241 County 16, Browerville, MN 56438
 
 Certified staff: Kevin L McKelvey  
 Also licensed: Designer  
 License L4370, expires 2027-04-14 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4370)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4370)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4370)
 
-### Statema Backhoe Service LLC
+[Details](https://mnhomesalepros.com/firms/mckelvey-septic-llc-sl4370/)
 
-29165 County 18, Browerville, MN 56438  
+Inspector  
+
+### [Statema Backhoe Service LLC](https://mnhomesalepros.com/firms/statema-backhoe-service-llc-sl895/)
+
+29165 County 18, Browerville, MN 56438
 
 Certified staff: Andrew C Statema, Steven J Statema  
 Also licensed: Designer, Installer, Pipelayer  
 License L895, expires 2028-04-05 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL895)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL895)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL895)
 
-### Chad Twardowski Excavating Inc
+[Details](https://mnhomesalepros.com/firms/statema-backhoe-service-llc-sl895/)
 
-26808 County 30, Long Prairie, MN 56347  
+Inspector  
+
+### [Chad Twardowski Excavating Inc](https://mnhomesalepros.com/firms/chad-twardowski-excavating-inc-sl69/)
+
+[**5.0** (6) Google](https://mnhomesalepros.com/firms/chad-twardowski-excavating-inc-sl69/#google-rating)
+
+26808 County 30, Long Prairie, MN 56347
 
 Certified staff: Chad G Twardowski  
 Also licensed: Designer, Installer, Pipelayer  
 License L69, expires 2027-03-25 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL69)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL69)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL69)
 
-### Marcyes Excavating Incorporated
+[Details](https://mnhomesalepros.com/firms/chad-twardowski-excavating-inc-sl69/)
 
-25116 213th Ave, Long Prairie, MN 56347  
+Inspector  
+
+### [Marcyes Excavating Incorporated](https://mnhomesalepros.com/firms/marcyes-excavating-incorporated-sl1899/)
+
+25116 213th Ave, Long Prairie, MN 56347
 
 Certified staff: Cody T Marcyes  
 Also licensed: Designer, Installer, Pipelayer  
 License L1899, expires 2027-06-17 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1899)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1899)
 
-## Who does radon testing in Todd County, MN?
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL1899)
 
-No MDH-licensed radon businesses list a Todd County address. See [statewide radon pros](https://mnhomesalepros.com/radon/).
+[Details](https://mnhomesalepros.com/firms/marcyes-excavating-incorporated-sl1899/)
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-## Want licensed pros in Todd County to contact you?
+## Radon testing in Todd County
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=todd)
+Radon businesses based elsewhere may still serve you; many list a statewide service area. See the [statewide list of radon pros](https://mnhomesalepros.com/radon/) for service details.
 
-## Frequently asked questions
+**Need licensed pros in Todd County?**
 
-**How many licensed septic (SSTS) inspectors are in Todd County, MN?**
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
 
-5 MPCA-licensed SSTS inspector businesses list an address in Todd County (data last verified 2026-10-12). Many work across counties, so ask whether they cover your property.
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=todd)
 
-**Do I need a septic inspection to sell a house in Todd County, MN?**
+## Neighboring counties
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+- [Becker County](https://mnhomesalepros.com/county/becker/)
+- [Cass County](https://mnhomesalepros.com/county/cass/)
+- [Clay County](https://mnhomesalepros.com/county/clay/)
+- [Douglas County](https://mnhomesalepros.com/county/douglas/)
+- [Grant County](https://mnhomesalepros.com/county/grant/)
+- [Morrison County](https://mnhomesalepros.com/county/morrison/)
+- [Otter Tail County](https://mnhomesalepros.com/county/otter-tail/)
+- [Stearns County](https://mnhomesalepros.com/county/stearns/)
+- [Wadena County](https://mnhomesalepros.com/county/wadena/)
+- [Wilkin County](https://mnhomesalepros.com/county/wilkin/)
+- [All counties](https://mnhomesalepros.com/counties/)
 
-**Who does radon testing in Todd County, MN?**
+## Related guides
 
-No MDH-licensed radon businesses list an address in Todd County. Most radon pros list a statewide service area: see [statewide radon pros](https://mnhomesalepros.com/radon/).
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
 
-**Is a radon test required to sell a home in Minnesota?**
-
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
-
-**How do I get quotes from licensed pros in Todd County?**
-
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
-
-## Which counties border Todd County, MN?
-
-[Becker County](https://mnhomesalepros.com/county/becker/) · [Cass County](https://mnhomesalepros.com/county/cass/) · [Clay County](https://mnhomesalepros.com/county/clay/) · [Douglas County](https://mnhomesalepros.com/county/douglas/) · [Grant County](https://mnhomesalepros.com/county/grant/) · [Morrison County](https://mnhomesalepros.com/county/morrison/) · [Otter Tail County](https://mnhomesalepros.com/county/otter-tail/) · [Stearns County](https://mnhomesalepros.com/county/stearns/) · [Wadena County](https://mnhomesalepros.com/county/wadena/) · [Wilkin County](https://mnhomesalepros.com/county/wilkin/)
-
-## Guides
-
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+Sources are linked where they are used. General information, not legal advice.

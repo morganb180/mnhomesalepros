@@ -1,160 +1,191 @@
 ---
 title: "Septic Inspectors & Radon Pros in Le Sueur County, MN"
-description: "Le Sueur County, MN: 8 MPCA-licensed septic (SSTS) inspectors and 1 MDH-licensed radon business with a local address, from official records."
+description: "Le Sueur County, MN: 8 MPCA-licensed septic inspectors and 1 MDH-licensed radon business, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/le-sueur/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › Le Sueur County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / Le Sueur County
 
 # Septic inspectors and radon pros in Le Sueur County, MN
 
-**Quick answer:** For sellers, buyers and agents in Le Sueur County, MN: MN Home Sale Pros lists 8 MPCA-licensed SSTS (septic) inspector businesses and 1 MDH-licensed radon business with an address in Le Sueur County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 8 MPCA-licensed septic inspectors and 1 MDH-licensed radon business with an address in Le Sueur County, Minnesota. Before hiring, ask whether the firm covers your property.
 
-8 MPCA-licensed SSTS inspector businesses and 1 MDH-licensed radon business list an address in Le Sueur County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in Le Sueur County, MN? (8)
+### Septic systems
 
-8 MPCA-licensed SSTS inspector businesses list an address in Le Sueur County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed Inspector
+### Radon
 
-### Pat McCabe
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-42998 261st Ave, Cleveland, MN 56017  
+## Septic inspectors in Le Sueur County (8)
+
+Inspector  
+
+### [Pat McCabe](https://mnhomesalepros.com/firms/pat-mccabe-sl2034/)
+
+42998 261st Ave, Cleveland, MN 56017
 
 Certified staff: Patrick J McCabe  
 Also licensed: Designer, Installer, Pipelayer  
 License L2034, expires 2029-07-20 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2034)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2034)
 
-✔ MPCA SSTS licensed Inspector
+[Details](https://mnhomesalepros.com/firms/pat-mccabe-sl2034/)
 
-### Wagner Septic Services
+Inspector  
 
-26871 State Hwy 99, Cleveland, MN 56017  
+### [Wagner Septic Services](https://mnhomesalepros.com/firms/wagner-septic-services-sl2531/)
+
+26871 State Hwy 99, Cleveland, MN 56017
 
 Certified staff: Brian G Wagner  
 Also licensed: Designer, Installer, Pipelayer  
 License L2531, expires 2027-04-14 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2531)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2531)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2531)
 
-### James Bros Construction Inc
+[Details](https://mnhomesalepros.com/firms/wagner-septic-services-sl2531/)
 
-PO Box 59, Elysian, MN 56028  
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [James Bros Construction Inc](https://mnhomesalepros.com/firms/james-bros-construction-inc-sl73/)
+
+[**4.6** (22) Google](https://mnhomesalepros.com/firms/james-bros-construction-inc-sl73/#google-rating)
+
+PO Box 59, Elysian, MN 56028
 
 Certified staff: Jacob D James, Justin W James, Shawn R Green, Stacey E Feser, Thomas M Thelemann  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
 License L73, expires 2027-03-01 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL73)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL73)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL73)
 
-### R. T. Excavating & Services, Inc.
+[Details](https://mnhomesalepros.com/firms/james-bros-construction-inc-sl73/)
 
-20139 Lexington Rd, Le Center, MN 56057  
+Inspector  
+
+### [R. T. Excavating & Services, Inc.](https://mnhomesalepros.com/firms/r-t-excavating-services-inc-sl3191/)
+
+[**3.0** (2) Google](https://mnhomesalepros.com/firms/r-t-excavating-services-inc-sl3191/#google-rating)
+
+20139 Lexington Rd, Le Center, MN 56057
 
 Certified staff: Randy D Trnka  
 Also licensed: Designer, Installer, Pipelayer  
 License L3191, expires 2027-05-22 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL3191)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL3191)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL3191)
 
-### Selly Excavating Inc
+[Details](https://mnhomesalepros.com/firms/r-t-excavating-services-inc-sl3191/)
 
-525 W Derrynane St, Le Center, MN 56057  
+Inspector  
+
+### [Selly Excavating Inc](https://mnhomesalepros.com/firms/selly-excavating-inc-sl3627/)
+
+525 W Derrynane St, Le Center, MN 56057
 
 Certified staff: Brian G Wagner  
 Also licensed: Designer, Installer, Pipelayer  
 License L3627, expires 2027-08-28 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL3627)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL3627)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL3627)
 
-### Burns Construction Inc
+[Details](https://mnhomesalepros.com/firms/selly-excavating-inc-sl3627/)
 
-25362 320th St, Le Sueur, MN 56058  
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [Burns Construction Inc](https://mnhomesalepros.com/firms/burns-construction-inc-sl29/)
+
+[**4.5** (2) Google](https://mnhomesalepros.com/firms/burns-construction-inc-sl29/#google-rating)
+
+25362 320th St, Le Sueur, MN 56058
 
 Certified staff: Jon J Burns, Peter R Burns, Robert J Burns, Stacey E Feser  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
 License L29, expires 2029-03-13 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL29)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL29)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL29)
 
-### Advanced Septic Solutions, Inc.
+[Details](https://mnhomesalepros.com/firms/burns-construction-inc-sl29/)
 
-36180 183rd Ave, Montgomery, MN 56069  
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [Advanced Septic Solutions, Inc.](https://mnhomesalepros.com/firms/advanced-septic-solutions-inc-sl4331/)
+
+36180 183rd Ave, Montgomery, MN 56069
 
 Certified staff: Andrew R Rynda, Benjamin T Rynda  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
 License L4331, expires 2027-09-20 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4331)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4331)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4331)
 
-### Dirt Diggers Contracting Inc
+[Details](https://mnhomesalepros.com/firms/advanced-septic-solutions-inc-sl4331/)
 
-20741 320th St, New Prague, MN 56071  
+Inspector  
+
+### [Dirt Diggers Contracting Inc](https://mnhomesalepros.com/firms/dirt-diggers-contracting-inc-sl790/)
+
+20741 320th St, New Prague, MN 56071
 
 Certified staff: Allan J Reak  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
 License L790, expires 2027-04-08 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL790)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL790)
 
-## Who does radon testing and mitigation in Le Sueur County, MN? (1)
+[Details](https://mnhomesalepros.com/firms/dirt-diggers-contracting-inc-sl790/)
 
-1 MDH-licensed radon business lists an address in Le Sueur County. Most radon pros list a statewide service area.
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-✔ MDH radon license Measurement
+## Radon pros in Le Sueur County (1)
 
-### Quality Home Inspection MN
+Measurement  
 
-18150 Cedar Ridge Ln, Waterville, MN 56096  
+### [Quality Home Inspection MN](https://mnhomesalepros.com/firms/quality-home-inspection-mn-m199/)
 
-1 MDH-licensed professional
+18150 Cedar Ridge Ln, Waterville, MN 56096
 
-* Randall Preuss (RMEA-00422)
+**1 MDH-licensed professional**
+
+- Randall Preuss (RMEA-00422)
 
 Service area (per MDH): 25 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M199)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M199)
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+[Details](https://mnhomesalepros.com/firms/quality-home-inspection-mn-m199/)
 
-## Want licensed pros in Le Sueur County to contact you?
+From the [MDH radon service provider list](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved October 12, 2026. Most radon pros serve the whole state.
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=le-sueur)
+**Need licensed pros in Le Sueur County?**
 
-## Frequently asked questions
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
 
-**How many licensed septic (SSTS) inspectors are in Le Sueur County, MN?**
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=le-sueur)
 
-8 MPCA-licensed SSTS inspector businesses list an address in Le Sueur County (data last verified 2026-10-12). Many work across counties, so ask whether they cover your property.
+## Neighboring counties
 
-**Do I need a septic inspection to sell a house in Le Sueur County, MN?**
+- [Blue Earth County](https://mnhomesalepros.com/county/blue-earth/)
+- [Nicollet County](https://mnhomesalepros.com/county/nicollet/)
+- [Rice County](https://mnhomesalepros.com/county/rice/)
+- [Scott County](https://mnhomesalepros.com/county/scott/)
+- [Waseca County](https://mnhomesalepros.com/county/waseca/)
+- [All counties](https://mnhomesalepros.com/counties/)
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## Related guides
 
-**Who does radon testing in Le Sueur County, MN?**
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
 
-1 MDH-licensed radon business lists an address in Le Sueur County. Most radon pros list a statewide service area, so pros based elsewhere may also cover the county.
-
-**Is a radon test required to sell a home in Minnesota?**
-
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
-
-**How do I get quotes from licensed pros in Le Sueur County?**
-
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
-
-## Which counties border Le Sueur County, MN?
-
-[Blue Earth County](https://mnhomesalepros.com/county/blue-earth/) · [Nicollet County](https://mnhomesalepros.com/county/nicollet/) · [Rice County](https://mnhomesalepros.com/county/rice/) · [Scott County](https://mnhomesalepros.com/county/scott/) · [Waseca County](https://mnhomesalepros.com/county/waseca/)
-
-## Guides
-
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+Sources are linked where they are used. General information, not legal advice.

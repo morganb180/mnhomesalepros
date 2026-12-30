@@ -1,193 +1,248 @@
 ---
 title: "Septic Inspectors & Radon Pros in Itasca County, MN"
-description: "Itasca County, MN: 11 MPCA-licensed septic (SSTS) inspectors and 1 MDH-licensed radon business with a local address, from official records."
+description: "Itasca County, MN: 11 MPCA-licensed septic inspectors and 1 MDH-licensed radon business, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/itasca/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › Itasca County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / Itasca County
 
 # Septic inspectors and radon pros in Itasca County, MN
 
-**Quick answer:** For sellers, buyers and agents in Itasca County, MN: MN Home Sale Pros lists 11 MPCA-licensed SSTS (septic) inspector businesses and 1 MDH-licensed radon business with an address in Itasca County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 11 MPCA-licensed septic inspectors and 1 MDH-licensed radon business with an address in Itasca County, Minnesota. Before hiring, ask whether the firm covers your property.
 
-11 MPCA-licensed SSTS inspector businesses and 1 MDH-licensed radon business list an address in Itasca County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in Itasca County, MN? (11)
+### Septic systems
 
-11 MPCA-licensed SSTS inspector businesses list an address in Itasca County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed Inspector
+### Radon
 
-### Northwoods Excavating Services Inc.
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-41086 Scenic Hwy, Bovey, MN 55709  
+## Septic inspectors in Itasca County (11)
+
+Inspector  
+
+### [Northwoods Excavating Services Inc.](https://mnhomesalepros.com/firms/northwoods-excavating-services-inc-sl1885/)
+
+[**5.0** (11) Google](https://mnhomesalepros.com/firms/northwoods-excavating-services-inc-sl1885/#google-rating)
+
+41086 Scenic Hwy, Bovey, MN 55709
 
 Certified staff: Athena Y Olson, Josh T Olson, Rebecca A Olson  
 Also licensed: Installer, Maintainer, Pipelayer  
 License L1885, expires 2027-07-29 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1885)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1885)
 
-✔ MPCA SSTS licensed Inspector
+[Details](https://mnhomesalepros.com/firms/northwoods-excavating-services-inc-sl1885/)
 
-### William J Schwartz & Son Incorporated
+Inspector  
 
-34882 Scenic Hwy, Bovey, MN 55709  
+### [William J Schwartz & Son Incorporated](https://mnhomesalepros.com/firms/william-j-schwartz-son-incorporated-sl430/)
+
+[**4.7** (15) Google](https://mnhomesalepros.com/firms/william-j-schwartz-son-incorporated-sl430/#google-rating)
+
+34882 Scenic Hwy, Bovey, MN 55709
 
 Certified staff: David D Schwartz, David W Anderson IV, Gabriel D Sweeney, Jared J Ridgeway, Ryan K Sunne  
 Also licensed: Designer, Installer, Pipelayer  
 License L430, expires 2027-04-24 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL430)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL430)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL430)
 
-### Little Bear Construction and Repair
+[Details](https://mnhomesalepros.com/firms/william-j-schwartz-son-incorporated-sl430/)
 
-20183 County Rd 52, Cook, MN 55723  
+Inspector  
+
+### [Little Bear Construction and Repair](https://mnhomesalepros.com/firms/little-bear-construction-and-repair-sl1768/)
+
+20183 County Rd 52, Cook, MN 55723
 
 Certified staff: Richard A Reinhart  
 Also licensed: Designer, Installer, Pipelayer  
 License L1768, expires 2026-11-06 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1768)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1768)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL1768)
 
-### Dig-It Inc.
+[Details](https://mnhomesalepros.com/firms/little-bear-construction-and-repair-sl1768/)
 
-14420 County Rd 577, Goodland, MN 55742  
+Inspector  
+
+### [Dig-It Inc.](https://mnhomesalepros.com/firms/dig-it-inc-sl3979/)
+
+14420 County Rd 577, Goodland, MN 55742
 
 Certified staff: William J Wivoda  
 Also licensed: Designer, Installer, Pipelayer  
 License L3979, expires 2026-10-15 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL3979)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL3979)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL3979)
 
-### Larry Holmquist
+[Details](https://mnhomesalepros.com/firms/dig-it-inc-sl3979/)
 
-20723 Happy Hollow Rd, Grand Rapids, MN 55744  
+Inspector  
+
+### [Larry Holmquist](https://mnhomesalepros.com/firms/larry-holmquist-sl1016/)
+
+[**5.0** (2) Google](https://mnhomesalepros.com/firms/larry-holmquist-sl1016/#google-rating)
+
+20723 Happy Hollow Rd, Grand Rapids, MN 55744
 
 Certified staff: Larry A Holmquist  
 Also licensed: Designer, Installer, Pipelayer  
 License L1016, expires 2027-04-17 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1016)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1016)
 
-✔ MPCA SSTS licensed Inspector
+[Details](https://mnhomesalepros.com/firms/larry-holmquist-sl1016/)
 
-### Ohm Septic LLC
+Inspector  
 
-PO Box 26, Grand Rapids, MN 55744  
+### [Ohm Septic LLC](https://mnhomesalepros.com/firms/ohm-septic-llc-sl4493/)
+
+[**5.0** (1) Google](https://mnhomesalepros.com/firms/ohm-septic-llc-sl4493/#google-rating)
+
+PO Box 26, Grand Rapids, MN 55744
 
 Certified staff: Chris M Ohm  
 Also licensed: Designer, Maintainer, Service provider  
 License L4493, expires 2027-03-24 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4493)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4493)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4493)
 
-### Precision Design & Inspection LLC
+[Details](https://mnhomesalepros.com/firms/ohm-septic-llc-sl4493/)
 
-20349 Crystal Springs Loop, Grand Rapids, MN 55744  
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [Precision Design & Inspection LLC](https://mnhomesalepros.com/firms/precision-design-inspection-llc-sl4199/)
+
+[**5.0** (36) Google](https://mnhomesalepros.com/firms/precision-design-inspection-llc-sl4199/#google-rating)
+
+20349 Crystal Springs Loop, Grand Rapids, MN 55744
 
 Certified staff: Walker E Maasch  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
 License L4199, expires 2028-11-17 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4199)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4199)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4199)
 
-### Ron Ex Excavating
+[Details](https://mnhomesalepros.com/firms/precision-design-inspection-llc-sl4199/)
 
-32731 Woodland Pk. Rd, Grand Rapids, MN 55744  
+Inspector  
+
+### [Ron Ex Excavating](https://mnhomesalepros.com/firms/ron-ex-excavating-sl697/)
+
+[**5.0** (2) Google](https://mnhomesalepros.com/firms/ron-ex-excavating-sl697/#google-rating)
+
+32731 Woodland Pk. Rd, Grand Rapids, MN 55744
 
 Certified staff: Ronald R Myers  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
 License L697, expires 2027-06-21 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL697)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL697)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL697)
 
-### RK Construction Services, Inc.
+[Details](https://mnhomesalepros.com/firms/ron-ex-excavating-sl697/)
 
-PO Box 36, Marcell, MN 56657  
+Inspector  
+
+### [RK Construction Services, Inc.](https://mnhomesalepros.com/firms/rk-construction-services-inc-sl1204/)
+
+[**5.0** (1) Google](https://mnhomesalepros.com/firms/rk-construction-services-inc-sl1204/#google-rating)
+
+PO Box 36, Marcell, MN 56657
 
 Certified staff: Lloyd D Kongsjord, Steven R Kongsjord  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
 License L1204, expires 2028-07-11 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1204)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1204)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL1204)
 
-### W Roberts Excavating, LLC
+[Details](https://mnhomesalepros.com/firms/rk-construction-services-inc-sl1204/)
 
-27390 State Hwy 65, Pengilly, MN 55775  
+Inspector  
+
+### [W Roberts Excavating, LLC](https://mnhomesalepros.com/firms/w-roberts-excavating-llc-sl919/)
+
+[**5.0** (1) Google](https://mnhomesalepros.com/firms/w-roberts-excavating-llc-sl919/#google-rating)
+
+27390 State Hwy 65, Pengilly, MN 55775
 
 Certified staff: Wayne F Roberts  
 Also licensed: Designer, Installer, Pipelayer  
 License L919, expires 2027-04-27 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL919)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL919)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL919)
 
-### Williams Septic & Electric Inc
+[Details](https://mnhomesalepros.com/firms/w-roberts-excavating-llc-sl919/)
 
-PO Box 633, Squaw Lake, MN 56681  
+Inspector  
+
+### [Williams Septic & Electric Inc](https://mnhomesalepros.com/firms/williams-septic-electric-inc-sl384/)
+
+[**5.0** (2) Google](https://mnhomesalepros.com/firms/williams-septic-electric-inc-sl384/#google-rating)
+
+PO Box 633, Squaw Lake, MN 56681
 
 Certified staff: Brian B Williams  
 Also licensed: Designer, Installer, Pipelayer  
 License L384, expires 2027-04-06 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL384)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL384)
 
-## Who does radon testing and mitigation in Itasca County, MN? (1)
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL384)
 
-1 MDH-licensed radon business lists an address in Itasca County. Most radon pros list a statewide service area.
+[Details](https://mnhomesalepros.com/firms/williams-septic-electric-inc-sl384/)
 
-✔ MDH radon license Measurement
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-### Gillys Radon, water and home services
+## Radon pros in Itasca County (1)
 
-29897 LaPlant Rd, Grand Rapids, MN 55744  
+Measurement  
 
-1 MDH-licensed professional
+### [Gillys Radon, water and home services](https://mnhomesalepros.com/firms/gillys-radon-water-and-home-services-m083/)
 
-* Jake Gilhousen (RMEA-00659)
+29897 LaPlant Rd, Grand Rapids, MN 55744
+
+**1 MDH-licensed professional**
+
+- Jake Gilhousen (RMEA-00659)
 
 Service area (per MDH): 50 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M083)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M083)
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+[Details](https://mnhomesalepros.com/firms/gillys-radon-water-and-home-services-m083/)
 
-## Want licensed pros in Itasca County to contact you?
+From the [MDH radon service provider list](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved October 12, 2026. Most radon pros serve the whole state.
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=itasca)
+**Need licensed pros in Itasca County?**
 
-## Frequently asked questions
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
 
-**How many licensed septic (SSTS) inspectors are in Itasca County, MN?**
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=itasca)
 
-11 MPCA-licensed SSTS inspector businesses list an address in Itasca County (data last verified 2026-10-12). Many work across counties, so ask whether they cover your property.
+## Neighboring counties
 
-**Do I need a septic inspection to sell a house in Itasca County, MN?**
+- [Aitkin County](https://mnhomesalepros.com/county/aitkin/)
+- [Beltrami County](https://mnhomesalepros.com/county/beltrami/)
+- [Cass County](https://mnhomesalepros.com/county/cass/)
+- [Koochiching County](https://mnhomesalepros.com/county/koochiching/)
+- [St. Louis County](https://mnhomesalepros.com/county/st-louis/)
+- [All counties](https://mnhomesalepros.com/counties/)
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## Related guides
 
-**Who does radon testing in Itasca County, MN?**
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
 
-1 MDH-licensed radon business lists an address in Itasca County. Most radon pros list a statewide service area, so pros based elsewhere may also cover the county.
-
-**Is a radon test required to sell a home in Minnesota?**
-
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
-
-**How do I get quotes from licensed pros in Itasca County?**
-
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
-
-## Which counties border Itasca County, MN?
-
-[Aitkin County](https://mnhomesalepros.com/county/aitkin/) · [Beltrami County](https://mnhomesalepros.com/county/beltrami/) · [Cass County](https://mnhomesalepros.com/county/cass/) · [Koochiching County](https://mnhomesalepros.com/county/koochiching/) · [St. Louis County](https://mnhomesalepros.com/county/st-louis/)
-
-## Guides
-
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+Sources are linked where they are used. General information, not legal advice.

@@ -1,70 +1,70 @@
 ---
 title: "Septic Inspectors & Radon Pros in Waseca County, MN"
-description: "Waseca County, MN: 1 MPCA-licensed septic (SSTS) inspector and 0 MDH-licensed radon businesses with a local address, from official records."
+description: "Waseca County, MN: 1 MPCA-licensed septic inspector and 0 MDH-licensed radon businesses, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/waseca/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › Waseca County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / Waseca County
 
 # Septic inspectors and radon pros in Waseca County, MN
 
-**Quick answer:** For sellers, buyers and agents in Waseca County, MN: MN Home Sale Pros lists 1 MPCA-licensed SSTS (septic) inspector business and 0 MDH-licensed radon businesses with an address in Waseca County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 1 MPCA-licensed septic inspector with an address in Waseca County, Minnesota, and no radon businesses based in the county. Before hiring, ask whether the firm covers your property.
 
-1 MPCA-licensed SSTS inspector business and 0 MDH-licensed radon businesses list an address in Waseca County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in Waseca County, MN? (1)
+### Septic systems
 
-1 MPCA-licensed SSTS inspector business lists an address in Waseca County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed Inspector
+### Radon
 
-### P S Excavating LLC
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-28330 128th St, New Richland, MN 56072  
+## Septic inspectors in Waseca County (1)
+
+Inspector  
+
+### [P S Excavating LLC](https://mnhomesalepros.com/firms/p-s-excavating-llc-sl4256/)
+
+28330 128th St, New Richland, MN 56072
 
 Certified staff: Phillip L Schleicher  
 Also licensed: Designer, Installer, Pipelayer  
 License L4256, expires 2027-08-22 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4256)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4256)
 
-## Who does radon testing in Waseca County, MN?
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4256)
 
-No MDH-licensed radon businesses list a Waseca County address. See [statewide radon pros](https://mnhomesalepros.com/radon/).
+[Details](https://mnhomesalepros.com/firms/p-s-excavating-llc-sl4256/)
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-## Want licensed pros in Waseca County to contact you?
+## Radon testing in Waseca County
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=waseca)
+Radon businesses based elsewhere may still serve you; many list a statewide service area. See the [statewide list of radon pros](https://mnhomesalepros.com/radon/) for service details.
 
-## Frequently asked questions
+**Need licensed pros in Waseca County?**
 
-**How many licensed septic (SSTS) inspectors are in Waseca County, MN?**
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
 
-1 MPCA-licensed SSTS inspector business lists an address in Waseca County (data last verified 2026-10-12). Many work across counties, so ask whether they cover your property.
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=waseca)
 
-**Do I need a septic inspection to sell a house in Waseca County, MN?**
+## Neighboring counties
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+- [Blue Earth County](https://mnhomesalepros.com/county/blue-earth/)
+- [Faribault County](https://mnhomesalepros.com/county/faribault/)
+- [Freeborn County](https://mnhomesalepros.com/county/freeborn/)
+- [Le Sueur County](https://mnhomesalepros.com/county/le-sueur/)
+- [Rice County](https://mnhomesalepros.com/county/rice/)
+- [Steele County](https://mnhomesalepros.com/county/steele/)
+- [All counties](https://mnhomesalepros.com/counties/)
 
-**Who does radon testing in Waseca County, MN?**
+## Related guides
 
-No MDH-licensed radon businesses list an address in Waseca County. Most radon pros list a statewide service area: see [statewide radon pros](https://mnhomesalepros.com/radon/).
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
 
-**Is a radon test required to sell a home in Minnesota?**
-
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
-
-**How do I get quotes from licensed pros in Waseca County?**
-
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
-
-## Which counties border Waseca County, MN?
-
-[Blue Earth County](https://mnhomesalepros.com/county/blue-earth/) · [Faribault County](https://mnhomesalepros.com/county/faribault/) · [Freeborn County](https://mnhomesalepros.com/county/freeborn/) · [Le Sueur County](https://mnhomesalepros.com/county/le-sueur/) · [Rice County](https://mnhomesalepros.com/county/rice/) · [Steele County](https://mnhomesalepros.com/county/steele/)
-
-## Guides
-
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+Sources are linked where they are used. General information, not legal advice.

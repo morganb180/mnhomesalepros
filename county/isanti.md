@@ -1,173 +1,205 @@
 ---
 title: "Septic Inspectors & Radon Pros in Isanti County, MN"
-description: "Isanti County, MN: 8 MPCA-licensed septic (SSTS) inspectors and 2 MDH-licensed radon businesses with a local address, from official records."
+description: "Isanti County, MN: 8 MPCA-licensed septic inspectors and 2 MDH-licensed radon businesses, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/isanti/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › Isanti County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / Isanti County
 
 # Septic inspectors and radon pros in Isanti County, MN
 
-**Quick answer:** For sellers, buyers and agents in Isanti County, MN: MN Home Sale Pros lists 8 MPCA-licensed SSTS (septic) inspector businesses and 2 MDH-licensed radon businesses with an address in Isanti County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 8 MPCA-licensed septic inspectors and 2 MDH-licensed radon businesses with an address in Isanti County, Minnesota. Before hiring, ask whether the firm covers your property.
 
-8 MPCA-licensed SSTS inspector businesses and 2 MDH-licensed radon businesses list an address in Isanti County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in Isanti County, MN? (8)
+### Septic systems
 
-8 MPCA-licensed SSTS inspector businesses list an address in Isanti County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+### Radon
 
-### Northside Septic Service LLC
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-1301 245th Ave NE, Bethel, MN 55005  
+## Septic inspectors in Isanti County (8)
+
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [Northside Septic Service LLC](https://mnhomesalepros.com/firms/northside-septic-service-llc-sl930/)
+
+1301 245th Ave NE, Bethel, MN 55005
 
 Certified staff: Jacob C Carpenter, Kyle S Carpenter  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
 License L930, expires 2027-03-16 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL930)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL930)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL930)
 
-### Boettcher Excavating and Septic LLC
+[Details](https://mnhomesalepros.com/firms/northside-septic-service-llc-sl930/)
 
-28995 Jodrell Dr NE, Cambridge, MN 55008  
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [Boettcher Excavating and Septic LLC](https://mnhomesalepros.com/firms/boettcher-excavating-and-septic-llc-sl4229/)
+
+28995 Jodrell Dr NE, Cambridge, MN 55008
 
 Certified staff: Benjamin S Boettcher, Caleb L Boettcher, Lydia K Romo, Shannon L Boettcher  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
 License L4229, expires 2029-05-24 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4229)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4229)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4229)
 
-### Maple Ridge Sewer Inc
+[Details](https://mnhomesalepros.com/firms/boettcher-excavating-and-septic-llc-sl4229/)
 
-PO Box 72, Cambridge, MN 55008  
+Inspector  
+
+### [Maple Ridge Sewer Inc](https://mnhomesalepros.com/firms/maple-ridge-sewer-inc-sl1837/)
+
+PO Box 72, Cambridge, MN 55008
 
 Certified staff: Richard A Weller  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
 License L1837, expires 2027-05-10 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1837)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1837)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL1837)
 
-### L&R Septic, LLC
+[Details](https://mnhomesalepros.com/firms/maple-ridge-sewer-inc-sl1837/)
 
-PO Box 61, Dalbo, MN 55017  
+Inspector  
+
+### [L&R Septic, LLC](https://mnhomesalepros.com/firms/l-r-septic-llc-sl4185/)
+
+PO Box 61, Dalbo, MN 55017
 
 Certified staff: Robert F Potvin  
 Also licensed: Designer, Installer, Pipelayer  
 License L4185, expires 2027-08-03 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4185)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4185)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4185)
 
-### MJL Contracting Inc
+[Details](https://mnhomesalepros.com/firms/l-r-septic-llc-sl4185/)
 
-5265 269th Ave NE, Isanti, MN 55040  
+Inspector  
+
+### [MJL Contracting Inc](https://mnhomesalepros.com/firms/mjl-contracting-inc-sl2449/)
+
+5265 269th Ave NE, Isanti, MN 55040
 
 Certified staff: Danielle Lang, Michael J Lang  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
 License L2449, expires 2027-04-12 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2449)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2449)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2449)
 
-### Soderstrom's Sales & Service, Inc.
+[Details](https://mnhomesalepros.com/firms/mjl-contracting-inc-sl2449/)
 
-3576 303rd Ave NW, Isanti, MN 55040  
+Inspector  
+
+### [Soderstrom's Sales & Service, Inc.](https://mnhomesalepros.com/firms/soderstrom-s-sales-service-inc-sl444/)
+
+3576 303rd Ave NW, Isanti, MN 55040
 
 Certified staff: Mark L Soderstrom  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
 License L444, expires 2027-09-14 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL444)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL444)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL444)
 
-### Total Outdoor Solutions LLC
+[Details](https://mnhomesalepros.com/firms/soderstrom-s-sales-service-inc-sl444/)
 
-4698 269th Ave NE, Isanti, MN 55040  
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [Total Outdoor Solutions LLC](https://mnhomesalepros.com/firms/total-outdoor-solutions-llc-sl4203/)
+
+4698 269th Ave NE, Isanti, MN 55040
 
 Certified staff: Elias C Giller, Michael J Jungbauer  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
 License L4203, expires 2027-05-01 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4203)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4203)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4203)
 
-### Ark Septic LLC
+[Details](https://mnhomesalepros.com/firms/total-outdoor-solutions-llc-sl4203/)
 
-PO Box 229, Zimmerman, MN 55398  
+Inspector  
+
+### [Ark Septic LLC](https://mnhomesalepros.com/firms/ark-septic-llc-sl3974/)
+
+PO Box 229, Zimmerman, MN 55398
 
 Certified staff: Ashley R Krause  
 Also licensed: Designer, Installer, Pipelayer  
 License L3974, expires 2028-08-29 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL3974)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL3974)
 
-## Who does radon testing and mitigation in Isanti County, MN? (2)
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL3974)
 
-2 MDH-licensed radon businesses list an address in Isanti County. Most radon pros list a statewide service area.
+[Details](https://mnhomesalepros.com/firms/ark-septic-llc-sl3974/)
 
-✔ MDH radon license Measurement
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-### Otter Home Inspection
+## Radon pros in Isanti County (2)
 
-3625 409th Ave NW, Braham, MN 55006  
+Measurement  
 
-1 MDH-licensed professional
+### [Otter Home Inspection](https://mnhomesalepros.com/firms/otter-home-inspection-m174/)
 
-* Ross Eggert (RMEA-00576)
+3625 409th Ave NW, Braham, MN 55006
 
-Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M174)
+**1 MDH-licensed professional**
 
-✔ MDH radon license MeasurementMitigation
-
-### Tru-Mitigation
-
-23547 Washington St NE, East Bethel, MN 55008  
-
-1 MDH-licensed professional
-
-* Eric Soma (RMIT-00130)
+- Ross Eggert (RMEA-00576)
 
 Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M246)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M174)
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+[Details](https://mnhomesalepros.com/firms/otter-home-inspection-m174/)
 
-## Want licensed pros in Isanti County to contact you?
+Measurement, Mitigation  
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=isanti)
+### [Tru-Mitigation](https://mnhomesalepros.com/firms/tru-mitigation-m246/)
 
-## Frequently asked questions
+23547 Washington St NE, East Bethel, MN 55008
 
-**How many licensed septic (SSTS) inspectors are in Isanti County, MN?**
+**1 MDH-licensed professional**
 
-8 MPCA-licensed SSTS inspector businesses list an address in Isanti County (data last verified 2026-10-12). Many work across counties, so ask whether they cover your property.
+- Eric Soma (RMIT-00130)
 
-**Do I need a septic inspection to sell a house in Isanti County, MN?**
+Service area (per MDH): Statewide  
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M246)
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+[Details](https://mnhomesalepros.com/firms/tru-mitigation-m246/)
 
-**Who does radon testing in Isanti County, MN?**
+From the [MDH radon service provider list](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved October 12, 2026. Most radon pros serve the whole state.
 
-2 MDH-licensed radon businesses list an address in Isanti County. Most radon pros list a statewide service area, so pros based elsewhere may also cover the county.
+**Need licensed pros in Isanti County?**
 
-**Is a radon test required to sell a home in Minnesota?**
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
 
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=isanti)
 
-**How do I get quotes from licensed pros in Isanti County?**
+## Neighboring counties
 
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
+- [Anoka County](https://mnhomesalepros.com/county/anoka/)
+- [Chisago County](https://mnhomesalepros.com/county/chisago/)
+- [Kanabec County](https://mnhomesalepros.com/county/kanabec/)
+- [Mille Lacs County](https://mnhomesalepros.com/county/mille-lacs/)
+- [Pine County](https://mnhomesalepros.com/county/pine/)
+- [Sherburne County](https://mnhomesalepros.com/county/sherburne/)
+- [All counties](https://mnhomesalepros.com/counties/)
 
-## Which counties border Isanti County, MN?
+## Related guides
 
-[Anoka County](https://mnhomesalepros.com/county/anoka/) · [Chisago County](https://mnhomesalepros.com/county/chisago/) · [Kanabec County](https://mnhomesalepros.com/county/kanabec/) · [Mille Lacs County](https://mnhomesalepros.com/county/mille-lacs/) · [Pine County](https://mnhomesalepros.com/county/pine/) · [Sherburne County](https://mnhomesalepros.com/county/sherburne/)
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
 
-## Guides
-
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+Sources are linked where they are used. General information, not legal advice.

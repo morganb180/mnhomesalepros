@@ -1,143 +1,166 @@
 ---
 title: "Septic Inspectors & Radon Pros in Steele County, MN"
-description: "Steele County, MN: 4 MPCA-licensed septic (SSTS) inspectors and 3 MDH-licensed radon businesses with a local address, from official records."
+description: "Steele County, MN: 4 MPCA-licensed septic inspectors and 3 MDH-licensed radon businesses, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/steele/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › Steele County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / Steele County
 
 # Septic inspectors and radon pros in Steele County, MN
 
-**Quick answer:** For sellers, buyers and agents in Steele County, MN: MN Home Sale Pros lists 4 MPCA-licensed SSTS (septic) inspector businesses and 3 MDH-licensed radon businesses with an address in Steele County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 4 MPCA-licensed septic inspectors and 3 MDH-licensed radon businesses with an address in Steele County, Minnesota. Before hiring, ask whether the firm covers your property.
 
-4 MPCA-licensed SSTS inspector businesses and 3 MDH-licensed radon businesses list an address in Steele County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in Steele County, MN? (4)
+### Septic systems
 
-4 MPCA-licensed SSTS inspector businesses list an address in Steele County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed Inspector
+### Radon
 
-### Bishop Excavating Inc
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-8043 158th St SE, Blooming Prairie, MN 55917  
+## Septic inspectors in Steele County (4)
+
+Inspector  
+
+### [Bishop Excavating Inc](https://mnhomesalepros.com/firms/bishop-excavating-inc-sl1844/)
+
+8043 158th St SE, Blooming Prairie, MN 55917
 
 Certified staff: Benjamin G Bishop, Jason C Peck  
 Also licensed: Designer, Installer, Pipelayer  
 License L1844, expires 2027-04-27 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1844)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1844)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL1844)
 
-### R & M Backhoe Service
+[Details](https://mnhomesalepros.com/firms/bishop-excavating-inc-sl1844/)
 
-2300 NW 50th St, Medford, MN 55049  
+Inspector  
+
+### [R & M Backhoe Service](https://mnhomesalepros.com/firms/r-m-backhoe-service-sl181/)
+
+[**3.0** (2) Google](https://mnhomesalepros.com/firms/r-m-backhoe-service-sl181/#google-rating)
+
+2300 NW 50th St, Medford, MN 55049
 
 Certified staff: Roger R Holzemer  
 Also licensed: Designer, Installer, Pipelayer  
 License L181, expires 2027-04-21 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL181)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL181)
 
-✔ MPCA SSTS licensed Inspector
+[Details](https://mnhomesalepros.com/firms/r-m-backhoe-service-sl181/)
 
-### Don Loken Drainage Inc
+Inspector  
 
-3695 Hoffman Dr NW, Owatonna, MN 55060  
+### [Don Loken Drainage Inc](https://mnhomesalepros.com/firms/don-loken-drainage-inc-sl450/)
+
+[**4.9** (9) Google](https://mnhomesalepros.com/firms/don-loken-drainage-inc-sl450/#google-rating)
+
+3695 Hoffman Dr NW, Owatonna, MN 55060
 
 Certified staff: Dallas D Loken, Donald O Loken, Scott S McGinley  
 Also licensed: Designer, Installer, Pipelayer  
 License L450, expires 2029-03-16 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL450)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL450)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL450)
 
-### Steve James Excavating, Inc.
+[Details](https://mnhomesalepros.com/firms/don-loken-drainage-inc-sl450/)
 
-3835 Park Dr, Owatonna, MN 55060  
+Inspector  
+
+### [Steve James Excavating, Inc.](https://mnhomesalepros.com/firms/steve-james-excavating-inc-sl4317/)
+
+[**4.8** (18) Google](https://mnhomesalepros.com/firms/steve-james-excavating-inc-sl4317/#google-rating)
+
+3835 Park Dr, Owatonna, MN 55060
 
 Certified staff: Brady L James, Cole D James, Greg R Lamont, Steve D James  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
 License L4317, expires 2028-06-16 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4317)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4317)
 
-## Who does radon testing and mitigation in Steele County, MN? (3)
+[Details](https://mnhomesalepros.com/firms/steve-james-excavating-inc-sl4317/)
 
-3 MDH-licensed radon businesses list an address in Steele County. Most radon pros list a statewide service area.
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-✔ MDH radon license Measurement
+## Radon pros in Steele County (3)
 
-### Deming Home Inspections
+Measurement  
 
-217 13th St NE, Owatonna, MN 55060  
+### [Deming Home Inspections](https://mnhomesalepros.com/firms/deming-home-inspections-m062/)
 
-1 MDH-licensed professional
+217 13th St NE, Owatonna, MN 55060
 
-* Sterling Deming (RMEA-00182)
+**1 MDH-licensed professional**
+
+- Sterling Deming (RMEA-00182)
 
 Service area (per MDH): 50 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M062)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M062)
 
-✔ MDH radon license Measurement
+[Details](https://mnhomesalepros.com/firms/deming-home-inspections-m062/)
 
-### Hunter's House LLC
+Measurement  
 
-202 N Cedar Ave Suite 1, Owatonna, MN 55060  
+### [Hunter's House LLC](https://mnhomesalepros.com/firms/hunter-s-house-llc-m115/)
 
-1 MDH-licensed professional
+202 N Cedar Ave Suite 1, Owatonna, MN 55060
 
-* Hunter Babcock (RMEA-00615)
+**1 MDH-licensed professional**
+
+- Hunter Babcock (RMEA-00615)
 
 Service area (per MDH): 100 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M115)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M115)
 
-✔ MDH radon license MeasurementMitigation
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M115)
 
-### Kirchner Siding and Window
+[Details](https://mnhomesalepros.com/firms/hunter-s-house-llc-m115/)
 
-1430 E Main, Owatonna, MN 55060  
+Measurement, Mitigation  
 
-2 MDH-licensed professionals
+### [Kirchner Siding and Window](https://mnhomesalepros.com/firms/kirchner-siding-and-window-m139/)
 
-* Dean Kirchner (RMITS-00011)
-* Nolan Ahrens (RMEA-00214)
+[**4.1** (10) Google](https://mnhomesalepros.com/firms/kirchner-siding-and-window-m139/#google-rating)
+
+1430 E Main, Owatonna, MN 55060
+
+**2 MDH-licensed professionals**
+
+- Dean Kirchner (RMITS-00011)
+- Nolan Ahrens (RMEA-00214)
 
 Service area (per MDH): 50 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M139)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M139)
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+[Details](https://mnhomesalepros.com/firms/kirchner-siding-and-window-m139/)
 
-## Want licensed pros in Steele County to contact you?
+From the [MDH radon service provider list](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved October 12, 2026. Most radon pros serve the whole state.
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=steele)
+**Need licensed pros in Steele County?**
 
-## Frequently asked questions
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
 
-**How many licensed septic (SSTS) inspectors are in Steele County, MN?**
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=steele)
 
-4 MPCA-licensed SSTS inspector businesses list an address in Steele County (data last verified 2026-10-12). Many work across counties, so ask whether they cover your property.
+## Neighboring counties
 
-**Do I need a septic inspection to sell a house in Steele County, MN?**
+- [Dodge County](https://mnhomesalepros.com/county/dodge/)
+- [Freeborn County](https://mnhomesalepros.com/county/freeborn/)
+- [Mower County](https://mnhomesalepros.com/county/mower/)
+- [Rice County](https://mnhomesalepros.com/county/rice/)
+- [Waseca County](https://mnhomesalepros.com/county/waseca/)
+- [All counties](https://mnhomesalepros.com/counties/)
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## Related guides
 
-**Who does radon testing in Steele County, MN?**
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
 
-3 MDH-licensed radon businesses list an address in Steele County. Most radon pros list a statewide service area, so pros based elsewhere may also cover the county.
-
-**Is a radon test required to sell a home in Minnesota?**
-
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
-
-**How do I get quotes from licensed pros in Steele County?**
-
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
-
-## Which counties border Steele County, MN?
-
-[Dodge County](https://mnhomesalepros.com/county/dodge/) · [Freeborn County](https://mnhomesalepros.com/county/freeborn/) · [Mower County](https://mnhomesalepros.com/county/mower/) · [Rice County](https://mnhomesalepros.com/county/rice/) · [Waseca County](https://mnhomesalepros.com/county/waseca/)
-
-## Guides
-
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+Sources are linked where they are used. General information, not legal advice.

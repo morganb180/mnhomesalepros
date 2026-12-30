@@ -1,70 +1,68 @@
 ---
 title: "Septic Inspectors & Radon Pros in Stevens County, MN"
-description: "Stevens County, MN: 1 MPCA-licensed septic (SSTS) inspector and 0 MDH-licensed radon businesses with a local address, from official records."
+description: "Stevens County, MN: 1 MPCA-licensed septic inspector and 0 MDH-licensed radon businesses, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/stevens/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › Stevens County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / Stevens County
 
 # Septic inspectors and radon pros in Stevens County, MN
 
-**Quick answer:** For sellers, buyers and agents in Stevens County, MN: MN Home Sale Pros lists 1 MPCA-licensed SSTS (septic) inspector business and 0 MDH-licensed radon businesses with an address in Stevens County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 1 MPCA-licensed septic inspector with an address in Stevens County, Minnesota, and no radon businesses based in the county. Before hiring, ask whether the firm covers your property.
 
-1 MPCA-licensed SSTS inspector business and 0 MDH-licensed radon businesses list an address in Stevens County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in Stevens County, MN? (1)
+### Septic systems
 
-1 MPCA-licensed SSTS inspector business lists an address in Stevens County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed Inspector
+### Radon
 
-### Environmental Scientific
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-46170 120th St, Donnelly, MN 56235  
+## Septic inspectors in Stevens County (1)
+
+Inspector  
+
+### [Environmental Scientific](https://mnhomesalepros.com/firms/environmental-scientific-sl2196/)
+
+46170 120th St, Donnelly, MN 56235
 
 Certified staff: Jason Kirwin  
 Also licensed: Designer  
 License L2196, expires 2027-07-06 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2196)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2196)
 
-## Who does radon testing in Stevens County, MN?
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2196)
 
-No MDH-licensed radon businesses list a Stevens County address. See [statewide radon pros](https://mnhomesalepros.com/radon/).
+[Details](https://mnhomesalepros.com/firms/environmental-scientific-sl2196/)
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-## Want licensed pros in Stevens County to contact you?
+## Radon testing in Stevens County
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=stevens)
+Radon businesses based elsewhere may still serve you; many list a statewide service area. See the [statewide list of radon pros](https://mnhomesalepros.com/radon/) for service details.
 
-## Frequently asked questions
+**Need licensed pros in Stevens County?**
 
-**How many licensed septic (SSTS) inspectors are in Stevens County, MN?**
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
 
-1 MPCA-licensed SSTS inspector business lists an address in Stevens County (data last verified 2026-10-12). Many work across counties, so ask whether they cover your property.
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=stevens)
 
-**Do I need a septic inspection to sell a house in Stevens County, MN?**
+## Neighboring counties
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+- [Big Stone County](https://mnhomesalepros.com/county/big-stone/)
+- [Douglas County](https://mnhomesalepros.com/county/douglas/)
+- [Grant County](https://mnhomesalepros.com/county/grant/)
+- [Pope County](https://mnhomesalepros.com/county/pope/)
+- [All counties](https://mnhomesalepros.com/counties/)
 
-**Who does radon testing in Stevens County, MN?**
+## Related guides
 
-No MDH-licensed radon businesses list an address in Stevens County. Most radon pros list a statewide service area: see [statewide radon pros](https://mnhomesalepros.com/radon/).
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
 
-**Is a radon test required to sell a home in Minnesota?**
-
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
-
-**How do I get quotes from licensed pros in Stevens County?**
-
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
-
-## Which counties border Stevens County, MN?
-
-[Big Stone County](https://mnhomesalepros.com/county/big-stone/) · [Douglas County](https://mnhomesalepros.com/county/douglas/) · [Grant County](https://mnhomesalepros.com/county/grant/) · [Pope County](https://mnhomesalepros.com/county/pope/)
-
-## Guides
-
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+Sources are linked where they are used. General information, not legal advice.

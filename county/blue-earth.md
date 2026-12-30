@@ -1,167 +1,205 @@
 ---
 title: "Septic Inspectors & Radon Pros in Blue Earth County, MN"
-description: "Blue Earth County, MN: 5 MPCA-licensed septic (SSTS) inspectors and 4 MDH-licensed radon businesses with a local address, from official records."
+description: "Blue Earth County, MN: 5 MPCA-licensed septic inspectors and 4 MDH-licensed radon businesses, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/blue-earth/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › Blue Earth County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / Blue Earth County
 
 # Septic inspectors and radon pros in Blue Earth County, MN
 
-**Quick answer:** For sellers, buyers and agents in Blue Earth County, MN: MN Home Sale Pros lists 5 MPCA-licensed SSTS (septic) inspector businesses and 4 MDH-licensed radon businesses with an address in Blue Earth County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 5 MPCA-licensed septic inspectors and 4 MDH-licensed radon businesses with an address in Blue Earth County, Minnesota. Before hiring, ask whether the firm covers your property.
 
-5 MPCA-licensed SSTS inspector businesses and 4 MDH-licensed radon businesses list an address in Blue Earth County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in Blue Earth County, MN? (5)
+### Septic systems
 
-5 MPCA-licensed SSTS inspector businesses list an address in Blue Earth County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed Inspector
+### Radon
 
-### J R Bruender Construction Inc
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-60318 206th St, Eagle Lake, MN 56024  
+## Septic inspectors in Blue Earth County (5)
+
+Inspector  
+
+### [J R Bruender Construction Inc](https://mnhomesalepros.com/firms/j-r-bruender-construction-inc-sl57/)
+
+60318 206th St, Eagle Lake, MN 56024
 
 Certified staff: Steven J Bruender  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
 License L57, expires 2027-03-13 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL57)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL57)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL57)
 
-### Corey Seppmann Well Drilling Co
+[Details](https://mnhomesalepros.com/firms/j-r-bruender-construction-inc-sl57/)
 
-53910 207th Military Rd, Mankato, MN 56001  
+Inspector  
+
+### [Corey Seppmann Well Drilling Co](https://mnhomesalepros.com/firms/corey-seppmann-well-drilling-co-sl1935/)
+
+[**3.4** (5) Google](https://mnhomesalepros.com/firms/corey-seppmann-well-drilling-co-sl1935/#google-rating)
+
+53910 207th Military Rd, Mankato, MN 56001
 
 Certified staff: Corey J Seppmann  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
 License L1935, expires 2027-10-09 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1935)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1935)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL1935)
 
-### Jadd Seppmann & Sons Inc
+[Details](https://mnhomesalepros.com/firms/corey-seppmann-well-drilling-co-sl1935/)
 
-54043 State Hwy 68, Mankato, MN 56001  
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [Jadd Seppmann & Sons Inc](https://mnhomesalepros.com/firms/jadd-seppmann-sons-inc-sl310/)
+
+[**4.8** (24) Google](https://mnhomesalepros.com/firms/jadd-seppmann-sons-inc-sl310/#google-rating)
+
+54043 State Hwy 68, Mankato, MN 56001
 
 Certified staff: Drew M Seppmann, Todd M Seppmann  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
 License L310, expires 2027-03-13 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL310)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL310)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL310)
 
-### Boening Brothers Construction Service LLP
+[Details](https://mnhomesalepros.com/firms/jadd-seppmann-sons-inc-sl310/)
 
-56677 125th St, Mapleton, MN 56065  
+Inspector  
+
+### [Boening Brothers Construction Service LLP](https://mnhomesalepros.com/firms/boening-brothers-construction-service-llp-sl146/)
+
+[**5.0** (3) Google](https://mnhomesalepros.com/firms/boening-brothers-construction-service-llp-sl146/#google-rating)
+
+56677 125th St, Mapleton, MN 56065
 
 Certified staff: Kyle B Boening, Steven C Boening  
 Also licensed: Installer, Service provider, Pipelayer  
 License L146, expires 2027-03-13 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL146)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL146)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL146)
 
-### Bolton & Menk, Inc.
+[Details](https://mnhomesalepros.com/firms/boening-brothers-construction-service-llp-sl146/)
 
-2900 43rd St NW Suite 100, Rochester, MN 55901  
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [Bolton & Menk, Inc.](https://mnhomesalepros.com/firms/bolton-menk-inc-sl1241/)
+
+[**4.3** (13) Google](https://mnhomesalepros.com/firms/bolton-menk-inc-sl1241/#google-rating)
+
+2900 43rd St NW Suite 100, Rochester, MN 55901
 
 Certified staff: Brian P Malm PE  
 Also licensed: Designer  
 License L1241, expires 2029-08-11 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1241)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1241)
 
-## Who does radon testing and mitigation in Blue Earth County, MN? (4)
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL1241)
 
-4 MDH-licensed radon businesses list an address in Blue Earth County. Most radon pros list a statewide service area.
+[Details](https://mnhomesalepros.com/firms/bolton-menk-inc-sl1241/)
 
-✔ MDH radon license MeasurementMitigation
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-### Ameradon Services LLC
+## Radon pros in Blue Earth County (4)
 
-PO Box 1031, Mankato, MN 56002  
+Measurement, Mitigation  
 
-1 MDH-licensed professional
+### [Ameradon Services LLC](https://mnhomesalepros.com/firms/ameradon-services-llc-m020/)
 
-* Brian Westerlund (RMIT-00040)
+PO Box 1031, Mankato, MN 56002
 
-Service area (per MDH): 100 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M020)
+**1 MDH-licensed professional**
 
-✔ MDH radon license Measurement
-
-### Iea Inc
-
-610 No. Riverfront Dr, Mankato, MN 56001  
-
-1 MDH-licensed professional
-
-* Benjamin Olsen (RMEA-00496)
-
-Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M119)
-
-✔ MDH radon license Measurement
-
-### Institute for Environmental Assessment
-
-610 No. Riverfront Dr, Mankato, MN 56001  
-
-2 MDH-licensed professionals
-
-* Cassandra Bowser (RMEA-00040)
-* Ryan Borman (RMEA-00102)
-
-Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M130)
-
-✔ MDH radon license MeasurementMitigation
-
-### Radon Solutions
-
-1025 Adams St, Mankato, MN 56001  
-
-1 MDH-licensed professional
-
-* Andrew Kelley (RMIT-00010)
+- Brian Westerlund (RMIT-00040)
 
 Service area (per MDH): 100 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M214)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M020)
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M020)
 
-## Want licensed pros in Blue Earth County to contact you?
+[Details](https://mnhomesalepros.com/firms/ameradon-services-llc-m020/)
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=blue-earth)
+Measurement  
 
-## Frequently asked questions
+### [Iea Inc](https://mnhomesalepros.com/firms/iea-inc-m119/)
 
-**How many licensed septic (SSTS) inspectors are in Blue Earth County, MN?**
+610 No. Riverfront Dr, Mankato, MN 56001
 
-5 MPCA-licensed SSTS inspector businesses list an address in Blue Earth County (data last verified 2026-10-12). Many work across counties, so ask whether they cover your property.
+**1 MDH-licensed professional**
 
-**Do I need a septic inspection to sell a house in Blue Earth County, MN?**
+- Benjamin Olsen (RMEA-00496)
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+Service area (per MDH): Statewide  
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M119)
 
-**Who does radon testing in Blue Earth County, MN?**
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M119)
 
-4 MDH-licensed radon businesses list an address in Blue Earth County. Most radon pros list a statewide service area, so pros based elsewhere may also cover the county.
+[Details](https://mnhomesalepros.com/firms/iea-inc-m119/)
 
-**Is a radon test required to sell a home in Minnesota?**
+Measurement  
 
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
+### [Institute for Environmental Assessment](https://mnhomesalepros.com/firms/institute-for-environmental-assessment-m130/)
 
-**How do I get quotes from licensed pros in Blue Earth County?**
+610 No. Riverfront Dr, Mankato, MN 56001
 
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
+**2 MDH-licensed professionals**
 
-## Which counties border Blue Earth County, MN?
+- Cassandra Bowser (RMEA-00040)
+- Ryan Borman (RMEA-00102)
 
-[Brown County](https://mnhomesalepros.com/county/brown/) · [Faribault County](https://mnhomesalepros.com/county/faribault/) · [Le Sueur County](https://mnhomesalepros.com/county/le-sueur/) · [Martin County](https://mnhomesalepros.com/county/martin/) · [Nicollet County](https://mnhomesalepros.com/county/nicollet/) · [Waseca County](https://mnhomesalepros.com/county/waseca/)
+Service area (per MDH): Statewide  
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M130)
 
-## Guides
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M130)
 
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+[Details](https://mnhomesalepros.com/firms/institute-for-environmental-assessment-m130/)
+
+Measurement, Mitigation  
+
+### [Radon Solutions](https://mnhomesalepros.com/firms/radon-solutions-m214/)
+
+1025 Adams St, Mankato, MN 56001
+
+**1 MDH-licensed professional**
+
+- Andrew Kelley (RMIT-00010)
+
+Service area (per MDH): 100 miles  
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M214)
+
+[Details](https://mnhomesalepros.com/firms/radon-solutions-m214/)
+
+From the [MDH radon service provider list](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved October 12, 2026. Most radon pros serve the whole state.
+
+**Need licensed pros in Blue Earth County?**
+
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
+
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=blue-earth)
+
+## Neighboring counties
+
+- [Brown County](https://mnhomesalepros.com/county/brown/)
+- [Faribault County](https://mnhomesalepros.com/county/faribault/)
+- [Le Sueur County](https://mnhomesalepros.com/county/le-sueur/)
+- [Martin County](https://mnhomesalepros.com/county/martin/)
+- [Nicollet County](https://mnhomesalepros.com/county/nicollet/)
+- [Waseca County](https://mnhomesalepros.com/county/waseca/)
+- [All counties](https://mnhomesalepros.com/counties/)
+
+## Related guides
+
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+
+Sources are linked where they are used. General information, not legal advice.

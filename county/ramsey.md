@@ -1,262 +1,312 @@
 ---
 title: "Septic Inspectors & Radon Pros in Ramsey County, MN"
-description: "Ramsey County, MN: 5 MPCA-licensed septic (SSTS) inspectors and 11 MDH-licensed radon businesses with a local address, from official records."
+description: "Ramsey County, MN: 5 MPCA-licensed septic inspectors and 11 MDH-licensed radon businesses, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/ramsey/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › Ramsey County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / Ramsey County
 
 # Septic inspectors and radon pros in Ramsey County, MN
 
-**Quick answer:** For sellers, buyers and agents in Ramsey County, MN: MN Home Sale Pros lists 5 MPCA-licensed SSTS (septic) inspector businesses and 11 MDH-licensed radon businesses with an address in Ramsey County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 5 MPCA-licensed septic inspectors and 11 MDH-licensed radon businesses with an address in Ramsey County, Minnesota. Before hiring, ask whether the firm covers your property.
 
-5 MPCA-licensed SSTS inspector businesses and 11 MDH-licensed radon businesses list an address in Ramsey County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in Ramsey County, MN? (5)
+### Septic systems
 
-5 MPCA-licensed SSTS inspector businesses list an address in Ramsey County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+### Radon
 
-### Woodland Engineering
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-1725 Larpenteur Ave E, Maplewood, MN 55109  
+Selling in Saint Paul? See the [Saint Paul Truth-in-Sale of Housing rules](https://mnhomesalepros.com/truth-in-sale-of-housing/saint-paul/).
+
+## Septic inspectors in Ramsey County (5)
+
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [Woodland Engineering](https://mnhomesalepros.com/firms/woodland-engineering-sl1162/)
+
+1725 Larpenteur Ave E, Maplewood, MN 55109
 
 Certified staff: David M Gustafson PE  
 Also licensed: Designer, Service provider  
 License L1162, expires 2026-11-03 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1162)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1162)
 
-✔ MPCA SSTS licensed Inspector
+[Details](https://mnhomesalepros.com/firms/woodland-engineering-sl1162/)
 
-### Sightline Septic L.L.C.
+Inspector  
 
-1250 12th Ave NW, New Brighton, MN 55112  
+### [Sightline Septic L.L.C.](https://mnhomesalepros.com/firms/sightline-septic-l-l-c-sl4390/)
+
+1250 12th Ave NW, New Brighton, MN 55112
 
 Certified staff: Cary C McCollor  
 License L4390, expires 2026-10-22 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4390)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4390)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4390)
 
-### Kloeppner Services & Designs LLC
+[Details](https://mnhomesalepros.com/firms/sightline-septic-l-l-c-sl4390/)
 
-3540 Lexington Ave N Suite 203, Shoreview, MN 55126  
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [Kloeppner Services & Designs LLC](https://mnhomesalepros.com/firms/kloeppner-services-designs-llc-sl4043/)
+
+[**5.0** (30) Google](https://mnhomesalepros.com/firms/kloeppner-services-designs-llc-sl4043/#google-rating)
+
+3540 Lexington Ave N Suite 203, Shoreview, MN 55126
 
 Certified staff: Jesse J Kloeppner  
 Also licensed: Designer, Service provider  
 License L4043, expires 2027-04-01 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4043)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4043)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4043)
 
-### Short-Elliott-Hendrickson Inc
+[Details](https://mnhomesalepros.com/firms/kloeppner-services-designs-llc-sl4043/)
 
-3535 Vadnais Center Dr, Vadnais Heights, MN 55110  
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [Short-Elliott-Hendrickson Inc](https://mnhomesalepros.com/firms/short-elliott-hendrickson-inc-sl2621/)
+
+3535 Vadnais Center Dr, Vadnais Heights, MN 55110
 
 Certified staff: Brent J Kavitz PE  
 Also licensed: Designer, Service provider  
 License L2621, expires 2028-05-25 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2621)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2621)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2621)
 
-### Ed Eklin Septic System Design & Inspection LLC
+[Details](https://mnhomesalepros.com/firms/short-elliott-hendrickson-inc-sl2621/)
 
-2303 County Rd F E, White Bear Lake, MN 55110  
+Inspector  
+
+### [Ed Eklin Septic System Design & Inspection LLC](https://mnhomesalepros.com/firms/ed-eklin-septic-system-design-inspection-llc-sl3321/)
+
+2303 County Rd F E, White Bear Lake, MN 55110
 
 Certified staff: Edwin E Eklin  
 Also licensed: Designer  
 License L3321, expires 2027-04-27 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL3321)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL3321)
 
-## Who does radon testing and mitigation in Ramsey County, MN? (11)
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL3321)
 
-11 MDH-licensed radon businesses list an address in Ramsey County. Most radon pros list a statewide service area.
+[Details](https://mnhomesalepros.com/firms/ed-eklin-septic-system-design-inspection-llc-sl3321/)
 
-✔ MDH radon license MeasurementMitigation
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-### Elite Radon
+## Radon pros in Ramsey County (11)
 
-2209 Payne Ave, Maplewood, MN 55117  
+Measurement, Mitigation  
 
-1 MDH-licensed professional
+### [Elite Radon](https://mnhomesalepros.com/firms/elite-radon-m072/)
 
-* William Bausman (RMIT-00114)
+[**5.0** (10) Google](https://mnhomesalepros.com/firms/elite-radon-m072/#google-rating)
+
+2209 Payne Ave, Maplewood, MN 55117
+
+**1 MDH-licensed professional**
+
+- William Bausman (RMIT-00114)
 
 Service area (per MDH): 25 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M072)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M072)
 
-✔ MDH radon license MeasurementMitigation
+[Details](https://mnhomesalepros.com/firms/elite-radon-m072/)
 
-### Healthy Homes
+Measurement, Mitigation  
 
-1688 E Shore Dr, Maplewood, MN 55109  
+### [Healthy Homes](https://mnhomesalepros.com/firms/healthy-homes-m092/)
 
-3 MDH-licensed professionals
+1688 E Shore Dr, Maplewood, MN 55109
 
-* Aaron Nicol (RMIT-00120)
-* Eric Carlson (RMIT-00072)
-* Robert Carlson (RMIT-00030)
+**3 MDH-licensed professionals**
 
-Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M092)
-
-✔ MDH radon license Measurement
-
-### Thompson Inspections
-
-2250 Victoria St N #107, Roseville, MN 55113  
-
-1 MDH-licensed professional
-
-* Jeffrey OMeara (RMEA-00266)
-
-Service area (per MDH): 50 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M242)
-
-✔ MDH radon license Measurement
-
-### legend technical services
-
-88 Empire Dr, St Paul, MN 55101  
-
-1 MDH-licensed professional
-
-* JACOB STAVEDAHL (RMEA-00629)
+- Aaron Nicol (RMIT-00120)
+- Eric Carlson (RMIT-00072)
+- Robert Carlson (RMIT-00030)
 
 Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M147)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M092)
 
-✔ MDH radon license MeasurementMitigation
+[Details](https://mnhomesalepros.com/firms/healthy-homes-m092/)
 
-### ACB Estate Services
+Measurement  
 
-706 Victoria St S, St. Paul, MN 55102  
+### [Thompson Inspections](https://mnhomesalepros.com/firms/thompson-inspections-m242/)
 
-1 MDH-licensed professional
+2250 Victoria St N #107, Roseville, MN 55113
 
-* Alfred Biagi (RMITS-00084)
+**1 MDH-licensed professional**
 
-Service area (per MDH): 50 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M004)
-
-✔ MDH radon license Measurement
-
-### Dayton's Bluff Neighborhood Housing Services
-
-823 E 7th St, St. Paul, MN 55106  
-
-1 MDH-licensed professional
-
-* Jay Sigvertsen (RMEA-00259)
+- Jeffrey OMeara (RMEA-00266)
 
 Service area (per MDH): 50 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M061)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M242)
 
-✔ MDH radon license Measurement
+[Details](https://mnhomesalepros.com/firms/thompson-inspections-m242/)
 
-### Gadget Home Inspections
+Measurement  
 
-1808 Hyacinth Ave E, St. Paul, MN 55119  
+### [legend technical services](https://mnhomesalepros.com/firms/legend-technical-services-m147/)
 
-1 MDH-licensed professional
+88 Empire Dr, St Paul, MN 55101
 
-* Jeffrey Manders (RMEA-00156)
+**1 MDH-licensed professional**
+
+- JACOB STAVEDAHL (RMEA-00629)
+
+Service area (per MDH): Statewide  
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M147)
+
+[Details](https://mnhomesalepros.com/firms/legend-technical-services-m147/)
+
+Measurement, Mitigation  
+
+### [ACB Estate Services](https://mnhomesalepros.com/firms/acb-estate-services-m004/)
+
+706 Victoria St S, St. Paul, MN 55102
+
+**1 MDH-licensed professional**
+
+- Alfred Biagi (RMITS-00084)
 
 Service area (per MDH): 50 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M081)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M004)
 
-✔ MDH radon license Measurement
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M004)
 
-### Inspecta-Homes
+[Details](https://mnhomesalepros.com/firms/acb-estate-services-m004/)
 
-1464 Selby Ave Suite 2, St. Paul, MN 55104  
+Measurement  
 
-5 MDH-licensed professionals
+### [Dayton's Bluff Neighborhood Housing Services](https://mnhomesalepros.com/firms/dayton-s-bluff-neighborhood-housing-services-m061/)
 
-* Benjamin Bergen (RMEA-00560)
-* Jarrod McGill (RMEA-00105)
-* Jeff Carlson (RMEA-00074)
-* Karl Turnlund (RMEA-00120)
-* Todd Kremer (RMEA-00386)
+823 E 7th St, St. Paul, MN 55106
+
+**1 MDH-licensed professional**
+
+- Jay Sigvertsen (RMEA-00259)
+
+Service area (per MDH): 50 miles  
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M061)
+
+[Details](https://mnhomesalepros.com/firms/dayton-s-bluff-neighborhood-housing-services-m061/)
+
+Measurement  
+
+### [Gadget Home Inspections](https://mnhomesalepros.com/firms/gadget-home-inspections-m081/)
+
+1808 Hyacinth Ave E, St. Paul, MN 55119
+
+**1 MDH-licensed professional**
+
+- Jeffrey Manders (RMEA-00156)
+
+Service area (per MDH): 50 miles  
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M081)
+
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M081)
+
+[Details](https://mnhomesalepros.com/firms/gadget-home-inspections-m081/)
+
+Measurement  
+
+### [Inspecta-Homes](https://mnhomesalepros.com/firms/inspecta-homes-m121/)
+
+[**4.8** (520) Google](https://mnhomesalepros.com/firms/inspecta-homes-m121/#google-rating)
+
+1464 Selby Ave Suite 2, St. Paul, MN 55104
+
+**5 MDH-licensed professionals**
+
+- Benjamin Bergen (RMEA-00560)
+- Jarrod McGill (RMEA-00105)
+- Jeff Carlson (RMEA-00074)
+- Karl Turnlund (RMEA-00120)
+- Todd Kremer (RMEA-00386)
 
 Service area (per MDH): 100 miles, 50 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M121)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M121)
 
-✔ MDH radon license Measurement
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M121)
 
-### Legend Technical Services Inc
+[Details](https://mnhomesalepros.com/firms/inspecta-homes-m121/)
 
-88 Empire Dr, St. Paul, MN 55103  
+Measurement  
 
-1 MDH-licensed professional
+### [Legend Technical Services Inc](https://mnhomesalepros.com/firms/legend-technical-services-inc-m148/)
 
-* Keith Giorgi (RMEA-00279)
+88 Empire Dr, St. Paul, MN 55103
+
+**1 MDH-licensed professional**
+
+- Keith Giorgi (RMEA-00279)
 
 Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M148)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M148)
 
-✔ MDH radon license Measurement
+[Details](https://mnhomesalepros.com/firms/legend-technical-services-inc-m148/)
 
-### Twin Cities Home Evaulations Inc
+Measurement  
 
-PO Box 40480, St. Paul, MN 55104  
+### [Twin Cities Home Evaulations Inc](https://mnhomesalepros.com/firms/twin-cities-home-evaulations-inc-m248/)
 
-1 MDH-licensed professional
+PO Box 40480, St. Paul, MN 55104
 
-* William Yares (RMEA-00128)
+**1 MDH-licensed professional**
+
+- William Yares (RMEA-00128)
 
 Service area (per MDH): 50 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M248)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M248)
 
-✔ MDH radon license MeasurementMitigation
+[Details](https://mnhomesalepros.com/firms/twin-cities-home-evaulations-inc-m248/)
 
-### Problem Solved H.I.S.LLC
+Measurement, Mitigation  
 
-4233 Oakcrest Dr, Vadnais Heights, MN 55127  
+### [Problem Solved H.I.S.LLC](https://mnhomesalepros.com/firms/problem-solved-h-i-s-llc-m192/)
 
-1 MDH-licensed professional
+4233 Oakcrest Dr, Vadnais Heights, MN 55127
 
-* Gregory Indlecoffer (RMITS-00041)
+**1 MDH-licensed professional**
+
+- Gregory Indlecoffer (RMITS-00041)
 
 Service area (per MDH): 100 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M192)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M192)
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M192)
 
-## Want licensed pros in Ramsey County to contact you?
+[Details](https://mnhomesalepros.com/firms/problem-solved-h-i-s-llc-m192/)
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=ramsey)
+From the [MDH radon service provider list](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved October 12, 2026. Most radon pros serve the whole state.
 
-## Frequently asked questions
+**Need licensed pros in Ramsey County?**
 
-**How many licensed septic (SSTS) inspectors are in Ramsey County, MN?**
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
 
-5 MPCA-licensed SSTS inspector businesses list an address in Ramsey County (data last verified 2026-10-12). Many work across counties, so ask whether they cover your property.
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=ramsey)
 
-**Do I need a septic inspection to sell a house in Ramsey County, MN?**
+## Neighboring counties
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+- [Anoka County](https://mnhomesalepros.com/county/anoka/)
+- [Dakota County](https://mnhomesalepros.com/county/dakota/)
+- [Hennepin County](https://mnhomesalepros.com/county/hennepin/)
+- [Washington County](https://mnhomesalepros.com/county/washington/)
+- [All counties](https://mnhomesalepros.com/counties/)
 
-**Who does radon testing in Ramsey County, MN?**
+## Related guides
 
-11 MDH-licensed radon businesses list an address in Ramsey County. Most radon pros list a statewide service area, so pros based elsewhere may also cover the county.
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
 
-**Is a radon test required to sell a home in Minnesota?**
-
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
-
-**How do I get quotes from licensed pros in Ramsey County?**
-
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
-
-## Which counties border Ramsey County, MN?
-
-[Anoka County](https://mnhomesalepros.com/county/anoka/) · [Dakota County](https://mnhomesalepros.com/county/dakota/) · [Hennepin County](https://mnhomesalepros.com/county/hennepin/) · [Washington County](https://mnhomesalepros.com/county/washington/)
-
-## Guides
-
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+Sources are linked where they are used. General information, not legal advice.

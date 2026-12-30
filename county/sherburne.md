@@ -1,257 +1,329 @@
 ---
 title: "Septic Inspectors & Radon Pros in Sherburne County, MN"
-description: "Sherburne County, MN: 12 MPCA-licensed septic (SSTS) inspectors and 5 MDH-licensed radon businesses with a local address, from official records."
+description: "Sherburne County, MN: 12 MPCA-licensed septic inspectors and 5 MDH-licensed radon businesses, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/sherburne/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › Sherburne County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / Sherburne County
 
 # Septic inspectors and radon pros in Sherburne County, MN
 
-**Quick answer:** For sellers, buyers and agents in Sherburne County, MN: MN Home Sale Pros lists 12 MPCA-licensed SSTS (septic) inspector businesses and 5 MDH-licensed radon businesses with an address in Sherburne County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 12 MPCA-licensed septic inspectors and 5 MDH-licensed radon businesses with an address in Sherburne County, Minnesota. Before hiring, ask whether the firm covers your property.
 
-12 MPCA-licensed SSTS inspector businesses and 5 MDH-licensed radon businesses list an address in Sherburne County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in Sherburne County, MN? (12)
+### Septic systems
 
-12 MPCA-licensed SSTS inspector businesses list an address in Sherburne County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed Inspector
+### Radon
 
-### Rotz Septic and Excavating Inc.
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-PO Box 513, Elk River, MN 55330  
+## Septic inspectors in Sherburne County (12)
+
+Inspector  
+
+### [Rotz Septic and Excavating Inc.](https://mnhomesalepros.com/firms/rotz-septic-and-excavating-inc-sl3987/)
+
+PO Box 513, Elk River, MN 55330
 
 Certified staff: Nathan L Dittbenner, William G Hetzler  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
 License L3987, expires 2027-10-17 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL3987)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL3987)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Details](https://mnhomesalepros.com/firms/rotz-septic-and-excavating-inc-sl3987/)
 
-### Altra Onsite Services LLC
+Inspector, Intermediate Inspector, Advanced Inspector  
 
-32302 136th St NW, Princeton, MN 55371  
+### [Altra Onsite Services LLC](https://mnhomesalepros.com/firms/altra-onsite-services-llc-sl4487/)
+
+[**5.0** (5) Google](https://mnhomesalepros.com/firms/altra-onsite-services-llc-sl4487/#google-rating)
+
+32302 136th St NW, Princeton, MN 55371
 
 Certified staff: Eric W Otte  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
 License L4487, expires 2027-02-20 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4487)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4487)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4487)
 
-### Rum River Construction Consultants
+[Details](https://mnhomesalepros.com/firms/altra-onsite-services-llc-sl4487/)
 
-32134 111 1/2 St, Princeton, MN 55371  
+Inspector  
+
+### [Rum River Construction Consultants](https://mnhomesalepros.com/firms/rum-river-construction-consultants-sl4036/)
+
+32134 111 1/2 St, Princeton, MN 55371
 
 Certified staff: Andrew J Schreder, Benjamin J Polgreen, Dean D Becker, Joseph J Gohman, Mark D Peterson  
 License L4036, expires 2028-12-06 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4036)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4036)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4036)
 
-### Angela Busse
+[Details](https://mnhomesalepros.com/firms/rum-river-construction-consultants-sl4036/)
 
-10600 26th St SE, Saint Cloud, MN 56304  
+Inspector  
+
+### [Angela Busse](https://mnhomesalepros.com/firms/angela-busse-sl2658/)
+
+[**5.0** (5) Google](https://mnhomesalepros.com/firms/angela-busse-sl2658/#google-rating)
+
+10600 26th St SE, Saint Cloud, MN 56304
 
 Certified staff: Angela A Busse  
 Also licensed: Designer, Installer, Pipelayer  
 License L2658, expires 2028-02-28 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2658)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2658)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2658)
 
-### Clints Excavating LLC
+[Details](https://mnhomesalepros.com/firms/angela-busse-sl2658/)
 
-8972 27th St SE, Saint Cloud, MN 56304  
+Inspector  
+
+### [Clints Excavating LLC](https://mnhomesalepros.com/firms/clints-excavating-llc-sl772/)
+
+[**5.0** (1) Google](https://mnhomesalepros.com/firms/clints-excavating-llc-sl772/#google-rating)
+
+8972 27th St SE, Saint Cloud, MN 56304
 
 Certified staff: Clint J Schendzielos  
 Also licensed: Designer, Installer, Pipelayer  
 License L772, expires 2027-07-21 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL772)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL772)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL772)
 
-### Granite City Environmental, LLC
+[Details](https://mnhomesalepros.com/firms/clints-excavating-llc-sl772/)
 
-PO Box 1382, Saint Cloud, MN 56302  
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [Granite City Environmental, LLC](https://mnhomesalepros.com/firms/granite-city-environmental-llc-sl3683/)
+
+PO Box 1382, Saint Cloud, MN 56302
 
 Certified staff: Clinton D Jordahl PG  
 Also licensed: Designer, Service provider  
 License L3683, expires 2027-03-24 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL3683)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL3683)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL3683)
 
-### Pauls Excavating LLC
+[Details](https://mnhomesalepros.com/firms/granite-city-environmental-llc-sl3683/)
 
-989 60th Ave SE, Saint Cloud, MN 56304  
+Inspector  
+
+### [Pauls Excavating LLC](https://mnhomesalepros.com/firms/pauls-excavating-llc-sl2144/)
+
+[**5.0** (1) Google](https://mnhomesalepros.com/firms/pauls-excavating-llc-sl2144/#google-rating)
+
+989 60th Ave SE, Saint Cloud, MN 56304
 
 Certified staff: Paul L Wolter  
 Also licensed: Designer, Installer, Pipelayer  
 License L2144, expires 2027-04-06 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2144)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2144)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2144)
 
-### Prom Excavating LLC
+[Details](https://mnhomesalepros.com/firms/pauls-excavating-llc-sl2144/)
 
-950 55th Ave SE, Saint Cloud, MN 56304  
+Inspector  
+
+### [Prom Excavating LLC](https://mnhomesalepros.com/firms/prom-excavating-llc-sl801/)
+
+950 55th Ave SE, Saint Cloud, MN 56304
 
 Certified staff: Charles D Prom  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
 License L801, expires 2027-09-11 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL801)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL801)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL801)
 
-### Progressive Onsite Septic LLC
+[Details](https://mnhomesalepros.com/firms/prom-excavating-llc-sl801/)
 
-25713 4th St W Apt 312, Zimmerman, MN 55398  
+Inspector  
+
+### [Progressive Onsite Septic LLC](https://mnhomesalepros.com/firms/progressive-onsite-septic-llc-sl4145/)
+
+25713 4th St W Apt 312, Zimmerman, MN 55398
 
 Certified staff: William G Hetzler  
 Also licensed: Designer  
 License L4145, expires 2027-02-01 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4145)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4145)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4145)
 
-### Sota Earth Works LLC
+[Details](https://mnhomesalepros.com/firms/progressive-onsite-septic-llc-sl4145/)
 
-27856 142nd St NW, Zimmerman, MN 55398  
+Inspector  
+
+### [Sota Earth Works LLC](https://mnhomesalepros.com/firms/sota-earth-works-llc-sl4278/)
+
+27856 142nd St NW, Zimmerman, MN 55398
 
 Certified staff: Jay M Johnson  
 Also licensed: Installer, Pipelayer  
 License L4278, expires 2027-03-14 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4278)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4278)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4278)
 
-### Steinbrecher Companies Inc
+[Details](https://mnhomesalepros.com/firms/sota-earth-works-llc-sl4278/)
 
-13792 247th Ave NW, Zimmerman, MN 55398  
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [Steinbrecher Companies Inc](https://mnhomesalepros.com/firms/steinbrecher-companies-inc-sl2851/)
+
+[**4.3** (30) Google](https://mnhomesalepros.com/firms/steinbrecher-companies-inc-sl2851/#google-rating)
+
+13792 247th Ave NW, Zimmerman, MN 55398
 
 Certified staff: Abigail M Steinbrecher-Peterson, Donovan J Gilson, James M Martineau, John C Martineau, Shane M Steinbrecher  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
 License L2851, expires 2028-02-19 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2851)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2851)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2851)
 
-### TW Hauling and Excavating, Inc.
+[Details](https://mnhomesalepros.com/firms/steinbrecher-companies-inc-sl2851/)
 
-27930 96th St NW, Zimmerman, MN 55398  
+Inspector  
+
+### [TW Hauling and Excavating, Inc.](https://mnhomesalepros.com/firms/tw-hauling-and-excavating-inc-sl2420/)
+
+27930 96th St NW, Zimmerman, MN 55398
 
 Certified staff: Eric P Beutler, Michael R Leverty Jr  
 Also licensed: Designer, Installer, Pipelayer  
 License L2420, expires 2027-08-07 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2420)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2420)
 
-## Who does radon testing and mitigation in Sherburne County, MN? (5)
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2420)
 
-5 MDH-licensed radon businesses list an address in Sherburne County. Most radon pros list a statewide service area.
+[Details](https://mnhomesalepros.com/firms/tw-hauling-and-excavating-inc-sl2420/)
 
-✔ MDH radon license MeasurementMitigation
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-### Air-Source Radon Services LLC
+## Radon pros in Sherburne County (5)
 
-5540 Aberdeen Way, Big Lake, MN 55309  
+Measurement, Mitigation  
 
-1 MDH-licensed professional
+### [Air-Source Radon Services LLC](https://mnhomesalepros.com/firms/air-source-radon-services-llc-m016/)
 
-* Jason Bergherr (RMITS-00040)
+[**5.0** (9) Google](https://mnhomesalepros.com/firms/air-source-radon-services-llc-m016/#google-rating)
+
+5540 Aberdeen Way, Big Lake, MN 55309
+
+**1 MDH-licensed professional**
+
+- Jason Bergherr (RMITS-00040)
 
 Service area (per MDH): 50 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M016)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M016)
 
-✔ MDH radon license Measurement
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M016)
 
-### Gateway Home Inspection LLC
+[Details](https://mnhomesalepros.com/firms/air-source-radon-services-llc-m016/)
 
-1010 Kilbirnie Rd N, Big Lake, MN 55309  
+Measurement  
 
-1 MDH-licensed professional
+### [Gateway Home Inspection LLC](https://mnhomesalepros.com/firms/gateway-home-inspection-llc-m082/)
 
-* Joe Telega (RMEA-00143)
+1010 Kilbirnie Rd N, Big Lake, MN 55309
+
+**1 MDH-licensed professional**
+
+- Joe Telega (RMEA-00143)
 
 Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M082)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M082)
 
-✔ MDH radon license Measurement
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M082)
 
-### KP Home Inspections
+[Details](https://mnhomesalepros.com/firms/gateway-home-inspection-llc-m082/)
 
-5370 135th Ave, Clear Lake, MN 55319  
+Measurement  
 
-1 MDH-licensed professional
+### [KP Home Inspections](https://mnhomesalepros.com/firms/kp-home-inspections-m141/)
 
-* Kevin Lucas (RMEA-00096)
+[**5.0** (520) Google](https://mnhomesalepros.com/firms/kp-home-inspections-m141/#google-rating)
+
+5370 135th Ave, Clear Lake, MN 55319
+
+**1 MDH-licensed professional**
+
+- Kevin Lucas (RMEA-00096)
 
 Service area (per MDH): 100 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M141)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M141)
 
-✔ MDH radon license MeasurementMitigation
+[Details](https://mnhomesalepros.com/firms/kp-home-inspections-m141/)
 
-### Black Bear Builders
+Measurement, Mitigation  
 
-13333 179th Cir NW, Elk River, MN 55330  
+### [Black Bear Builders](https://mnhomesalepros.com/firms/black-bear-builders-m037/)
 
-2 MDH-licensed professionals
+13333 179th Cir NW, Elk River, MN 55330
 
-* Stuart Cleaveland (RMITS-00014)
-* Tyler Cleaveland (RMEA-00456)
+**2 MDH-licensed professionals**
 
-Service area (per MDH): 50 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M037)
-
-✔ MDH radon license Mitigation
-
-### Twin Cities Radon Services
-
-14705 87th Ct NE, Otsego, MN 55330  
-
-2 MDH-licensed professionals
-
-* Jeremy Huttson (RMIT-00003)
-* William Faricy (RMIT-00004)
+- Stuart Cleaveland (RMITS-00014)
+- Tyler Cleaveland (RMEA-00456)
 
 Service area (per MDH): 50 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M249)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M037)
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M037)
 
-## Want licensed pros in Sherburne County to contact you?
+[Details](https://mnhomesalepros.com/firms/black-bear-builders-m037/)
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=sherburne)
+Mitigation  
 
-## Frequently asked questions
+### [Twin Cities Radon Services](https://mnhomesalepros.com/firms/twin-cities-radon-services-m249/)
 
-**How many licensed septic (SSTS) inspectors are in Sherburne County, MN?**
+14705 87th Ct NE, Otsego, MN 55330
 
-12 MPCA-licensed SSTS inspector businesses list an address in Sherburne County (data last verified 2026-10-12). Many work across counties, so ask whether they cover your property.
+**2 MDH-licensed professionals**
 
-**Do I need a septic inspection to sell a house in Sherburne County, MN?**
+- Jeremy Huttson (RMIT-00003)
+- William Faricy (RMIT-00004)
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+Service area (per MDH): 50 miles  
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M249)
 
-**Who does radon testing in Sherburne County, MN?**
+[Details](https://mnhomesalepros.com/firms/twin-cities-radon-services-m249/)
 
-5 MDH-licensed radon businesses list an address in Sherburne County. Most radon pros list a statewide service area, so pros based elsewhere may also cover the county.
+From the [MDH radon service provider list](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved October 12, 2026. Most radon pros serve the whole state.
 
-**Is a radon test required to sell a home in Minnesota?**
+**Need licensed pros in Sherburne County?**
 
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
 
-**How do I get quotes from licensed pros in Sherburne County?**
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=sherburne)
 
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
+## Neighboring counties
 
-## Which counties border Sherburne County, MN?
+- [Anoka County](https://mnhomesalepros.com/county/anoka/)
+- [Hennepin County](https://mnhomesalepros.com/county/hennepin/)
+- [Isanti County](https://mnhomesalepros.com/county/isanti/)
+- [Mille Lacs County](https://mnhomesalepros.com/county/mille-lacs/)
+- [Stearns County](https://mnhomesalepros.com/county/stearns/)
+- [Wright County](https://mnhomesalepros.com/county/wright/)
+- [All counties](https://mnhomesalepros.com/counties/)
 
-[Anoka County](https://mnhomesalepros.com/county/anoka/) · [Hennepin County](https://mnhomesalepros.com/county/hennepin/) · [Isanti County](https://mnhomesalepros.com/county/isanti/) · [Mille Lacs County](https://mnhomesalepros.com/county/mille-lacs/) · [Stearns County](https://mnhomesalepros.com/county/stearns/) · [Wright County](https://mnhomesalepros.com/county/wright/)
+## Related guides
 
-## Guides
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
 
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+Sources are linked where they are used. General information, not legal advice.

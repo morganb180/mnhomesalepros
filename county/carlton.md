@@ -1,131 +1,148 @@
 ---
 title: "Septic Inspectors & Radon Pros in Carlton County, MN"
-description: "Carlton County, MN: 3 MPCA-licensed septic (SSTS) inspectors and 3 MDH-licensed radon businesses with a local address, from official records."
+description: "Carlton County, MN: 3 MPCA-licensed septic inspectors and 3 MDH-licensed radon businesses, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/carlton/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › Carlton County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / Carlton County
 
 # Septic inspectors and radon pros in Carlton County, MN
 
-**Quick answer:** For sellers, buyers and agents in Carlton County, MN: MN Home Sale Pros lists 3 MPCA-licensed SSTS (septic) inspector businesses and 3 MDH-licensed radon businesses with an address in Carlton County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 3 MPCA-licensed septic inspectors and 3 MDH-licensed radon businesses with an address in Carlton County, Minnesota. Before hiring, ask whether the firm covers your property.
 
-3 MPCA-licensed SSTS inspector businesses and 3 MDH-licensed radon businesses list an address in Carlton County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in Carlton County, MN? (3)
+### Septic systems
 
-3 MPCA-licensed SSTS inspector businesses list an address in Carlton County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed Inspector
+### Radon
 
-### 3-D Construction & Enterprise LLLP
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-501 Brookston Rd, Cloquet, MN 55720  
+## Septic inspectors in Carlton County (3)
+
+Inspector  
+
+### [3-D Construction & Enterprise LLLP](https://mnhomesalepros.com/firms/3-d-construction-enterprise-lllp-sl233/)
+
+501 Brookston Rd, Cloquet, MN 55720
 
 Certified staff: Daniel K Follett, Dustin K Follett  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
 License L233, expires 2027-01-26 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL233)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL233)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Details](https://mnhomesalepros.com/firms/3-d-construction-enterprise-lllp-sl233/)
 
-### Critical Hit Design & Inspection LLC
+Inspector, Intermediate Inspector, Advanced Inspector  
 
-2745 Hwy 210, Cloquet, MN 55720  
+### [Critical Hit Design & Inspection LLC](https://mnhomesalepros.com/firms/critical-hit-design-inspection-llc-sl4454/)
+
+2745 Hwy 210, Cloquet, MN 55720
 
 Certified staff: Jason D Walsh  
 Also licensed: Designer, Service provider  
 License L4454, expires 2027-06-18 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4454)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4454)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4454)
 
-### Maki Trucking Inc.
+[Details](https://mnhomesalepros.com/firms/critical-hit-design-inspection-llc-sl4454/)
 
-PO Box 106, Cloquet, MN 55720  
+Inspector  
+
+### [Maki Trucking Inc.](https://mnhomesalepros.com/firms/maki-trucking-inc-sl4121/)
+
+PO Box 106, Cloquet, MN 55720
 
 Certified staff: Alicia L Maki, Kenneth L Maki  
 Also licensed: Designer, Installer, Pipelayer  
 License L4121, expires 2027-08-31 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4121)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4121)
 
-## Who does radon testing and mitigation in Carlton County, MN? (3)
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4121)
 
-3 MDH-licensed radon businesses list an address in Carlton County. Most radon pros list a statewide service area.
+[Details](https://mnhomesalepros.com/firms/maki-trucking-inc-sl4121/)
 
-✔ MDH radon license Measurement
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-### Armstrong Home Inspection Service, LLC
+## Radon pros in Carlton County (3)
 
-3514 Freeman Rd, Cloquet, MN 55720  
+Measurement  
 
-1 MDH-licensed professional
+### [Armstrong Home Inspection Service, LLC](https://mnhomesalepros.com/firms/armstrong-home-inspection-service-llc-m027/)
 
-* Mark Armstrong (RMEA-00458)
+3514 Freeman Rd, Cloquet, MN 55720
+
+**1 MDH-licensed professional**
+
+- Mark Armstrong (RMEA-00458)
 
 Service area (per MDH): 100 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M027)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M027)
 
-✔ MDH radon license Measurement
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M027)
 
-### Coleman Home Inspections LLC
+[Details](https://mnhomesalepros.com/firms/armstrong-home-inspection-service-llc-m027/)
 
-174 W St Louis River Rd, Esko, MN 55733  
+Measurement  
 
-1 MDH-licensed professional
+### [Coleman Home Inspections LLC](https://mnhomesalepros.com/firms/coleman-home-inspections-llc-m056/)
 
-* Travis Coleman (RMEA-00131)
+[**4.8** (117) Google](https://mnhomesalepros.com/firms/coleman-home-inspections-llc-m056/#google-rating)
 
-Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M056)
+174 W St Louis River Rd, Esko, MN 55733
 
-✔ MDH radon license MeasurementMitigation
+**1 MDH-licensed professional**
 
-### Rock Hill Radon
-
-2 Keanu Ln, Esko, MN 55733  
-
-1 MDH-licensed professional
-
-* Danny Doran (RMITS-00046)
+- Travis Coleman (RMEA-00131)
 
 Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M224)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M056)
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M056)
 
-## Want licensed pros in Carlton County to contact you?
+[Details](https://mnhomesalepros.com/firms/coleman-home-inspections-llc-m056/)
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=carlton)
+Measurement, Mitigation  
 
-## Frequently asked questions
+### [Rock Hill Radon](https://mnhomesalepros.com/firms/rock-hill-radon-m224/)
 
-**How many licensed septic (SSTS) inspectors are in Carlton County, MN?**
+[**3.3** (9) Google](https://mnhomesalepros.com/firms/rock-hill-radon-m224/#google-rating)
 
-3 MPCA-licensed SSTS inspector businesses list an address in Carlton County (data last verified 2026-10-12). Many work across counties, so ask whether they cover your property.
+2 Keanu Ln, Esko, MN 55733
 
-**Do I need a septic inspection to sell a house in Carlton County, MN?**
+**1 MDH-licensed professional**
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+- Danny Doran (RMITS-00046)
 
-**Who does radon testing in Carlton County, MN?**
+Service area (per MDH): Statewide  
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M224)
 
-3 MDH-licensed radon businesses list an address in Carlton County. Most radon pros list a statewide service area, so pros based elsewhere may also cover the county.
+[Details](https://mnhomesalepros.com/firms/rock-hill-radon-m224/)
 
-**Is a radon test required to sell a home in Minnesota?**
+From the [MDH radon service provider list](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved October 12, 2026. Most radon pros serve the whole state.
 
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
+**Need licensed pros in Carlton County?**
 
-**How do I get quotes from licensed pros in Carlton County?**
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
 
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=carlton)
 
-## Which counties border Carlton County, MN?
+## Neighboring counties
 
-[Aitkin County](https://mnhomesalepros.com/county/aitkin/) · [Pine County](https://mnhomesalepros.com/county/pine/) · [St. Louis County](https://mnhomesalepros.com/county/st-louis/)
+- [Aitkin County](https://mnhomesalepros.com/county/aitkin/)
+- [Pine County](https://mnhomesalepros.com/county/pine/)
+- [St. Louis County](https://mnhomesalepros.com/county/st-louis/)
+- [All counties](https://mnhomesalepros.com/counties/)
 
-## Guides
+## Related guides
 
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+
+Sources are linked where they are used. General information, not legal advice.

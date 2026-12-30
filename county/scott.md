@@ -1,206 +1,253 @@
 ---
 title: "Septic Inspectors & Radon Pros in Scott County, MN"
-description: "Scott County, MN: 5 MPCA-licensed septic (SSTS) inspectors and 7 MDH-licensed radon businesses with a local address, from official records."
+description: "Scott County, MN: 5 MPCA-licensed septic inspectors and 7 MDH-licensed radon businesses, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/scott/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › Scott County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / Scott County
 
 # Septic inspectors and radon pros in Scott County, MN
 
-**Quick answer:** For sellers, buyers and agents in Scott County, MN: MN Home Sale Pros lists 5 MPCA-licensed SSTS (septic) inspector businesses and 7 MDH-licensed radon businesses with an address in Scott County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 5 MPCA-licensed septic inspectors and 7 MDH-licensed radon businesses with an address in Scott County, Minnesota. Before hiring, ask whether the firm covers your property.
 
-5 MPCA-licensed SSTS inspector businesses and 7 MDH-licensed radon businesses list an address in Scott County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in Scott County, MN? (5)
+### Septic systems
 
-5 MPCA-licensed SSTS inspector businesses list an address in Scott County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed Inspector
+### Radon
 
-### South Metro Septic Service
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-117 W Main St, Belle Plaine, MN 56011  
+## Septic inspectors in Scott County (5)
+
+Inspector  
+
+### [South Metro Septic Service](https://mnhomesalepros.com/firms/south-metro-septic-service-sl4182/)
+
+117 W Main St, Belle Plaine, MN 56011
 
 Certified staff: Donald J Savage  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
 License L4182, expires 2027-09-01 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4182)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4182)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4182)
 
-### Bohn Well Drilling Company
+[Details](https://mnhomesalepros.com/firms/south-metro-septic-service-sl4182/)
 
-18190 Dairy Ln Suite 101, Jordan, MN 55352  
+Inspector  
+
+### [Bohn Well Drilling Company](https://mnhomesalepros.com/firms/bohn-well-drilling-company-sl1043/)
+
+[**4.8** (55) Google](https://mnhomesalepros.com/firms/bohn-well-drilling-company-sl1043/#google-rating)
+
+18190 Dairy Ln Suite 101, Jordan, MN 55352
 
 Certified staff: Charles M Bohn, Joey E Menden  
 Also licensed: Designer, Installer, Pipelayer  
 License L1043, expires 2027-04-17 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1043)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1043)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL1043)
 
-### Westman Guenther Septic Services LLC
+[Details](https://mnhomesalepros.com/firms/bohn-well-drilling-company-sl1043/)
 
-1205 Butterfly Ln, Jordan, MN 55352  
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [Westman Guenther Septic Services LLC](https://mnhomesalepros.com/firms/westman-guenther-septic-services-llc-sl4187/)
+
+1205 Butterfly Ln, Jordan, MN 55352
 
 Certified staff: David J Guenther, Mark D Westman  
 Also licensed: Designer, Service provider  
 License L4187, expires 2029-08-12 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4187)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4187)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4187)
 
-### McKinley Sewer Service
+[Details](https://mnhomesalepros.com/firms/westman-guenther-septic-services-llc-sl4187/)
 
-16961 Mushtown Rd, Prior Lake, MN 55372  
+Inspector  
+
+### [McKinley Sewer Service](https://mnhomesalepros.com/firms/mckinley-sewer-service-sl2899/)
+
+[**4.9** (176) Google](https://mnhomesalepros.com/firms/mckinley-sewer-service-sl2899/#google-rating)
+
+16961 Mushtown Rd, Prior Lake, MN 55372
 
 Certified staff: Matthew M McKinley  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
 License L2899, expires 2027-12-15 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2899)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2899)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2899)
 
-### Blackwater Systems
+[Details](https://mnhomesalepros.com/firms/mckinley-sewer-service-sl2899/)
 
-646 Roundhouse St, Shakopee, MN 55379  
+Inspector  
+
+### [Blackwater Systems](https://mnhomesalepros.com/firms/blackwater-systems-sl2003/)
+
+646 Roundhouse St, Shakopee, MN 55379
 
 Certified staff: Brent D Matter  
 Also licensed: Designer  
 License L2003, expires 2027-04-14 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2003)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2003)
 
-## Who does radon testing and mitigation in Scott County, MN? (7)
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2003)
 
-7 MDH-licensed radon businesses list an address in Scott County. Most radon pros list a statewide service area.
+[Details](https://mnhomesalepros.com/firms/blackwater-systems-sl2003/)
 
-✔ MDH radon license MeasurementMitigation
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-### Call It Home Properties LLC
+## Radon pros in Scott County (7)
 
-10810 Cty Rd 52, Belle Plaine, MN 56011  
+Measurement, Mitigation  
 
-1 MDH-licensed professional
+### [Call It Home Properties LLC](https://mnhomesalepros.com/firms/call-it-home-properties-llc-m044/)
 
-* Luke Bristlin (RMITS-00052)
+10810 Cty Rd 52, Belle Plaine, MN 56011
 
-Service area (per MDH): 50 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M044)
+**1 MDH-licensed professional**
 
-✔ MDH radon license MeasurementMitigation
-
-### Mr Radon LLC
-
-25156 Dakota Ave, Elko New Market, MN 55020  
-
-1 MDH-licensed professional
-
-* Dustie Thorbergson (RMITS-00035)
+- Luke Bristlin (RMITS-00052)
 
 Service area (per MDH): 50 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M163)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M044)
 
-✔ MDH radon license Measurement
+[Details](https://mnhomesalepros.com/firms/call-it-home-properties-llc-m044/)
 
-### Cates Home Inspection Services LLC
+Measurement, Mitigation  
 
-16390 Albany Ave SE, Prior Lake, MN 55372  
+### [Mr Radon LLC](https://mnhomesalepros.com/firms/mr-radon-llc-m163/)
 
-1 MDH-licensed professional
+[**5.0** (43) Google](https://mnhomesalepros.com/firms/mr-radon-llc-m163/#google-rating)
 
-* Scot Cates (RMEA-00190)
+25156 Dakota Ave, Elko New Market, MN 55020
 
-Service area (per MDH): 100 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M046)
+**1 MDH-licensed professional**
 
-✔ MDH radon license MeasurementMitigation
+- Dustie Thorbergson (RMITS-00035)
 
-### Low Radon LLC
+Service area (per MDH): 50 miles  
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M163)
 
-3418 Spring Glen Cir NW, Prior Lake, MN 55372  
+[Details](https://mnhomesalepros.com/firms/mr-radon-llc-m163/)
 
-2 MDH-licensed professionals
+Measurement  
 
-* Maxwell Reichert (RMIT-00006)
-* Steven Reichert (RMIT-00005)
+### [Cates Home Inspection Services LLC](https://mnhomesalepros.com/firms/cates-home-inspection-services-llc-m046/)
 
-Service area (per MDH): 100 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M152)
+[**4.5** (8) Google](https://mnhomesalepros.com/firms/cates-home-inspection-services-llc-m046/#google-rating)
 
-✔ MDH radon license Measurement
+16390 Albany Ave SE, Prior Lake, MN 55372
 
-### Certified Home Inspections LLC
+**1 MDH-licensed professional**
 
-2963 Ter Cir SW, Prior lake, MN 55372  
-
-1 MDH-licensed professional
-
-* Zach Swanum (RMEA-00242)
+- Scot Cates (RMEA-00190)
 
 Service area (per MDH): 100 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M048)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M046)
 
-✔ MDH radon license MeasurementMitigation
+[Details](https://mnhomesalepros.com/firms/cates-home-inspection-services-llc-m046/)
 
-### Admiral Radon & Mechanical Services
+Measurement, Mitigation  
 
-13816 Utah Ave, Savage, MN 55378  
+### [Low Radon LLC](https://mnhomesalepros.com/firms/low-radon-llc-m152/)
 
-1 MDH-licensed professional
+[**4.9** (19) Google](https://mnhomesalepros.com/firms/low-radon-llc-m152/#google-rating)
 
-* Joseph Pietrek (RMIT-00064)
+3418 Spring Glen Cir NW, Prior Lake, MN 55372
+
+**2 MDH-licensed professionals**
+
+- Maxwell Reichert (RMIT-00006)
+- Steven Reichert (RMIT-00005)
+
+Service area (per MDH): 100 miles  
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M152)
+
+[Details](https://mnhomesalepros.com/firms/low-radon-llc-m152/)
+
+Measurement  
+
+### [Certified Home Inspections LLC](https://mnhomesalepros.com/firms/certified-home-inspections-llc-m048/)
+
+[**5.0** (75) Google](https://mnhomesalepros.com/firms/certified-home-inspections-llc-m048/#google-rating)
+
+2963 Ter Cir SW, Prior lake, MN 55372
+
+**1 MDH-licensed professional**
+
+- Zach Swanum (RMEA-00242)
+
+Service area (per MDH): 100 miles  
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M048)
+
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M048)
+
+[Details](https://mnhomesalepros.com/firms/certified-home-inspections-llc-m048/)
+
+Measurement, Mitigation  
+
+### [Admiral Radon & Mechanical Services](https://mnhomesalepros.com/firms/admiral-radon-mechanical-services-m010/)
+
+[**5.0** (15) Google](https://mnhomesalepros.com/firms/admiral-radon-mechanical-services-m010/#google-rating)
+
+13816 Utah Ave, Savage, MN 55378
+
+**1 MDH-licensed professional**
+
+- Joseph Pietrek (RMIT-00064)
 
 Service area (per MDH): 25 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M010)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M010)
 
-✔ MDH radon license Measurement
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M010)
 
-### Precision Real Estate Services LLC
+[Details](https://mnhomesalepros.com/firms/admiral-radon-mechanical-services-m010/)
 
-5670 Oak View Ct, Savage, MN 55378  
+Measurement  
 
-1 MDH-licensed professional
+### [Precision Real Estate Services LLC](https://mnhomesalepros.com/firms/precision-real-estate-services-llc-m187/)
 
-* Neal Malmberg (RMEA-00124)
+5670 Oak View Ct, Savage, MN 55378
+
+**1 MDH-licensed professional**
+
+- Neal Malmberg (RMEA-00124)
 
 Service area (per MDH): 50 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M187)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M187)
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+[Details](https://mnhomesalepros.com/firms/precision-real-estate-services-llc-m187/)
 
-## Want licensed pros in Scott County to contact you?
+From the [MDH radon service provider list](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved October 12, 2026. Most radon pros serve the whole state.
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=scott)
+**Need licensed pros in Scott County?**
 
-## Frequently asked questions
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
 
-**How many licensed septic (SSTS) inspectors are in Scott County, MN?**
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=scott)
 
-5 MPCA-licensed SSTS inspector businesses list an address in Scott County (data last verified 2026-10-12). Many work across counties, so ask whether they cover your property.
+## Neighboring counties
 
-**Do I need a septic inspection to sell a house in Scott County, MN?**
+- [Carver County](https://mnhomesalepros.com/county/carver/)
+- [Dakota County](https://mnhomesalepros.com/county/dakota/)
+- [Hennepin County](https://mnhomesalepros.com/county/hennepin/)
+- [Le Sueur County](https://mnhomesalepros.com/county/le-sueur/)
+- [Rice County](https://mnhomesalepros.com/county/rice/)
+- [All counties](https://mnhomesalepros.com/counties/)
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## Related guides
 
-**Who does radon testing in Scott County, MN?**
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
 
-7 MDH-licensed radon businesses list an address in Scott County. Most radon pros list a statewide service area, so pros based elsewhere may also cover the county.
-
-**Is a radon test required to sell a home in Minnesota?**
-
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
-
-**How do I get quotes from licensed pros in Scott County?**
-
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
-
-## Which counties border Scott County, MN?
-
-[Carver County](https://mnhomesalepros.com/county/carver/) · [Dakota County](https://mnhomesalepros.com/county/dakota/) · [Hennepin County](https://mnhomesalepros.com/county/hennepin/) · [Le Sueur County](https://mnhomesalepros.com/county/le-sueur/) · [Rice County](https://mnhomesalepros.com/county/rice/)
-
-## Guides
-
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+Sources are linked where they are used. General information, not legal advice.

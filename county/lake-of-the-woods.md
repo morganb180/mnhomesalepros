@@ -1,81 +1,82 @@
 ---
 title: "Septic & Radon Pros in Lake of the Woods County, MN"
-description: "Lake of the Woods County, MN: 2 MPCA-licensed septic (SSTS) inspectors and 0 MDH-licensed radon businesses with a local address, from official records."
+description: "Lake of the Woods County, MN: 2 MPCA-licensed septic inspectors and 0 MDH-licensed radon businesses, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/lake-of-the-woods/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › Lake of the Woods County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / Lake of the Woods County
 
 # Septic inspectors and radon pros in Lake of the Woods County, MN
 
-**Quick answer:** For sellers, buyers and agents in Lake of the Woods County, MN: MN Home Sale Pros lists 2 MPCA-licensed SSTS (septic) inspector businesses and 0 MDH-licensed radon businesses with an address in Lake of the Woods County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 2 MPCA-licensed septic inspectors with an address in Lake of the Woods County, Minnesota, and no radon businesses based in the county. Before hiring, ask whether the firm covers your property.
 
-2 MPCA-licensed SSTS inspector businesses and 0 MDH-licensed radon businesses list an address in Lake of the Woods County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in Lake of the Woods County, MN? (2)
+### Septic systems
 
-2 MPCA-licensed SSTS inspector businesses list an address in Lake of the Woods County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed Inspector
+### Radon
 
-### Peppermint Creek Services LLC
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-848 29th Ave SW, Baudette, MN 56623  
+## Septic inspectors in Lake of the Woods County (2)
+
+Inspector  
+
+### [Peppermint Creek Services LLC](https://mnhomesalepros.com/firms/peppermint-creek-services-llc-sl4534/)
+
+848 29th Ave SW, Baudette, MN 56623
 
 Certified staff: Keith N Block, Kyle J Block  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
 License L4534, expires 2027-08-03 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4534)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4534)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4534)
 
-### Lake Area Construction, Inc.
+[Details](https://mnhomesalepros.com/firms/peppermint-creek-services-llc-sl4534/)
 
-1420 62nd Ave NW, Williams, MN 56686  
+Inspector  
+
+### [Lake Area Construction, Inc.](https://mnhomesalepros.com/firms/lake-area-construction-inc-sl1428/)
+
+[**5.0** (1) Google](https://mnhomesalepros.com/firms/lake-area-construction-inc-sl1428/#google-rating)
+
+1420 62nd Ave NW, Williams, MN 56686
 
 Certified staff: Keith N Block, Kyle J Block  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
 License L1428, expires 2027-06-26 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1428)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1428)
 
-## Who does radon testing in Lake of the Woods County, MN?
+[Details](https://mnhomesalepros.com/firms/lake-area-construction-inc-sl1428/)
 
-No MDH-licensed radon businesses list a Lake of the Woods County address. See [statewide radon pros](https://mnhomesalepros.com/radon/).
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+## Radon testing in Lake of the Woods County
 
-## Want licensed pros in Lake of the Woods County to contact you?
+Radon businesses based elsewhere may still serve you; many list a statewide service area. See the [statewide list of radon pros](https://mnhomesalepros.com/radon/) for service details.
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=lake-of-the-woods)
+**Need licensed pros in Lake of the Woods County?**
 
-## Frequently asked questions
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
 
-**How many licensed septic (SSTS) inspectors are in Lake of the Woods County, MN?**
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=lake-of-the-woods)
 
-2 MPCA-licensed SSTS inspector businesses list an address in Lake of the Woods County (data last verified 2026-10-12). Many work across counties, so ask whether they cover your property.
+## Neighboring counties
 
-**Do I need a septic inspection to sell a house in Lake of the Woods County, MN?**
+- [Beltrami County](https://mnhomesalepros.com/county/beltrami/)
+- [Koochiching County](https://mnhomesalepros.com/county/koochiching/)
+- [Roseau County](https://mnhomesalepros.com/county/roseau/)
+- [All counties](https://mnhomesalepros.com/counties/)
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## Related guides
 
-**Who does radon testing in Lake of the Woods County, MN?**
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
 
-No MDH-licensed radon businesses list an address in Lake of the Woods County. Most radon pros list a statewide service area: see [statewide radon pros](https://mnhomesalepros.com/radon/).
-
-**Is a radon test required to sell a home in Minnesota?**
-
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
-
-**How do I get quotes from licensed pros in Lake of the Woods County?**
-
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
-
-## Which counties border Lake of the Woods County, MN?
-
-[Beltrami County](https://mnhomesalepros.com/county/beltrami/) · [Koochiching County](https://mnhomesalepros.com/county/koochiching/) · [Roseau County](https://mnhomesalepros.com/county/roseau/)
-
-## Guides
-
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+Sources are linked where they are used. General information, not legal advice.

@@ -1,81 +1,87 @@
 ---
 title: "Septic Inspectors & Radon Pros in Pipestone County, MN"
-description: "Pipestone County, MN: 2 MPCA-licensed septic (SSTS) inspectors and 0 MDH-licensed radon businesses with a local address, from official records."
+description: "Pipestone County, MN: 2 MPCA-licensed septic inspectors and 0 MDH-licensed radon businesses, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/pipestone/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › Pipestone County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / Pipestone County
 
 # Septic inspectors and radon pros in Pipestone County, MN
 
-**Quick answer:** For sellers, buyers and agents in Pipestone County, MN: MN Home Sale Pros lists 2 MPCA-licensed SSTS (septic) inspector businesses and 0 MDH-licensed radon businesses with an address in Pipestone County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 2 MPCA-licensed septic inspectors with an address in Pipestone County, Minnesota, and no radon businesses based in the county. Before hiring, ask whether the firm covers your property.
 
-2 MPCA-licensed SSTS inspector businesses and 0 MDH-licensed radon businesses list an address in Pipestone County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in Pipestone County, MN? (2)
+### Septic systems
 
-2 MPCA-licensed SSTS inspector businesses list an address in Pipestone County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed Inspector
+### Radon
 
-### Hulstein Excavating LLC
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-147 175th Ave, Edgerton, MN 56128  
+## Septic inspectors in Pipestone County (2)
+
+Inspector  
+
+### [Hulstein Excavating LLC](https://mnhomesalepros.com/firms/hulstein-excavating-llc-sl:3909/)
+
+[**2.8** (11) Google](https://mnhomesalepros.com/firms/hulstein-excavating-llc-sl:3909/#google-rating)
+
+147 175th Ave, Edgerton, MN 56128
 
 Certified staff: Dave R Hulstein, Jordan L Hunter, Travis R Hulstein  
 Also licensed: Designer, Installer, Pipelayer  
 License L:3909, expires 2027-06-20 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL:3909)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL:3909)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL:3909)
 
-### Double D Gravel Inc.
+[Details](https://mnhomesalepros.com/firms/hulstein-excavating-llc-sl:3909/)
 
-611 4th St NE, Pipestone, MN 56164  
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [Double D Gravel Inc.](https://mnhomesalepros.com/firms/double-d-gravel-inc-sl4237/)
+
+[**4.9** (14) Google](https://mnhomesalepros.com/firms/double-d-gravel-inc-sl4237/#google-rating)
+
+611 4th St NE, Pipestone, MN 56164
 
 Certified staff: Jamie D Dubbelde, Justin T Miller, Nathan D Dubbelde, Zachary R Wiese  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
 License L4237, expires 2027-08-20 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4237)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4237)
 
-## Who does radon testing in Pipestone County, MN?
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4237)
 
-No MDH-licensed radon businesses list a Pipestone County address. See [statewide radon pros](https://mnhomesalepros.com/radon/).
+[Details](https://mnhomesalepros.com/firms/double-d-gravel-inc-sl4237/)
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-## Want licensed pros in Pipestone County to contact you?
+## Radon testing in Pipestone County
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=pipestone)
+Radon businesses based elsewhere may still serve you; many list a statewide service area. See the [statewide list of radon pros](https://mnhomesalepros.com/radon/) for service details.
 
-## Frequently asked questions
+**Need licensed pros in Pipestone County?**
 
-**How many licensed septic (SSTS) inspectors are in Pipestone County, MN?**
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
 
-2 MPCA-licensed SSTS inspector businesses list an address in Pipestone County (data last verified 2026-10-12). Many work across counties, so ask whether they cover your property.
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=pipestone)
 
-**Do I need a septic inspection to sell a house in Pipestone County, MN?**
+## Neighboring counties
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+- [Lincoln County](https://mnhomesalepros.com/county/lincoln/)
+- [Lyon County](https://mnhomesalepros.com/county/lyon/)
+- [Murray County](https://mnhomesalepros.com/county/murray/)
+- [Rock County](https://mnhomesalepros.com/county/rock/)
+- [All counties](https://mnhomesalepros.com/counties/)
 
-**Who does radon testing in Pipestone County, MN?**
+## Related guides
 
-No MDH-licensed radon businesses list an address in Pipestone County. Most radon pros list a statewide service area: see [statewide radon pros](https://mnhomesalepros.com/radon/).
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
 
-**Is a radon test required to sell a home in Minnesota?**
-
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
-
-**How do I get quotes from licensed pros in Pipestone County?**
-
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
-
-## Which counties border Pipestone County, MN?
-
-[Lincoln County](https://mnhomesalepros.com/county/lincoln/) · [Lyon County](https://mnhomesalepros.com/county/lyon/) · [Murray County](https://mnhomesalepros.com/county/murray/) · [Rock County](https://mnhomesalepros.com/county/rock/)
-
-## Guides
-
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+Sources are linked where they are used. General information, not legal advice.

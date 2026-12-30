@@ -1,105 +1,120 @@
 ---
 title: "Septic Inspectors & Radon Pros in Kanabec County, MN"
-description: "Kanabec County, MN: 3 MPCA-licensed septic (SSTS) inspectors and 1 MDH-licensed radon business with a local address, from official records."
+description: "Kanabec County, MN: 3 MPCA-licensed septic inspectors and 1 MDH-licensed radon business, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/kanabec/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › Kanabec County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / Kanabec County
 
 # Septic inspectors and radon pros in Kanabec County, MN
 
-**Quick answer:** For sellers, buyers and agents in Kanabec County, MN: MN Home Sale Pros lists 3 MPCA-licensed SSTS (septic) inspector businesses and 1 MDH-licensed radon business with an address in Kanabec County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 3 MPCA-licensed septic inspectors and 1 MDH-licensed radon business with an address in Kanabec County, Minnesota. Before hiring, ask whether the firm covers your property.
 
-3 MPCA-licensed SSTS inspector businesses and 1 MDH-licensed radon business list an address in Kanabec County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in Kanabec County, MN? (3)
+### Septic systems
 
-3 MPCA-licensed SSTS inspector businesses list an address in Kanabec County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed Inspector
+### Radon
 
-### E-Z Excavating LLC
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-1520 Maple Ave E, Mora, MN 55051  
+## Septic inspectors in Kanabec County (3)
+
+Inspector  
+
+### [E-Z Excavating LLC](https://mnhomesalepros.com/firms/e-z-excavating-llc-sl1472/)
+
+[**3.4** (5) Google](https://mnhomesalepros.com/firms/e-z-excavating-llc-sl1472/#google-rating)
+
+1520 Maple Ave E, Mora, MN 55051
 
 Certified staff: Kevin Herwig, Todd A Ball  
 Also licensed: Designer, Installer, Pipelayer  
 License L1472, expires 2027-10-13 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1472)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1472)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL1472)
 
-### Soderstrom Septic LLC
+[Details](https://mnhomesalepros.com/firms/e-z-excavating-llc-sl1472/)
 
-1400 Maple Ave E, Mora, MN 55051  
+Inspector  
+
+### [Soderstrom Septic LLC](https://mnhomesalepros.com/firms/soderstrom-septic-llc-sl4146/)
+
+[**4.8** (18) Google](https://mnhomesalepros.com/firms/soderstrom-septic-llc-sl4146/#google-rating)
+
+1400 Maple Ave E, Mora, MN 55051
 
 Certified staff: Angela L Tvedt, Richard J Tvedt  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
 License L4146, expires 2027-04-14 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4146)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4146)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4146)
 
-### Elwood Design and Sewer Installation LLC
+[Details](https://mnhomesalepros.com/firms/soderstrom-septic-llc-sl4146/)
 
-1339 170th Ave, Ogilvie, MN 56358  
+Inspector  
+
+### [Elwood Design and Sewer Installation LLC](https://mnhomesalepros.com/firms/elwood-design-and-sewer-installation-llc-sl1090/)
+
+[**4.0** (4) Google](https://mnhomesalepros.com/firms/elwood-design-and-sewer-installation-llc-sl1090/#google-rating)
+
+1339 170th Ave, Ogilvie, MN 56358
 
 Certified staff: Vernon R Elwood  
 Also licensed: Designer, Installer, Pipelayer  
 License L1090, expires 2027-04-23 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1090)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL1090)
 
-## Who does radon testing and mitigation in Kanabec County, MN? (1)
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL1090)
 
-1 MDH-licensed radon business lists an address in Kanabec County. Most radon pros list a statewide service area.
+[Details](https://mnhomesalepros.com/firms/elwood-design-and-sewer-installation-llc-sl1090/)
 
-✔ MDH radon license Measurement
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-### NH Home Inspections LLC
+## Radon pros in Kanabec County (1)
 
-415 Fair Ave W, Mora, MN 55051  
+Measurement  
 
-1 MDH-licensed professional
+### [NH Home Inspections LLC](https://mnhomesalepros.com/firms/nh-home-inspections-llc-m166/)
 
-* Nicholas Henke (RMEA-00672)
+415 Fair Ave W, Mora, MN 55051
+
+**1 MDH-licensed professional**
+
+- Nicholas Henke (RMEA-00672)
 
 Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M166)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M166)
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+[Details](https://mnhomesalepros.com/firms/nh-home-inspections-llc-m166/)
 
-## Want licensed pros in Kanabec County to contact you?
+From the [MDH radon service provider list](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved October 12, 2026. Most radon pros serve the whole state.
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=kanabec)
+**Need licensed pros in Kanabec County?**
 
-## Frequently asked questions
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
 
-**How many licensed septic (SSTS) inspectors are in Kanabec County, MN?**
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=kanabec)
 
-3 MPCA-licensed SSTS inspector businesses list an address in Kanabec County (data last verified 2026-10-12). Many work across counties, so ask whether they cover your property.
+## Neighboring counties
 
-**Do I need a septic inspection to sell a house in Kanabec County, MN?**
+- [Aitkin County](https://mnhomesalepros.com/county/aitkin/)
+- [Chisago County](https://mnhomesalepros.com/county/chisago/)
+- [Isanti County](https://mnhomesalepros.com/county/isanti/)
+- [Mille Lacs County](https://mnhomesalepros.com/county/mille-lacs/)
+- [Pine County](https://mnhomesalepros.com/county/pine/)
+- [All counties](https://mnhomesalepros.com/counties/)
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## Related guides
 
-**Who does radon testing in Kanabec County, MN?**
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
 
-1 MDH-licensed radon business lists an address in Kanabec County. Most radon pros list a statewide service area, so pros based elsewhere may also cover the county.
-
-**Is a radon test required to sell a home in Minnesota?**
-
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
-
-**How do I get quotes from licensed pros in Kanabec County?**
-
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
-
-## Which counties border Kanabec County, MN?
-
-[Aitkin County](https://mnhomesalepros.com/county/aitkin/) · [Chisago County](https://mnhomesalepros.com/county/chisago/) · [Isanti County](https://mnhomesalepros.com/county/isanti/) · [Mille Lacs County](https://mnhomesalepros.com/county/mille-lacs/) · [Pine County](https://mnhomesalepros.com/county/pine/)
-
-## Guides
-
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+Sources are linked where they are used. General information, not legal advice.

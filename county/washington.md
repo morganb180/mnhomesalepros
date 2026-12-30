@@ -1,201 +1,242 @@
 ---
 title: "Septic Inspectors & Radon Pros in Washington County, MN"
-description: "Washington County, MN: 3 MPCA-licensed septic (SSTS) inspectors and 8 MDH-licensed radon businesses with a local address, from official records."
+description: "Washington County, MN: 3 MPCA-licensed septic inspectors and 8 MDH-licensed radon businesses, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/washington/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › Washington County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / Washington County
 
 # Septic inspectors and radon pros in Washington County, MN
 
-**Quick answer:** For sellers, buyers and agents in Washington County, MN: MN Home Sale Pros lists 3 MPCA-licensed SSTS (septic) inspector businesses and 8 MDH-licensed radon businesses with an address in Washington County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 3 MPCA-licensed septic inspectors and 8 MDH-licensed radon businesses with an address in Washington County, Minnesota. Before hiring, ask whether the firm covers your property.
 
-3 MPCA-licensed SSTS inspector businesses and 8 MDH-licensed radon businesses list an address in Washington County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in Washington County, MN? (3)
+### Septic systems
 
-3 MPCA-licensed SSTS inspector businesses list an address in Washington County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+### Radon
 
-### Midwest Sewer Services
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-6616 Indian Wells Trail, Grant, MN 55110  
+## Septic inspectors in Washington County (3)
+
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [Midwest Sewer Services](https://mnhomesalepros.com/firms/midwest-sewer-services-sl2896/)
+
+[**5.0** (5) Google](https://mnhomesalepros.com/firms/midwest-sewer-services-sl2896/#google-rating)
+
+6616 Indian Wells Trail, Grant, MN 55110
 
 Certified staff: Brian L Humpal, Christopher R Uebe, Vincent W Humpal  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
 License L2896, expires 2026-12-22 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2896)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2896)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2896)
 
-### SS Septic Solutions LLC
+[Details](https://mnhomesalepros.com/firms/midwest-sewer-services-sl2896/)
 
-14845 113th St S, Hastings, MN 55033  
+Inspector  
+
+### [SS Septic Solutions LLC](https://mnhomesalepros.com/firms/ss-septic-solutions-llc-sl4137/)
+
+14845 113th St S, Hastings, MN 55033
 
 Certified staff: Shelley L Schlomka  
 Also licensed: Designer, Installer, Pipelayer  
 License L4137, expires 2026-11-05 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4137)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4137)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4137)
 
-### David R. Brown
+[Details](https://mnhomesalepros.com/firms/ss-septic-solutions-llc-sl4137/)
 
-PO Box 251026, Woodbury, MN 55125  
+Inspector  
+
+### [David R. Brown](https://mnhomesalepros.com/firms/david-r-brown-sl3649/)
+
+PO Box 251026, Woodbury, MN 55125
 
 Certified staff: David R Brown  
 Also licensed: Designer  
 License L3649, expires 2026-10-21 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL3649)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL3649)
 
-## Who does radon testing and mitigation in Washington County, MN? (8)
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL3649)
 
-8 MDH-licensed radon businesses list an address in Washington County. Most radon pros list a statewide service area.
+[Details](https://mnhomesalepros.com/firms/david-r-brown-sl3649/)
 
-✔ MDH radon license MeasurementMitigation
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-### 1st Defense Radon
+## Radon pros in Washington County (8)
 
-9120 Hillside Tr S, Cottage Grove, MN 55016  
+Measurement, Mitigation  
 
-1 MDH-licensed professional
+### [1st Defense Radon](https://mnhomesalepros.com/firms/1st-defense-radon-m001/)
 
-* Steve Larsen (RMITS-00063)
+9120 Hillside Tr S, Cottage Grove, MN 55016
 
-Service area (per MDH): 50 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M001)
+**1 MDH-licensed professional**
 
-✔ MDH radon license Measurement
-
-### All-in-One Home Inspecting
-
-7985 113th St S, Cottage Grove, MN 55016  
-
-1 MDH-licensed professional
-
-* Jason Sachs (RMEA-00654)
+- Steve Larsen (RMITS-00063)
 
 Service area (per MDH): 50 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M018)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M001)
 
-✔ MDH radon license MeasurementMitigation
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M001)
 
-### Metro Mitigation
+[Details](https://mnhomesalepros.com/firms/1st-defense-radon-m001/)
 
-7985 113th St S, Cottage Grove, MN 55016  
+Measurement  
 
-1 MDH-licensed professional
+### [All-in-One Home Inspecting](https://mnhomesalepros.com/firms/all-in-one-home-inspecting-m018/)
 
-* Mike Trumble (RMIT-00099)
+7985 113th St S, Cottage Grove, MN 55016
+
+**1 MDH-licensed professional**
+
+- Jason Sachs (RMEA-00654)
 
 Service area (per MDH): 50 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M157)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M018)
 
-✔ MDH radon license Measurement
+[Details](https://mnhomesalepros.com/firms/all-in-one-home-inspecting-m018/)
 
-### Prairie Home Inspections
+Measurement, Mitigation  
 
-20756 Keewahtin Ave North, Forest Lake, MN 55025  
+### [Metro Mitigation](https://mnhomesalepros.com/firms/metro-mitigation-m157/)
 
-3 MDH-licensed professionals
+7985 113th St S, Cottage Grove, MN 55016
 
-* Alex Geving (RMEA-00621)
-* Daniel Geving (RMEA-00118)
-* Garry Geving (RMEA-00248)
+**1 MDH-licensed professional**
+
+- Mike Trumble (RMIT-00099)
+
+Service area (per MDH): 50 miles  
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M157)
+
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M157)
+
+[Details](https://mnhomesalepros.com/firms/metro-mitigation-m157/)
+
+Measurement  
+
+### [Prairie Home Inspections](https://mnhomesalepros.com/firms/prairie-home-inspections-m185/)
+
+[**5.0** (39) Google](https://mnhomesalepros.com/firms/prairie-home-inspections-m185/#google-rating)
+
+20756 Keewahtin Ave North, Forest Lake, MN 55025
+
+**3 MDH-licensed professionals**
+
+- Alex Geving (RMEA-00621)
+- Daniel Geving (RMEA-00118)
+- Garry Geving (RMEA-00248)
 
 Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M185)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M185)
 
-✔ MDH radon license MeasurementMitigation
+[Details](https://mnhomesalepros.com/firms/prairie-home-inspections-m185/)
 
-### North Star Radon Solutions LLC
+Measurement, Mitigation  
 
-8031 9th St Way N, Oakdale, MN 55128  
+### [North Star Radon Solutions LLC](https://mnhomesalepros.com/firms/north-star-radon-solutions-llc-m168/)
 
-2 MDH-licensed professionals
+8031 9th St Way N, Oakdale, MN 55128
 
-* Ben Theis (RMIT-00053)
-* Tom Theis (RMIT-00035)
+**2 MDH-licensed professionals**
+
+- Ben Theis (RMIT-00053)
+- Tom Theis (RMIT-00035)
 
 Service area (per MDH): 50 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M168)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M168)
 
-✔ MDH radon license Measurement
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M168)
 
-### Acer Home Inspections
+[Details](https://mnhomesalepros.com/firms/north-star-radon-solutions-llc-m168/)
 
-14042 Olinda Blvd North, Stillwater, MN 55082  
+Measurement  
 
-2 MDH-licensed professionals
+### [Acer Home Inspections](https://mnhomesalepros.com/firms/acer-home-inspections-m007/)
 
-* Aaron Bye (RMEA-00134)
-* Adam Goldberg (RMEA-00540)
+14042 Olinda Blvd North, Stillwater, MN 55082
+
+**2 MDH-licensed professionals**
+
+- Aaron Bye (RMEA-00134)
+- Adam Goldberg (RMEA-00540)
 
 Service area (per MDH): 25 miles, 50 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M007)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M007)
 
-✔ MDH radon license Measurement
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M007)
 
-### Midland Inspections LLC
+[Details](https://mnhomesalepros.com/firms/acer-home-inspections-m007/)
 
-2477 Lone Eagle Tr, Woodbury, MN 55129  
+Measurement  
 
-2 MDH-licensed professionals
+### [Midland Inspections LLC](https://mnhomesalepros.com/firms/midland-inspections-llc-m159/)
 
-* James Clemensen (RMEA-00067)
-* Lee Peterson (RMEA-00078)
+2477 Lone Eagle Tr, Woodbury, MN 55129
+
+**2 MDH-licensed professionals**
+
+- James Clemensen (RMEA-00067)
+- Lee Peterson (RMEA-00078)
 
 Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M159)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M159)
 
-✔ MDH radon license Measurement
+[Details](https://mnhomesalepros.com/firms/midland-inspections-llc-m159/)
 
-### Suburban Home Inspections Inc
+Measurement  
 
-1209 Clearwater Dr, Woodbury, MN 55129  
+### [Suburban Home Inspections Inc](https://mnhomesalepros.com/firms/suburban-home-inspections-inc-m239/)
 
-1 MDH-licensed professional
+[**5.0** (48) Google](https://mnhomesalepros.com/firms/suburban-home-inspections-inc-m239/#google-rating)
 
-* Tim Walz (RMEA-00129)
+1209 Clearwater Dr, Woodbury, MN 55129
+
+**1 MDH-licensed professional**
+
+- Tim Walz (RMEA-00129)
 
 Service area (per MDH): 100 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M239)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M239)
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+[Details](https://mnhomesalepros.com/firms/suburban-home-inspections-inc-m239/)
 
-## Want licensed pros in Washington County to contact you?
+From the [MDH radon service provider list](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved October 12, 2026. Most radon pros serve the whole state.
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=washington)
+**Need licensed pros in Washington County?**
 
-## Frequently asked questions
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
 
-**How many licensed septic (SSTS) inspectors are in Washington County, MN?**
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=washington)
 
-3 MPCA-licensed SSTS inspector businesses list an address in Washington County (data last verified 2026-10-12). Many work across counties, so ask whether they cover your property.
+## Nearby counties
 
-**Do I need a septic inspection to sell a house in Washington County, MN?**
+- [Anoka County](https://mnhomesalepros.com/county/anoka/)
+- [Blue Earth County](https://mnhomesalepros.com/county/blue-earth/)
+- [Brown County](https://mnhomesalepros.com/county/brown/)
+- [Chisago County](https://mnhomesalepros.com/county/chisago/)
+- [Cottonwood County](https://mnhomesalepros.com/county/cottonwood/)
+- [Dakota County](https://mnhomesalepros.com/county/dakota/)
+- [Jackson County](https://mnhomesalepros.com/county/jackson/)
+- [Martin County](https://mnhomesalepros.com/county/martin/)
+- [Ramsey County](https://mnhomesalepros.com/county/ramsey/)
+- [All counties](https://mnhomesalepros.com/counties/)
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## Related guides
 
-**Who does radon testing in Washington County, MN?**
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
 
-8 MDH-licensed radon businesses list an address in Washington County. Most radon pros list a statewide service area, so pros based elsewhere may also cover the county.
-
-**Is a radon test required to sell a home in Minnesota?**
-
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
-
-**How do I get quotes from licensed pros in Washington County?**
-
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
-
-## Which counties border Washington County, MN?
-
-[Anoka County](https://mnhomesalepros.com/county/anoka/) · [Blue Earth County](https://mnhomesalepros.com/county/blue-earth/) · [Brown County](https://mnhomesalepros.com/county/brown/) · [Chisago County](https://mnhomesalepros.com/county/chisago/) · [Cottonwood County](https://mnhomesalepros.com/county/cottonwood/) · [Dakota County](https://mnhomesalepros.com/county/dakota/) · [Jackson County](https://mnhomesalepros.com/county/jackson/) · [Martin County](https://mnhomesalepros.com/county/martin/) · [Ramsey County](https://mnhomesalepros.com/county/ramsey/)
-
-## Guides
-
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+Sources are linked where they are used. General information, not legal advice.

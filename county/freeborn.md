@@ -1,105 +1,115 @@
 ---
 title: "Septic Inspectors & Radon Pros in Freeborn County, MN"
-description: "Freeborn County, MN: 3 MPCA-licensed septic (SSTS) inspectors and 1 MDH-licensed radon business with a local address, from official records."
+description: "Freeborn County, MN: 3 MPCA-licensed septic inspectors and 1 MDH-licensed radon business, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/freeborn/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › Freeborn County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / Freeborn County
 
 # Septic inspectors and radon pros in Freeborn County, MN
 
-**Quick answer:** For sellers, buyers and agents in Freeborn County, MN: MN Home Sale Pros lists 3 MPCA-licensed SSTS (septic) inspector businesses and 1 MDH-licensed radon business with an address in Freeborn County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 3 MPCA-licensed septic inspectors and 1 MDH-licensed radon business with an address in Freeborn County, Minnesota. Before hiring, ask whether the firm covers your property.
 
-3 MPCA-licensed SSTS inspector businesses and 1 MDH-licensed radon business list an address in Freeborn County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in Freeborn County, MN? (3)
+### Septic systems
 
-3 MPCA-licensed SSTS inspector businesses list an address in Freeborn County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed Inspector
+### Radon
 
-### P & L Excavating LLC
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-78782 255th St, Albert Lea, MN 56007  
+## Septic inspectors in Freeborn County (3)
+
+Inspector  
+
+### [P & L Excavating LLC](https://mnhomesalepros.com/firms/p-l-excavating-llc-sl4152/)
+
+78782 255th St, Albert Lea, MN 56007
 
 Certified staff: Kyle J Ladlie, Zachary P Hansen  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
 License L4152, expires 2027-03-18 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4152)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4152)
 
-✔ MPCA SSTS licensed InspectorIntermediate Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4152)
 
-### Precision Septic Services LLC
+[Details](https://mnhomesalepros.com/firms/p-l-excavating-llc-sl4152/)
 
-65497 170th St, Alden, MN 56009  
+Inspector, Intermediate Inspector  
+
+### [Precision Septic Services LLC](https://mnhomesalepros.com/firms/precision-septic-services-llc-sl2125/)
+
+65497 170th St, Alden, MN 56009
 
 Certified staff: Doug S Kuethe  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
 License L2125, expires 2027-08-12 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2125)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL2125)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL2125)
 
-### Loverink Drainage Inc
+[Details](https://mnhomesalepros.com/firms/precision-septic-services-llc-sl2125/)
 
-200 Zyder Zee Ave, Hollandale, MN 56045  
+Inspector  
+
+### [Loverink Drainage Inc](https://mnhomesalepros.com/firms/loverink-drainage-inc-sl692/)
+
+200 Zyder Zee Ave, Hollandale, MN 56045
 
 Certified staff: Lee B Loverink  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
 License L692, expires 2027-03-27 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL692)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL692)
 
-## Who does radon testing and mitigation in Freeborn County, MN? (1)
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL692)
 
-1 MDH-licensed radon business lists an address in Freeborn County. Most radon pros list a statewide service area.
+[Details](https://mnhomesalepros.com/firms/loverink-drainage-inc-sl692/)
 
-✔ MDH radon license MeasurementMitigation
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-### Ameradon Services LLC
+## Radon pros in Freeborn County (1)
 
-208 Powers Ave N, Alden, MN 56009  
+Measurement, Mitigation  
 
-1 MDH-licensed professional
+### [Ameradon Services LLC](https://mnhomesalepros.com/firms/ameradon-services-llc-m021/)
 
-* Dalton Westerlund (RMIT-00038)
+208 Powers Ave N, Alden, MN 56009
+
+**1 MDH-licensed professional**
+
+- Dalton Westerlund (RMIT-00038)
 
 Service area (per MDH): 100 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M021)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M021)
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M021)
 
-## Want licensed pros in Freeborn County to contact you?
+[Details](https://mnhomesalepros.com/firms/ameradon-services-llc-m021/)
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=freeborn)
+From the [MDH radon service provider list](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved October 12, 2026. Most radon pros serve the whole state.
 
-## Frequently asked questions
+**Need licensed pros in Freeborn County?**
 
-**How many licensed septic (SSTS) inspectors are in Freeborn County, MN?**
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
 
-3 MPCA-licensed SSTS inspector businesses list an address in Freeborn County (data last verified 2026-10-12). Many work across counties, so ask whether they cover your property.
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=freeborn)
 
-**Do I need a septic inspection to sell a house in Freeborn County, MN?**
+## Neighboring counties
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+- [Faribault County](https://mnhomesalepros.com/county/faribault/)
+- [Mower County](https://mnhomesalepros.com/county/mower/)
+- [Steele County](https://mnhomesalepros.com/county/steele/)
+- [Waseca County](https://mnhomesalepros.com/county/waseca/)
+- [All counties](https://mnhomesalepros.com/counties/)
 
-**Who does radon testing in Freeborn County, MN?**
+## Related guides
 
-1 MDH-licensed radon business lists an address in Freeborn County. Most radon pros list a statewide service area, so pros based elsewhere may also cover the county.
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
 
-**Is a radon test required to sell a home in Minnesota?**
-
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
-
-**How do I get quotes from licensed pros in Freeborn County?**
-
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
-
-## Which counties border Freeborn County, MN?
-
-[Faribault County](https://mnhomesalepros.com/county/faribault/) · [Mower County](https://mnhomesalepros.com/county/mower/) · [Steele County](https://mnhomesalepros.com/county/steele/) · [Waseca County](https://mnhomesalepros.com/county/waseca/)
-
-## Guides
-
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+Sources are linked where they are used. General information, not legal advice.

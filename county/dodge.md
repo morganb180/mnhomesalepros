@@ -1,127 +1,144 @@
 ---
 title: "Septic Inspectors & Radon Pros in Dodge County, MN"
-description: "Dodge County, MN: 5 MPCA-licensed septic (SSTS) inspectors and 1 MDH-licensed radon business with a local address, from official records."
+description: "Dodge County, MN: 5 MPCA-licensed septic inspectors and 1 MDH-licensed radon business, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/dodge/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › Dodge County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / Dodge County
 
 # Septic inspectors and radon pros in Dodge County, MN
 
-**Quick answer:** For sellers, buyers and agents in Dodge County, MN: MN Home Sale Pros lists 5 MPCA-licensed SSTS (septic) inspector businesses and 1 MDH-licensed radon business with an address in Dodge County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 5 MPCA-licensed septic inspectors and 1 MDH-licensed radon business with an address in Dodge County, Minnesota. Before hiring, ask whether the firm covers your property.
 
-5 MPCA-licensed SSTS inspector businesses and 1 MDH-licensed radon business list an address in Dodge County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in Dodge County, MN? (5)
+### Septic systems
 
-5 MPCA-licensed SSTS inspector businesses list an address in Dodge County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+### Radon
 
-### Munnikhuysen Septic & Excavating LLC
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-15494 655th St, Dodge Center, MN 55927  
+## Septic inspectors in Dodge County (5)
+
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [Munnikhuysen Septic & Excavating LLC](https://mnhomesalepros.com/firms/munnikhuysen-septic-excavating-llc-sl4394/)
+
+15494 655th St, Dodge Center, MN 55927
 
 Certified staff: Jared F Munnikhuysen  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
 License L4394, expires 2027-06-28 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4394)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4394)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4394)
 
-### Wirth Septic Systems LLC
+[Details](https://mnhomesalepros.com/firms/munnikhuysen-septic-excavating-llc-sl4394/)
 
-16253 595th St, Dodge Center, MN 55927  
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [Wirth Septic Systems LLC](https://mnhomesalepros.com/firms/wirth-septic-systems-llc-sl871/)
+
+16253 595th St, Dodge Center, MN 55927
 
 Certified staff: Jeffrey A Wirth  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
 License L871, expires 2027-04-05 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL871)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL871)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL871)
 
-### Harbaugh Septic LLC
+[Details](https://mnhomesalepros.com/firms/wirth-septic-systems-llc-sl871/)
 
-59775 272nd Ave, Mantorville, MN 55955  
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [Harbaugh Septic LLC](https://mnhomesalepros.com/firms/harbaugh-septic-llc-sl4218/)
+
+59775 272nd Ave, Mantorville, MN 55955
 
 Certified staff: Elizabeth A Harbaugh  
 Also licensed: Service provider  
 License L4218, expires 2027-04-11 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4218)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4218)
 
-✔ MPCA SSTS licensed Inspector
+[Details](https://mnhomesalepros.com/firms/harbaugh-septic-llc-sl4218/)
 
-### 5 Star Excavating LLC
+Inspector  
 
-16967 540th St, West Concord, MN 55985  
+### [5 Star Excavating LLC](https://mnhomesalepros.com/firms/5-star-excavating-llc-sl4250/)
+
+16967 540th St, West Concord, MN 55985
 
 Certified staff: Cameron M Ellingson  
 Also licensed: Designer, Installer, Pipelayer  
 License L4250, expires 2028-07-26 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4250)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4250)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4250)
 
-### Ellingson Drainage Inc
+[Details](https://mnhomesalepros.com/firms/5-star-excavating-llc-sl4250/)
 
-PO Box 68, West Concord, MN 55985  
+Inspector  
+
+### [Ellingson Drainage Inc](https://mnhomesalepros.com/firms/ellingson-drainage-inc-sl77/)
+
+[**4.6** (14) Google](https://mnhomesalepros.com/firms/ellingson-drainage-inc-sl77/#google-rating)
+
+PO Box 68, West Concord, MN 55985
 
 Certified staff: Clint J Finne, Kevin R Gerlach, Scott C Otting  
 Also licensed: Designer, Installer, Service provider, Pipelayer  
 License L77, expires 2027-07-14 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL77)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL77)
 
-## Who does radon testing and mitigation in Dodge County, MN? (1)
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL77)
 
-1 MDH-licensed radon business lists an address in Dodge County. Most radon pros list a statewide service area.
+[Details](https://mnhomesalepros.com/firms/ellingson-drainage-inc-sl77/)
 
-✔ MDH radon license Measurement
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-### Iverson Home Inspection
+## Radon pros in Dodge County (1)
 
-27055 655th St, Kasson, MN 55944  
+Measurement  
 
-1 MDH-licensed professional
+### [Iverson Home Inspection](https://mnhomesalepros.com/firms/iverson-home-inspection-m134/)
 
-* Larry Iverson (RMEA-00138)
+27055 655th St, Kasson, MN 55944
+
+**1 MDH-licensed professional**
+
+- Larry Iverson (RMEA-00138)
 
 Service area (per MDH): 50 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M134)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M134)
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+[Details](https://mnhomesalepros.com/firms/iverson-home-inspection-m134/)
 
-## Want licensed pros in Dodge County to contact you?
+From the [MDH radon service provider list](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved October 12, 2026. Most radon pros serve the whole state.
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=dodge)
+**Need licensed pros in Dodge County?**
 
-## Frequently asked questions
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
 
-**How many licensed septic (SSTS) inspectors are in Dodge County, MN?**
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=dodge)
 
-5 MPCA-licensed SSTS inspector businesses list an address in Dodge County (data last verified 2026-10-12). Many work across counties, so ask whether they cover your property.
+## Neighboring counties
 
-**Do I need a septic inspection to sell a house in Dodge County, MN?**
+- [Goodhue County](https://mnhomesalepros.com/county/goodhue/)
+- [Mower County](https://mnhomesalepros.com/county/mower/)
+- [Olmsted County](https://mnhomesalepros.com/county/olmsted/)
+- [Rice County](https://mnhomesalepros.com/county/rice/)
+- [Steele County](https://mnhomesalepros.com/county/steele/)
+- [All counties](https://mnhomesalepros.com/counties/)
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## Related guides
 
-**Who does radon testing in Dodge County, MN?**
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
 
-1 MDH-licensed radon business lists an address in Dodge County. Most radon pros list a statewide service area, so pros based elsewhere may also cover the county.
-
-**Is a radon test required to sell a home in Minnesota?**
-
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
-
-**How do I get quotes from licensed pros in Dodge County?**
-
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
-
-## Which counties border Dodge County, MN?
-
-[Goodhue County](https://mnhomesalepros.com/county/goodhue/) · [Mower County](https://mnhomesalepros.com/county/mower/) · [Olmsted County](https://mnhomesalepros.com/county/olmsted/) · [Rice County](https://mnhomesalepros.com/county/rice/) · [Steele County](https://mnhomesalepros.com/county/steele/)
-
-## Guides
-
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+Sources are linked where they are used. General information, not legal advice.

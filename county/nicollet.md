@@ -1,105 +1,112 @@
 ---
 title: "Septic Inspectors & Radon Pros in Nicollet County, MN"
-description: "Nicollet County, MN: 3 MPCA-licensed septic (SSTS) inspectors and 1 MDH-licensed radon business with a local address, from official records."
+description: "Nicollet County, MN: 3 MPCA-licensed septic inspectors and 1 MDH-licensed radon business, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/nicollet/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › Nicollet County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / Nicollet County
 
 # Septic inspectors and radon pros in Nicollet County, MN
 
-**Quick answer:** For sellers, buyers and agents in Nicollet County, MN: MN Home Sale Pros lists 3 MPCA-licensed SSTS (septic) inspector businesses and 1 MDH-licensed radon business with an address in Nicollet County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 3 MPCA-licensed septic inspectors and 1 MDH-licensed radon business with an address in Nicollet County, Minnesota. Before hiring, ask whether the firm covers your property.
 
-3 MPCA-licensed SSTS inspector businesses and 1 MDH-licensed radon business list an address in Nicollet County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in Nicollet County, MN? (3)
+### Septic systems
 
-3 MPCA-licensed SSTS inspector businesses list an address in Nicollet County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+### Radon
 
-### County Line Excavating LLC
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-46445 350th St, Gaylord, MN 55334  
+## Septic inspectors in Nicollet County (3)
+
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [County Line Excavating LLC](https://mnhomesalepros.com/firms/county-line-excavating-llc-sl4221/)
+
+46445 350th St, Gaylord, MN 55334
 
 Certified staff: Peter D Otterness, Spencer J Schott  
 Also licensed: Designer, Installer, Maintainer, Service provider, Pipelayer  
 License L4221, expires 2027-04-12 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4221)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL4221)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL4221)
 
-### Lafayette Excavating Inc
+[Details](https://mnhomesalepros.com/firms/county-line-excavating-llc-sl4221/)
 
-PO Box 204, Lafayette, MN 56054  
+Inspector  
+
+### [Lafayette Excavating Inc](https://mnhomesalepros.com/firms/lafayette-excavating-inc-sl195/)
+
+[**1.0** (1) Google](https://mnhomesalepros.com/firms/lafayette-excavating-inc-sl195/#google-rating)
+
+PO Box 204, Lafayette, MN 56054
 
 Certified staff: Daniel B Reinhart, Harold A Reinhart, Kevin A Reinhart, Randy B Reinhart  
 Also licensed: Designer, Installer, Pipelayer  
 License L195, expires 2028-04-09 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL195)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL195)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL195)
 
-### Joel Shult LLC
+[Details](https://mnhomesalepros.com/firms/lafayette-excavating-inc-sl195/)
 
-48452 455th Ave, Nicollet, MN 56074  
+Inspector  
+
+### [Joel Shult LLC](https://mnhomesalepros.com/firms/joel-shult-llc-sl717/)
+
+48452 455th Ave, Nicollet, MN 56074
 
 Certified staff: Daniel D Shult, Joel A Shult  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
 License L717, expires 2027-03-04 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL717)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL717)
 
-## Who does radon testing and mitigation in Nicollet County, MN? (1)
+[Details](https://mnhomesalepros.com/firms/joel-shult-llc-sl717/)
 
-1 MDH-licensed radon business lists an address in Nicollet County. Most radon pros list a statewide service area.
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-✔ MDH radon license Measurement
+## Radon pros in Nicollet County (1)
 
-### Haas Home Inspections L.L.C
+Measurement  
 
-107 Lagoon Dr, Courtland, MN 56021  
+### [Haas Home Inspections L.L.C](https://mnhomesalepros.com/firms/haas-home-inspections-l-l-c-m088/)
 
-1 MDH-licensed professional
+107 Lagoon Dr, Courtland, MN 56021
 
-* Joshua Haas (RMEA-00354)
+**1 MDH-licensed professional**
+
+- Joshua Haas (RMEA-00354)
 
 Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M088)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M088)
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+[Details](https://mnhomesalepros.com/firms/haas-home-inspections-l-l-c-m088/)
 
-## Want licensed pros in Nicollet County to contact you?
+From the [MDH radon service provider list](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved October 12, 2026. Most radon pros serve the whole state.
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=nicollet)
+**Need licensed pros in Nicollet County?**
 
-## Frequently asked questions
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
 
-**How many licensed septic (SSTS) inspectors are in Nicollet County, MN?**
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=nicollet)
 
-3 MPCA-licensed SSTS inspector businesses list an address in Nicollet County (data last verified 2026-10-12). Many work across counties, so ask whether they cover your property.
+## Neighboring counties
 
-**Do I need a septic inspection to sell a house in Nicollet County, MN?**
+- [Blue Earth County](https://mnhomesalepros.com/county/blue-earth/)
+- [Brown County](https://mnhomesalepros.com/county/brown/)
+- [Le Sueur County](https://mnhomesalepros.com/county/le-sueur/)
+- [All counties](https://mnhomesalepros.com/counties/)
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## Related guides
 
-**Who does radon testing in Nicollet County, MN?**
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
 
-1 MDH-licensed radon business lists an address in Nicollet County. Most radon pros list a statewide service area, so pros based elsewhere may also cover the county.
-
-**Is a radon test required to sell a home in Minnesota?**
-
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
-
-**How do I get quotes from licensed pros in Nicollet County?**
-
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
-
-## Which counties border Nicollet County, MN?
-
-[Blue Earth County](https://mnhomesalepros.com/county/blue-earth/) · [Brown County](https://mnhomesalepros.com/county/brown/) · [Le Sueur County](https://mnhomesalepros.com/county/le-sueur/)
-
-## Guides
-
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+Sources are linked where they are used. General information, not legal advice.

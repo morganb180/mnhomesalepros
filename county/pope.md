@@ -1,70 +1,71 @@
 ---
 title: "Septic Inspectors & Radon Pros in Pope County, MN"
-description: "Pope County, MN: 1 MPCA-licensed septic (SSTS) inspector and 0 MDH-licensed radon businesses with a local address, from official records."
+description: "Pope County, MN: 1 MPCA-licensed septic inspector and 0 MDH-licensed radon businesses, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/pope/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › Pope County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / Pope County
 
 # Septic inspectors and radon pros in Pope County, MN
 
-**Quick answer:** For sellers, buyers and agents in Pope County, MN: MN Home Sale Pros lists 1 MPCA-licensed SSTS (septic) inspector business and 0 MDH-licensed radon businesses with an address in Pope County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 1 MPCA-licensed septic inspector with an address in Pope County, Minnesota, and no radon businesses based in the county. Before hiring, ask whether the firm covers your property.
 
-1 MPCA-licensed SSTS inspector business and 0 MDH-licensed radon businesses list an address in Pope County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in Pope County, MN? (1)
+### Septic systems
 
-1 MPCA-licensed SSTS inspector business lists an address in Pope County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed Inspector
+### Radon
 
-### Walker Plumbing Heating & Sewer Service Inc
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-PO Box 134, Villard, MN 56385  
+## Septic inspectors in Pope County (1)
+
+Inspector  
+
+### [Walker Plumbing Heating & Sewer Service Inc](https://mnhomesalepros.com/firms/walker-plumbing-heating-sewer-service-inc-sl973/)
+
+[**4.3** (6) Google](https://mnhomesalepros.com/firms/walker-plumbing-heating-sewer-service-inc-sl973/#google-rating)
+
+PO Box 134, Villard, MN 56385
 
 Certified staff: Joseph D Walker  
 Also licensed: Designer, Installer, Maintainer, Pipelayer  
 License L973, expires 2027-04-19 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL973)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL973)
 
-## Who does radon testing in Pope County, MN?
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL973)
 
-No MDH-licensed radon businesses list a Pope County address. See [statewide radon pros](https://mnhomesalepros.com/radon/).
+[Details](https://mnhomesalepros.com/firms/walker-plumbing-heating-sewer-service-inc-sl973/)
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-## Want licensed pros in Pope County to contact you?
+## Radon testing in Pope County
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=pope)
+Radon businesses based elsewhere may still serve you; many list a statewide service area. See the [statewide list of radon pros](https://mnhomesalepros.com/radon/) for service details.
 
-## Frequently asked questions
+**Need licensed pros in Pope County?**
 
-**How many licensed septic (SSTS) inspectors are in Pope County, MN?**
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
 
-1 MPCA-licensed SSTS inspector business lists an address in Pope County (data last verified 2026-10-12). Many work across counties, so ask whether they cover your property.
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=pope)
 
-**Do I need a septic inspection to sell a house in Pope County, MN?**
+## Neighboring counties
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+- [Douglas County](https://mnhomesalepros.com/county/douglas/)
+- [Grant County](https://mnhomesalepros.com/county/grant/)
+- [Kandiyohi County](https://mnhomesalepros.com/county/kandiyohi/)
+- [Stearns County](https://mnhomesalepros.com/county/stearns/)
+- [Stevens County](https://mnhomesalepros.com/county/stevens/)
+- [All counties](https://mnhomesalepros.com/counties/)
 
-**Who does radon testing in Pope County, MN?**
+## Related guides
 
-No MDH-licensed radon businesses list an address in Pope County. Most radon pros list a statewide service area: see [statewide radon pros](https://mnhomesalepros.com/radon/).
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
 
-**Is a radon test required to sell a home in Minnesota?**
-
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
-
-**How do I get quotes from licensed pros in Pope County?**
-
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
-
-## Which counties border Pope County, MN?
-
-[Douglas County](https://mnhomesalepros.com/county/douglas/) · [Grant County](https://mnhomesalepros.com/county/grant/) · [Kandiyohi County](https://mnhomesalepros.com/county/kandiyohi/) · [Stearns County](https://mnhomesalepros.com/county/stearns/) · [Stevens County](https://mnhomesalepros.com/county/stevens/)
-
-## Guides
-
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+Sources are linked where they are used. General information, not legal advice.

@@ -1,181 +1,217 @@
 ---
 title: "Septic Inspectors & Radon Pros in Wright County, MN"
-description: "Wright County, MN: 4 MPCA-licensed septic (SSTS) inspectors and 6 MDH-licensed radon businesses with a local address, from official records."
+description: "Wright County, MN: 4 MPCA-licensed septic inspectors and 6 MDH-licensed radon businesses, plus the septic and radon rules to check before selling."
 canonical: https://mnhomesalepros.com/county/wright/
 ---
 
-[Home](https://mnhomesalepros.com/) › [Counties](https://mnhomesalepros.com/counties/) › Wright County
+[Home](https://mnhomesalepros.com/) / [Counties](https://mnhomesalepros.com/counties/) / Wright County
 
 # Septic inspectors and radon pros in Wright County, MN
 
-**Quick answer:** For sellers, buyers and agents in Wright County, MN: MN Home Sale Pros lists 4 MPCA-licensed SSTS (septic) inspector businesses and 6 MDH-licensed radon businesses with an address in Wright County. Minnesota has no single statewide septic-at-sale rule, so ask the county or city SSTS office whether a transfer inspection applies. Many pros work across counties, and most radon pros list a statewide service area.
+We list 4 MPCA-licensed septic inspectors and 6 MDH-licensed radon businesses with an address in Wright County, Minnesota. Before hiring, ask whether the firm covers your property.
 
-4 MPCA-licensed SSTS inspector businesses and 6 MDH-licensed radon businesses list an address in Wright County. Many work across counties, and most radon pros list a statewide service area.
+Updated Dec 30, 2026
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+## What to check before selling
 
-## Who does septic (SSTS) inspections in Wright County, MN? (4)
+### Septic systems
 
-4 MPCA-licensed SSTS inspector businesses list an address in Wright County. Ask the county or city SSTS office whether a transfer inspection applies.
+Minnesota has no single statewide rule requiring a septic inspection when a home is sold. Many counties and cities require a subsurface sewage treatment system (SSTS) compliance inspection under local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether this applies to your property. A required inspection must be done by an MPCA-licensed SSTS inspector business.
 
-✔ MPCA SSTS licensed Inspector
+### Radon
 
-### Rusty's Perculation Testing
+You do not have to test for radon to sell. Under [Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the Minnesota Department of Health radon publication.
 
-11481 Riverview Rd NE, Hanover, MN 55341  
+## Septic inspectors in Wright County (4)
+
+Inspector  
+
+### [Rusty's Perculation Testing](https://mnhomesalepros.com/firms/rusty-s-perculation-testing-sl810/)
+
+[**5.0** (3) Google](https://mnhomesalepros.com/firms/rusty-s-perculation-testing-sl810/#google-rating)
+
+11481 Riverview Rd NE, Hanover, MN 55341
 
 Certified staff: Joseph J Olson  
 Also licensed: Designer  
 License L810, expires 2027-05-05 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL810)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL810)
 
-✔ MPCA SSTS licensed Inspector
+[Details](https://mnhomesalepros.com/firms/rusty-s-perculation-testing-sl810/)
 
-### Ferrell Excavating Inc
+Inspector  
 
-11151 Hollister Ave NW, Maple Lake, MN 55358  
+### [Ferrell Excavating Inc](https://mnhomesalepros.com/firms/ferrell-excavating-inc-sl489/)
+
+[**5.0** (1) Google](https://mnhomesalepros.com/firms/ferrell-excavating-inc-sl489/#google-rating)
+
+11151 Hollister Ave NW, Maple Lake, MN 55358
 
 Certified staff: Christopher H Ferrell  
 Also licensed: Designer, Installer, Pipelayer  
 License L489, expires 2027-04-10 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL489)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL489)
 
-✔ MPCA SSTS licensed InspectorIntermediate InspectorAdvanced Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL489)
 
-### Minnesota Geotechnical Services, LLC
+[Details](https://mnhomesalepros.com/firms/ferrell-excavating-inc-sl489/)
 
-PO Box 771, Maple Lake, MN 55358  
+Inspector, Intermediate Inspector, Advanced Inspector  
+
+### [Minnesota Geotechnical Services, LLC](https://mnhomesalepros.com/firms/minnesota-geotechnical-services-llc-sl3203/)
+
+PO Box 771, Maple Lake, MN 55358
 
 Certified staff: Mark J Hayes  
 Also licensed: Designer, Service provider  
 License L3203, expires 2027-08-03 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL3203)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL3203)
 
-✔ MPCA SSTS licensed Inspector
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL3203)
 
-### Schirmers Percolation Testing, Inc
+[Details](https://mnhomesalepros.com/firms/minnesota-geotechnical-services-llc-sl3203/)
 
-951 Katydid Ln NE, Saint Michael, MN 55376  
+Inspector  
+
+### [Schirmers Percolation Testing, Inc](https://mnhomesalepros.com/firms/schirmers-percolation-testing-inc-sl394/)
+
+[**3.9** (7) Google](https://mnhomesalepros.com/firms/schirmers-percolation-testing-inc-sl394/#google-rating)
+
+951 Katydid Ln NE, Saint Michael, MN 55376
 
 Certified staff: Steven B Schirmers  
 Also licensed: Designer  
 License L394, expires 2027-04-07 · bonded, insured  
-Source: [MPCA SSTS](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL394)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=SL394)
 
-## Who does radon testing and mitigation in Wright County, MN? (6)
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=SL394)
 
-6 MDH-licensed radon businesses list an address in Wright County. Most radon pros list a statewide service area.
+[Details](https://mnhomesalepros.com/firms/schirmers-percolation-testing-inc-sl394/)
 
-✔ MDH radon license MeasurementMitigation
+MPCA-licensed SSTS inspectors, from the [MPCA list](https://services.pca.state.mn.us/api/doc/v1/ssts/licensed-businesses) retrieved October 12, 2026.
 
-### Bedrock Radon Mitigation
+## Radon pros in Wright County (6)
 
-714 9th St NW, Buffalo, MN 55313  
+Measurement, Mitigation  
 
-1 MDH-licensed professional
+### [Bedrock Radon Mitigation](https://mnhomesalepros.com/firms/bedrock-radon-mitigation-m035/)
 
-* Timothy Bienias (RMIT-00118)
+714 9th St NW, Buffalo, MN 55313
+
+**1 MDH-licensed professional**
+
+- Timothy Bienias (RMIT-00118)
 
 Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M035)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M035)
 
-✔ MDH radon license MeasurementMitigation
+[Details](https://mnhomesalepros.com/firms/bedrock-radon-mitigation-m035/)
 
-### Clear Choice Home Inspection Services, LLC
+Measurement, Mitigation  
 
-5542 Cameron Ave NE, Buffalo, MN 55313  
+### [Clear Choice Home Inspection Services, LLC](https://mnhomesalepros.com/firms/clear-choice-home-inspection-services-llc-m055/)
 
-1 MDH-licensed professional
+[**5.0** (105) Google](https://mnhomesalepros.com/firms/clear-choice-home-inspection-services-llc-m055/#google-rating)
 
-* Mike Tyo (RMITS-00016)
+5542 Cameron Ave NE, Buffalo, MN 55313
+
+**1 MDH-licensed professional**
+
+- Mike Tyo (RMITS-00016)
 
 Service area (per MDH): 50 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M055)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M055)
 
-✔ MDH radon license Mitigation
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M055)
 
-### Scoles Equipment Co dba Scoles Construction
+[Details](https://mnhomesalepros.com/firms/clear-choice-home-inspection-services-llc-m055/)
 
-310 7th St NE Suite 5, Buffalo, MN 55313  
+Mitigation  
 
-1 MDH-licensed professional
+### [Scoles Equipment Co dba Scoles Construction](https://mnhomesalepros.com/firms/scoles-equipment-co-dba-scoles-construction-m230/)
 
-* Lloyd Scoles (RMIT-00091)
+310 7th St NE Suite 5, Buffalo, MN 55313
+
+**1 MDH-licensed professional**
+
+- Lloyd Scoles (RMIT-00091)
 
 Service area (per MDH): 25 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M230)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M230)
 
-✔ MDH radon license Mitigation
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M230)
 
-### Radon Mitigation LLC
+[Details](https://mnhomesalepros.com/firms/scoles-equipment-co-dba-scoles-construction-m230/)
 
-9888 Clementa Ave NW, Maple Lake, MN 55358  
+Mitigation  
 
-1 MDH-licensed professional
+### [Radon Mitigation LLC](https://mnhomesalepros.com/firms/radon-mitigation-llc-m208/)
 
-* Kenneth Plzak (RMITS-00019)
+9888 Clementa Ave NW, Maple Lake, MN 55358
+
+**1 MDH-licensed professional**
+
+- Kenneth Plzak (RMITS-00019)
 
 Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M208)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M208)
 
-✔ MDH radon license Mitigation
+[Details](https://mnhomesalepros.com/firms/radon-mitigation-llc-m208/)
 
-### Radon Stoppers
+Mitigation  
 
-8473 Troy Marquette Dr, Monticello, MN 55362  
+### [Radon Stoppers](https://mnhomesalepros.com/firms/radon-stoppers-m215/)
 
-1 MDH-licensed professional
+8473 Troy Marquette Dr, Monticello, MN 55362
 
-* Patrick Brennan (RMITS-00039)
+**1 MDH-licensed professional**
+
+- Patrick Brennan (RMITS-00039)
 
 Service area (per MDH): 100 miles  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M215)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M215)
 
-✔ MDH radon license MeasurementMitigation
+[Details](https://mnhomesalepros.com/firms/radon-stoppers-m215/)
 
-### Ron Prosch and Associates
+Measurement, Mitigation  
 
-171 Highview Rd, Rockford, MN 55373  
+### [Ron Prosch and Associates](https://mnhomesalepros.com/firms/ron-prosch-and-associates-m227/)
 
-1 MDH-licensed professional
+171 Highview Rd, Rockford, MN 55373
 
-* Ronald Prosch (RMIT-00069)
+**1 MDH-licensed professional**
+
+- Ronald Prosch (RMIT-00069)
 
 Service area (per MDH): Statewide  
-Source: [MDH Radon Service Providers](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved 2026-10-12 · [Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M227)
+[Claim/correct/remove](https://mnhomesalepros.com/list-your-business/?id=M227)
 
-Data last verified 2026-10-12 against MPCA's SSTS licensed-business data and MDH's radon service provider list.
+[Get a quote](https://mnhomesalepros.com/quotes/?firm=M227)
 
-## Want licensed pros in Wright County to contact you?
+[Details](https://mnhomesalepros.com/firms/ron-prosch-and-associates-m227/)
 
-Tell us the service you need and the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer it. They contact you directly. Free, no obligation. [Request quotes](https://mnhomesalepros.com/quotes/?county=wright)
+From the [MDH radon service provider list](https://radon.web.health.state.mn.us/serviceProviders.jsf), retrieved October 12, 2026. Most radon pros serve the whole state.
 
-## Frequently asked questions
+**Need licensed pros in Wright County?**
 
-**How many licensed septic (SSTS) inspectors are in Wright County, MN?**
+We connect you with up to 3 nearby licensed firms that offer the service you need. They contact you directly.
 
-4 MPCA-licensed SSTS inspector businesses list an address in Wright County (data last verified 2026-10-12). Many work across counties, so ask whether they cover your property.
+[Get free quotes](https://mnhomesalepros.com/quotes/?county=wright)
 
-**Do I need a septic inspection to sell a house in Wright County, MN?**
+## Neighboring counties
 
-Minnesota has no single statewide septic-at-sale rule, but many counties and cities require an SSTS compliance inspection at property transfer by local ordinance ([MPCA local SSTS programs](https://www.pca.state.mn.us/business-with-us/local-septic-system-programs)). Ask the county or city SSTS office whether a transfer inspection applies. Inspections must be done by an MPCA-licensed SSTS inspector business.
+- [Carver County](https://mnhomesalepros.com/county/carver/)
+- [Hennepin County](https://mnhomesalepros.com/county/hennepin/)
+- [McLeod County](https://mnhomesalepros.com/county/mcleod/)
+- [Meeker County](https://mnhomesalepros.com/county/meeker/)
+- [Sherburne County](https://mnhomesalepros.com/county/sherburne/)
+- [Stearns County](https://mnhomesalepros.com/county/stearns/)
+- [All counties](https://mnhomesalepros.com/counties/)
 
-**Who does radon testing in Wright County, MN?**
+## Related guides
 
-6 MDH-licensed radon businesses list an address in Wright County. Most radon pros list a statewide service area, so pros based elsewhere may also cover the county.
+- [Selling with a septic system in Minnesota](https://mnhomesalepros.com/septic-inspectors/)
+- [Radon disclosure when selling a Minnesota home](https://mnhomesalepros.com/radon/)
+- [Truth-in-Sale of Housing cities](https://mnhomesalepros.com/truth-in-sale-of-housing/)
 
-**Is a radon test required to sell a home in Minnesota?**
-
-No. Under the Minnesota Radon Awareness Act ([Minn. Stat. § 144.496](https://www.revisor.mn.gov/statutes/cite/144.496)), before signing a purchase agreement the seller must disclose known radon test results and mitigation information and give the buyer the MDH radon publication. No test is required.
-
-**How do I get quotes from licensed pros in Wright County?**
-
-Use the free [quote form](https://mnhomesalepros.com/quotes/). Pick the service and enter the property's ZIP code. We connect you with up to 3 nearby licensed firms that offer that service. They contact you directly. It's free, and there's no obligation.
-
-## Which counties border Wright County, MN?
-
-[Carver County](https://mnhomesalepros.com/county/carver/) · [Hennepin County](https://mnhomesalepros.com/county/hennepin/) · [McLeod County](https://mnhomesalepros.com/county/mcleod/) · [Meeker County](https://mnhomesalepros.com/county/meeker/) · [Sherburne County](https://mnhomesalepros.com/county/sherburne/) · [Stearns County](https://mnhomesalepros.com/county/stearns/)
-
-## Guides
-
-[Septic (SSTS) at sale](https://mnhomesalepros.com/septic-inspectors/) · [Radon at sale](https://mnhomesalepros.com/radon/) · [Truth-in-Sale of Housing](https://mnhomesalepros.com/truth-in-sale-of-housing/)
+Sources are linked where they are used. General information, not legal advice.
